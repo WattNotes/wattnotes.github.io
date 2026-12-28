@@ -7,7 +7,7 @@
   const FINALS = "Term final questions";
   // Paste a Google Form link here to collect notes there instead of on GitHub.
   const SHARE_FORM = "";
-  const ISSUES = "https://github.com/knfaisal/WattNotes/issues/new";
+  const ISSUES = "https://github.com/WattNotes/wattnotes.github.io/issues/new";
   const $ = id => document.getElementById(id);
   const state = { page: null, term: null, course: null, type: "All", query: "", share: null };
 

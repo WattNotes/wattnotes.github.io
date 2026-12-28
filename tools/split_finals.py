@@ -11,7 +11,7 @@ from pathlib import Path
 import pymupdf
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "knfaisal/WattNotes"
+REPO = "WattNotes/wattnotes.github.io"
 PAPERS = """
 1-1__chem-101-spring-term-final-2022 all 1-1 CHEM 101 = Spring 2022
 1-1__eece-101-spring-term-final-2022 all 1-1 EECE 101 = Spring 2022

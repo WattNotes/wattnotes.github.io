@@ -8,7 +8,7 @@ import hashlib, json, re, shutil, subprocess, sys, tempfile, unicodedata
 from pathlib import Path
 from build_data import ROOT, SKIP, entries, is_held, load, main as build
 
-REPO = "knfaisal/WattNotes"
+REPO = "WattNotes/wattnotes.github.io"
 term, go = sys.argv[1], "--go" in sys.argv
 tag = "level-{}-term-{}".format(*re.findall(r"\d", term))
 held, redacted = load("held-back.json"), load("redacted.json")
