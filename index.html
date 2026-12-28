@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WattNotes: notes for every term</title>
+  <meta name="description" content="Department notes, slides and term final questions for Level 1 to Level 4.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to notes</a>
+  <p class="draft-bar" id="draft-bar" hidden>WattNotes is new. More terms are being added.</p>
+
+  <div class="top">
+    <header class="wrap header">
+      <a class="logo" href="#1-1">WattNotes</a>
+      <form class="search" role="search" id="search-form">
+        <label class="sr" for="search">Search all notes</label>
+        <input id="search" type="search" placeholder="Search a subject or file" autocomplete="off">
+      </form>
+    </header>
+
+    <section class="wrap hero" id="home-hero">
+      <div class="hero-text">
+        <h1>Flip a switch, get your notes</h1>
+        <p>Notes, slides, lab sheets and term final questions from Level 1 to Level 4. Free, no login.</p>
+      </div>
+      <nav class="panel" id="panel" aria-label="Choose a term"></nav>
+    </section>
+
+    <section class="wrap course-hero" id="course-hero" hidden>
+      <a class="back" id="back"></a>
+      <h1 id="course-title" tabindex="-1"></h1>
+      <p id="course-summary"></p>
+    </section>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 0V30C50 -5 100 -5 150 30S250 65 300 30S400 -5 450 30S550 65 600 30S700 -5 750 30S850 65 900 30S1000 -5 1050 30S1150 65 1200 30V0Z"/>
+  </svg>
+
+  <main class="wrap" id="content" tabindex="-1">
+    <div id="list-head">
+      <h2 id="title"></h2>
+      <p class="summary" id="summary" aria-live="polite"></p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+    <div id="list"></div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>WattNotes</strong> is made by students, for the department.</p>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# File lists read from OneDrive. They contain names of people, so they stay off GitHub.
+source/
+.claude/
+__pycache__/
+downloads/
