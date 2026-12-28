@@ -49,6 +49,7 @@ The MIST crest (`assets/mist.svg`) and the department logo (`assets/eece.webp`) 
 - `assets/data.js` lists every course and file. `tools/build_data.py` generates it from `source/`, which stays off GitHub because file names include people's names.
 - Files live in GitHub Releases, one per term, because together they pass the 1 GB limit for a Pages site.
 - GitHub only serves them as downloads, so View uses Google's viewer (PDF and RTF under 25 MB) or Microsoft's (Office files under 10 MB). Larger files and zips have Download only. Google's address must be `viewer?embedded=true`: its other addresses refuse to open inside a page.
+- `visits.js` shows total visits and people online in the footer. The counts are kept by Abacus, a free outside service.
 - `tools/split_finals.py` cuts past paper compilations into one file for each course and exam.
 - `tools/receive.py` saves a term from OneDrive, `tools/redact.py` blanks private details, and `tools/publish.py` uploads, checks and deletes the local copies.
 - Held back: textbooks, scanned book chapters, and anything showing a student's name with a roll number or a private phone number.
