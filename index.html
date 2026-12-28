@@ -4,56 +4,57 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WattNotes: notes for every term</title>
-  <meta name="description" content="Department notes, slides and term final questions for Level 1 to Level 4.">
+  <meta name="description" content="EECE notes, slides, lab sheets and term final questions for Level 1 to Level 4.">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <a class="skip" href="#content">Skip to notes</a>
-  <p class="draft-bar" id="draft-bar" hidden>WattNotes is new. More terms are being added.</p>
 
-  <div class="top">
-    <header class="wrap header">
-      <a class="logo" href="#1-1">WattNotes</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home">
+        <img src="assets/icon.svg" alt="" width="44" height="44">
+        <span><strong>WattNotes</strong><span class="brand-sub">EECE notes library</span></span>
+      </a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Levels and terms"><ul id="nav-list"></ul></nav>
       <form class="search" role="search" id="search-form">
         <label class="sr" for="search">Search all notes</label>
         <input id="search" type="search" placeholder="Search a subject or file" autocomplete="off">
       </form>
-    </header>
-
-    <section class="wrap hero" id="home-hero">
-      <div class="hero-text">
-        <h1>Flip a switch, get your notes</h1>
-        <p>Notes, slides, lab sheets and term final questions from Level 1 to Level 4. Free, no login.</p>
-      </div>
-      <nav class="panel" id="panel" aria-label="Choose a term"></nav>
-    </section>
-
-    <section class="wrap course-hero" id="course-hero" hidden>
-      <a class="back" id="back"></a>
-      <h1 id="course-title" tabindex="-1"></h1>
-      <p id="course-summary"></p>
-    </section>
-  </div>
-  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 0V30C50 -5 100 -5 150 30S250 65 300 30S400 -5 450 30S550 65 600 30S700 -5 750 30S850 65 900 30S1000 -5 1050 30S1150 65 1200 30V0Z"/>
-  </svg>
-
-  <main class="wrap" id="content" tabindex="-1">
-    <div id="list-head">
-      <h2 id="title"></h2>
-      <p class="summary" id="summary" aria-live="polite"></p>
     </div>
-    <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
-    <div id="list"></div>
-  </main>
+  </header>
+
+  <div class="page-head">
+    <div class="wrap page-head-inner">
+      <div>
+        <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+        <h1 id="title" tabindex="-1"></h1>
+        <p id="summary" aria-live="polite"></p>
+      </div>
+      <svg class="art" viewBox="0 0 420 180" aria-hidden="true">
+        <path class="art-grid" d="M30 0V180M60 0V180M90 0V180M120 0V180M150 0V180M180 0V180M210 0V180M240 0V180M270 0V180M300 0V180M330 0V180M360 0V180M390 0V180M0 30H420M0 60H420M0 90H420M0 120H420M0 150H420"/>
+        <path class="art-line" d="M60 72V45H84C84 26 104 26 104 45C104 26 124 26 124 45C124 26 144 26 144 45H232L238 34L250 56L262 34L274 56L286 34L292 45H360V78M348 78H372M348 88H372M360 88V150H60V108M210 45V80M210 104V150M198 80H222L210 104ZM198 104H222"/>
+        <circle class="art-line" cx="60" cy="90" r="18"/>
+        <path class="art-wave" d="M48 90C52 78 56 78 60 90S68 102 72 90"/>
+        <circle class="art-dot" cx="210" cy="45" r="4"/><circle class="art-dot" cx="210" cy="150" r="4"/>
+      </svg>
+    </div>
+  </div>
+
+  <main class="wrap" id="content" tabindex="-1"></main>
 
   <footer>
-    <div class="wrap">
-      <p><strong>WattNotes</strong> is made by students, for the department.</p>
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <img src="assets/icon.svg" alt="" width="48" height="48">
+        <p><strong>WattNotes</strong><br>Made by EECE students, for EECE students. This is not an official MIST website.</p>
+      </div>
+      <nav id="foot-terms" aria-label="All terms"></nav>
     </div>
   </footer>
 
