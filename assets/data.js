@@ -1,5 +1,5 @@
 // Built by tools/build_data.py. Do not edit by hand.
-// File format: [section, name, type and size, url]
+// File format: [section, name, type and size, url, who shared it if known]
 window.NOTES = {
  "draft": false,
  "semesters": {
@@ -13,12 +13,6 @@ window.NOTES = {
       "18 electron rule",
       "PDF, 416 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/chem-101-18-electron-rule.pdf"
-     ],
-     [
-      "Term final questions",
-      "(SPRING TERM FINAL 2022)",
-      "PDF, 4.6 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/chem-101-spring-term-final-2022.pdf"
      ],
      [
       "Class tests and assignments",
@@ -139,6 +133,12 @@ window.NOTES = {
       "SELECTIVE ORGANIC REACTIONS 1",
       "PPTX, 1.8 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/chem-101-selective-organic-reactions-1.pptx"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 4.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/chem-101-spring-term-final-2022.pdf"
      ]
     ]
    },
@@ -177,16 +177,17 @@ window.NOTES = {
     "name": "Electrical Circuits I",
     "files": [
      [
-      "Term final questions",
-      "(SPRING TERM FINAL 2022)",
-      "PDF, 5.3 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/eece-101-spring-term-final-2022.pdf"
-     ],
-     [
       "Hand notes",
       "Handnote, full term",
       "PDF, 4.8 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/eece-101-handnote-full-term.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/eece-101-handnote-full-term.pdf",
+      "Raisul"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 5.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/eece-101-spring-term-final-2022.pdf"
      ]
     ]
    },
@@ -370,7 +371,7 @@ window.NOTES = {
      ],
      [
       "Term final questions",
-      "SPRING TERM FINAL 2022",
+      "Spring 2022",
       "PDF, 2.9 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/gebs-101-spring-term-final-2022.pdf"
      ]
@@ -388,7 +389,7 @@ window.NOTES = {
      ],
      [
       "Term final questions",
-      "SPRING TERM FINAL 2022",
+      "Spring 2022",
       "PDF, 3.0 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/math-101-spring-term-final-2022.pdf"
      ],
@@ -433,12 +434,6 @@ window.NOTES = {
       "9. Wave- Progressive wave & Standing wave",
       "PDF, 384 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/phy-101-9-wave-progressive-wave-standing-wave.pdf"
-     ],
-     [
-      "Term final questions",
-      "(SPRING TERM FINAL 2022)",
-      "PDF, 2.7 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/phy-101-spring-term-final-2022.pdf"
      ],
      [
       "Class tests and assignments",
@@ -511,6 +506,12 @@ window.NOTES = {
       "Relativity EECE",
       "PDF, 1.5 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/phy-101-relativity-eece.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 2.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/phy-101-spring-term-final-2022.pdf"
      ],
      [
       "Class notes",
@@ -685,7 +686,8 @@ window.NOTES = {
       "Hand notes",
       "Chapter 11,12",
       "PDF, 25 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-chapter-11-12.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-chapter-11-12.pdf",
+      "Osama"
      ],
      [
       "Slides and sheets",
@@ -835,7 +837,8 @@ window.NOTES = {
       "Hand notes",
       "Class notes-GES",
       "PDF, 3.8 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-class-notes-ges.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-class-notes-ges.pdf",
+      "Sara"
      ],
      [
       "Class tests and assignments",
@@ -937,13 +940,15 @@ window.NOTES = {
       "Hand notes",
       "(ayantika mam)",
       "PDF, 25 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-ayantika-mam.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-ayantika-mam.pdf",
+      "Osama"
      ],
      [
       "Class tests and assignments",
       "Math Mid",
       "PDF, 9.4 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-math-mid.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-math-mid.pdf",
+      "Osama"
      ],
      [
       "Class notes",
@@ -961,7 +966,8 @@ window.NOTES = {
       "Hand notes",
       "(HANDNOTE) Photonics",
       "PDF, 4.5 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-handnote-photonics.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-handnote-photonics.pdf",
+      "Sarah"
      ],
      [
       "Hand notes",
@@ -1065,7 +1071,8 @@ window.NOTES = {
       "Class tests and assignments",
       "Clippers Corrected",
       "PDF, 5.0 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-clippers-corrected.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-clippers-corrected.pdf",
+      "Sarah"
      ],
      [
       "Class notes",
@@ -1086,12 +1093,6 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-eece-201.pdf"
      ],
      [
-      "Term final questions",
-      "EECE 201 TF (1)",
-      "PDF, 4.0 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-eece-201-tf-1.pdf"
-     ],
-     [
       "Class notes",
       "MOSFET-2",
       "PDF, 300 KB",
@@ -1110,6 +1111,36 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-small-signal-analysis.pdf"
      ],
      [
+      "Term final questions",
+      "Spring 2018",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-201-spring-2018.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2019",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-201-spring-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (February)",
+      "PDF, 430 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-201-spring-2021-february.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-201-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 6.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-201-spring-2023.pdf"
+     ],
+     [
       "Class notes",
       "Sunjida mam online bjt biasing",
       "PDF, 3.5 MB",
@@ -1119,7 +1150,8 @@ window.NOTES = {
       "Hand notes",
       "Tasmia Miss",
       "PDF, 18 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-tasmia-miss.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-tasmia-miss.pdf",
+      "Raisul"
      ]
     ]
    },
@@ -1188,16 +1220,52 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-203-eece203transformer-part-b-detail.pdf"
      ],
      [
-      "Term final questions",
-      "EECE 203 TF (1)",
-      "PDF, 2.7 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-203-eece-203-tf-1.pdf"
-     ],
-     [
       "Class notes",
       "Generator",
       "PDF, 2.4 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-203-generator.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2018",
+      "PDF, 881 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2018.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2019",
+      "PDF, 860 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (BMA)",
+      "PDF, 3.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2021-bma.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (February)",
+      "PDF, 197 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2021-february.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (July)",
+      "PDF, 4.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2021-july.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 774 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 5.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-eece-203-spring-2023.pdf"
      ]
     ]
    },
@@ -1350,12 +1418,6 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/gee-201-gdp.pdf"
      ],
      [
-      "Term final questions",
-      "GEE 201 (1)",
-      "PDF, 551 KB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/gee-201-gee-201-1.pdf"
-     ],
-     [
       "Class tests and assignments",
       "GEE FINAL SUGGESTION BY S Lt Arif",
       "PDF, 842 KB",
@@ -1378,6 +1440,18 @@ window.NOTES = {
       "National Income-1",
       "PDF, 673 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/gee-201-national-income-1.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 551 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/gee-201-gee-201-1.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 3.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-gee-201-spring-2023.pdf"
      ]
     ]
    },
@@ -1449,13 +1523,8 @@ window.NOTES = {
       "Hand notes",
       "Lp-Lpi-fourier",
       "PDF, 18 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/math-205-lp-lpi-fourier.pdf"
-     ],
-     [
-      "Term final questions",
-      "MATH 205 TF (1)",
-      "PDF, 1.1 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/math-205-math-205-tf-1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/math-205-lp-lpi-fourier.pdf",
+      "Mahadia"
      ],
      [
       "Class notes",
@@ -1492,6 +1561,36 @@ window.NOTES = {
       "Scanned Note (CamScanner 05-07-2024 20.38)",
       "PDF, 2.4 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/math-205-scanned-note-camscanner-05-07-2024-20-38.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2018",
+      "PDF, 250 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-math-205-spring-2018.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2019",
+      "PDF, 249 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-math-205-spring-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (February)",
+      "PDF, 192 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-math-205-spring-2021-february.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 393 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-math-205-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 3.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-math-205-spring-2023.pdf"
      ],
      [
       "Class notes",
@@ -1644,16 +1743,11 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-283-introduction-to-renewable-energy.pdf"
      ],
      [
-      "Term final questions",
-      "ME 283 TF (1)",
-      "PDF, 5.2 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-283-me-283-tf-1.pdf"
-     ],
-     [
       "Hand notes",
       "Mecha Rezwana Miss (probably complete. someone check and comment)",
       "PDF, 11 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-283-mecha-rezwana-miss-probably-complete-someone-check-and-comment.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-283-mecha-rezwana-miss-probably-complete-someone-check-and-comment.pdf",
+      "Osama"
      ],
      [
       "Class tests and assignments",
@@ -1672,6 +1766,36 @@ window.NOTES = {
       "Solar Radiation solar time",
       "PDF, 1.2 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-283-solar-radiation-solar-time.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2018",
+      "PDF, 370 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-me-283-spring-2018.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2019",
+      "PDF, 1.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-me-283-spring-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (February)",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-me-283-spring-2021-february.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-me-283-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 10 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/final-me-283-spring-2023.pdf"
      ]
     ]
    },
@@ -1731,7 +1855,8 @@ window.NOTES = {
       "Lab sheets",
       "Lab Lecture",
       "PDF, 9.8 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-284-lab-lecture.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-284-lab-lecture.pdf",
+      "Raisul"
      ],
      [
       "Lab sheets",
@@ -1773,9 +1898,45 @@ window.NOTES = {
      ],
      [
       "Term final questions",
-      "EECE -205(2020-2023)",
-      "PDF, 9.8 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-205-eece-205-2020-2023.pdf"
+      "Fall 2020",
+      "PDF, 1.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021 (BMA)",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-fall-2021-bma.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 2.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 4.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Short term 2020",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-short-term-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (BMA)",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-205-spring-2021-bma.pdf"
      ]
     ]
    },
@@ -1862,22 +2023,60 @@ window.NOTES = {
     "name": "Electronics II",
     "files": [
      [
-      "Term final questions",
-      "(2022-2023)",
-      "PDF, 6.1 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-207-2022-2023.pdf"
-     ],
-     [
       "Class tests and assignments",
       "Electronics II partA(ap Sadman sir) eece21",
       "PDF, 52 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-207-electronics-ii-parta-ap-sadman-sir-eece21.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-207-electronics-ii-parta-ap-sadman-sir-eece21.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Class tests and assignments",
       "Electronics II sectionB(lec akib) eece21",
       "PDF, 35 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-207-electronics-ii-sectionb-lec-akib-eece21.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-207-electronics-ii-sectionb-lec-akib-eece21.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020 (paper 1)",
+      "PDF, 2.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-fall-2020-paper-1.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020 (paper 2)",
+      "PDF, 3.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-fall-2020-paper-2.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021 (BMA)",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-fall-2021-bma.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 3.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 3.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (BMA)",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-207-spring-2021-bma.pdf"
      ]
     ]
    },
@@ -1916,12 +2115,6 @@ window.NOTES = {
     "name": "Electromagnetics",
     "files": [
      [
-      "Term final questions",
-      "(2020-2023)",
-      "PDF, 5.6 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-217-2020-2023.pdf"
-     ],
-     [
       "Class tests and assignments",
       "after-ct2-em-note",
       "PDF, 14 MB",
@@ -1949,13 +2142,50 @@ window.NOTES = {
       "Hand notes",
       "EM note",
       "PDF, 10 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-217-em-note.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-217-em-note.pdf",
+      "Mahdia"
      ],
      [
       "Class tests and assignments",
       "Engineering electromagnetics",
       "PDF, 6.7 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-217-engineering-electromagnetics.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021 (BMA)",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-fall-2021-bma.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-fall-2023.pdf"
      ],
      [
       "Class tests and assignments",
@@ -1998,6 +2228,12 @@ window.NOTES = {
       "Lec-1",
       "PPTX, 660 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-217-lec-1.pptx"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021 (BMA)",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-eece-217-spring-2021-bma.pdf"
      ],
      [
       "Slides and sheets",
@@ -2156,12 +2392,6 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/gelm-275-1743783227646.jpg"
      ],
      [
-      "Term final questions",
-      "(2022-2023)",
-      "PDF, 4.0 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/gelm-275-2022-2023.pdf"
-     ],
-     [
       "Class notes",
       "Attitude & Human Behaviour",
       "PDF, 634 KB",
@@ -2172,6 +2402,18 @@ window.NOTES = {
       "Change, Innovation and Creativity",
       "PDF, 648 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/gelm-275-change-innovation-and-creativity.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 2.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-gelm-275-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 1.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-gelm-275-fall-2023.pdf"
      ],
      [
       "Class tests and assignments",
@@ -2198,12 +2440,6 @@ window.NOTES = {
     "name": "Statistics",
     "files": [
      [
-      "Term final questions",
-      "(2022-2023)",
-      "PDF, 20 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/math-213-2022-2023.pdf"
-     ],
-     [
       "Slides and sheets",
       "Chapter 3 Measures of Dispersion",
       "PDF, 691 KB",
@@ -2214,6 +2450,48 @@ window.NOTES = {
       "Chapter 4 Skewness, Moments and Kurtosis",
       "PDF, 647 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/math-213-chapter-4-skewness-moments-and-kurtosis.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 2.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021 (BMA, Term I)",
+      "PDF, 740 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2021-bma-term-i.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021 (BMA, Term II)",
+      "PDF, 873 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2021-bma-term-ii.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 7.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022 (retake)",
+      "PDF, 6.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2022-retake.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 3.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-fall-2023.pdf"
      ],
      [
       "Class notes",
@@ -2264,6 +2542,18 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/math-213-scanned-note-camscanner-10-14-2021-23-58.pdf"
      ],
      [
+      "Term final questions",
+      "Short term 2019",
+      "PDF, 1018 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-short-term-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Short term 2020",
+      "PDF, 918 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-math-213-short-term-2020.pdf"
+     ],
+     [
       "Class notes",
       "Statistics into",
       "PDF, 1.3 MB",
@@ -2277,21 +2567,9 @@ window.NOTES = {
     "files": [
      [
       "Term final questions",
-      "all questions",
-      "PDF, 28 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/whole-term-all-questions.pdf"
-     ],
-     [
-      "Term final questions",
-      "Exam question",
-      "PDF, 12 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/whole-term-exam-question.pdf"
-     ],
-     [
-      "Term final questions",
-      "QUESTIONS 2-1, 2023",
-      "PDF, 48 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/whole-term-questions-2-1-2023.pdf"
+      "HUM 279 Financial and Managerial Accounting, Fall 2019",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/final-term-general-hum-279-financial-and-managerial-accounting-fall-2019.pdf"
      ]
     ]
    }
@@ -2305,19 +2583,22 @@ window.NOTES = {
       "Class tests and assignments",
       "1. Assignment 1",
       "PDF, 9.4 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-1-assignment-1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-1-assignment-1.pdf",
+      "Zawad"
      ],
      [
       "Class tests and assignments",
       "2. Assignment 2",
       "PDF, 23 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-2-assignment-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-2-assignment-2.pdf",
+      "Zawad"
      ],
      [
       "Hand notes",
       "analysis of linear systems",
       "PDF, 22 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-analysis-of-linear-systems.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-analysis-of-linear-systems.pdf",
+      "Zawad"
      ],
      [
       "Class notes",
@@ -2341,7 +2622,8 @@ window.NOTES = {
       "Hand notes",
       "Fourier Transform",
       "PDF, 9.7 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-fourier-transform-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-fourier-transform-2.pdf",
+      "Zawad"
      ],
      [
       "Hand notes",
@@ -2407,7 +2689,8 @@ window.NOTES = {
       "Hand notes",
       "Laplace Transform",
       "PDF, 3.9 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-laplace-transform-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-laplace-transform-2.pdf",
+      "Zawad"
      ],
      [
       "Class notes",
@@ -2486,6 +2769,12 @@ window.NOTES = {
       "PSD",
       "PDF, 1.1 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-psd.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 2.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-301-spring-2022.pdf"
      ]
     ]
    },
@@ -2497,7 +2786,8 @@ window.NOTES = {
       "Hand notes",
       "Akib Sir",
       "PDF, 38 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-303-akib-sir.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-303-akib-sir.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Slides and sheets",
@@ -2581,13 +2871,38 @@ window.NOTES = {
       "Class tests and assignments",
       "DLD mid",
       "PDF, 16 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-303-dld-mid.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-303-dld-mid.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Slides and sheets",
       "Examples",
       "PPTX, 205 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-303-examples.pptx"
+     ],
+     [
+      "Term final questions",
+      "Spring 2019",
+      "PDF, 321 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-303-spring-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021",
+      "PDF, 554 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-303-spring-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-303-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 387 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-303-spring-2023.pdf"
      ]
     ]
    },
@@ -2707,13 +3022,32 @@ window.NOTES = {
       "Hand notes",
       "note",
       "PDF, 25 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-305-note.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-305-note.pdf",
+      "Mahdia"
      ],
      [
       "Class notes",
       "Scanned Note (CamScanner 07-24-2025 19.17)",
       "PDF, 6.6 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-305-scanned-note-camscanner-07-24-2025-19-17.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021",
+      "PDF, 811 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-305-spring-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 2.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-305-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 681 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-305-spring-2023.pdf"
      ]
     ]
    },
@@ -2768,6 +3102,30 @@ window.NOTES = {
       "Lecture-6-Display-Devices-and-Telemetry",
       "PPTX, 2.6 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-313-lecture-6-display-devices-and-telemetry.pptx"
+     ],
+     [
+      "Term final questions",
+      "Spring 2019",
+      "PDF, 389 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-313-spring-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021",
+      "PDF, 575 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-313-spring-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 2.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-313-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 294 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-313-spring-2023.pdf"
      ],
      [
       "Hand notes",
@@ -3026,6 +3384,24 @@ window.NOTES = {
       "Lecture 4",
       "PDF, 1.2 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-315-lecture-4.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2021",
+      "PDF, 474 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-315-spring-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2022",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-315-spring-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 383 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-eece-315-spring-2023.pdf"
      ]
     ]
    },
@@ -3110,6 +3486,12 @@ window.NOTES = {
       "PART B, Sale of goods",
       "PDF, 222 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/gesl-305-part-b-sale-of-goods.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 297 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/final-gesl-305-spring-2023.pdf"
      ]
     ]
    },
@@ -3124,22 +3506,10 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/whole-term-3-1-ct-mid-questions.pdf"
      ],
      [
-      "Term final questions",
-      "3-1 Final Questions(2022)",
-      "PDF, 10 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/whole-term-3-1-final-questions-2022.pdf"
-     ],
-     [
       "Hand notes",
       "Nazifa maam",
       "PDF, 3.7 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/whole-term-nazifa-maam.pdf"
-     ],
-     [
-      "Term final questions",
-      "Old question",
-      "PDF, 4.9 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/whole-term-old-question.pdf"
      ],
      [
       "Hand notes",
@@ -3249,13 +3619,15 @@ window.NOTES = {
       "Hand notes",
       "Assembly",
       "PDF, 15 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-assembly.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-assembly.pdf",
+      "Farhan"
      ],
      [
       "Hand notes",
       "Cse ct2",
       "PDF, 3.9 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-cse-ct2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-cse-ct2.pdf",
+      "Isha"
      ],
      [
       "Slides and sheets",
@@ -3280,6 +3652,30 @@ window.NOTES = {
       "ESP32-IoT",
       "PPTX, 2.7 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-esp32-iot.pptx"
+     ],
+     [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-cse-371-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 938 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-cse-371-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 1001 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-cse-371-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
+      "PDF, 3.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-cse-371-fall-2024.pdf"
      ],
      [
       "Class notes",
@@ -3322,6 +3718,18 @@ window.NOTES = {
       "Outline of CSE 371",
       "PDF, 119 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-outline-of-cse-371.pdf"
+     ],
+     [
+      "Term final questions",
+      "Special supplementary 2021",
+      "PDF, 744 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-cse-371-special-supplementary-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Supplementary 2022",
+      "PDF, 778 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-cse-371-supplementary-2022.pdf"
      ]
     ]
    },
@@ -3339,13 +3747,15 @@ window.NOTES = {
       "Hand notes",
       "AM",
       "PDF, 13 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-am.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-am.pdf",
+      "Farhan"
      ],
      [
       "Hand notes",
       "AP Sadman sir",
       "PDF, 17 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-ap-sadman-sir.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-ap-sadman-sir.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
@@ -3363,7 +3773,38 @@ window.NOTES = {
       "Hand notes",
       "DSBSC",
       "PDF, 2.4 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-dsbsc.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-dsbsc.pdf",
+      "Farhan"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 891 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 890 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
+      "PDF, 6.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-fall-2024.pdf"
      ],
      [
       "Hand notes",
@@ -3423,7 +3864,8 @@ window.NOTES = {
       "Hand notes",
       "Part-B Sadman Sir Note",
       "PDF, 44 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-part-b-sadman-sir-note.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-part-b-sadman-sir-note.pdf",
+      "Sarah"
      ],
      [
       "Hand notes",
@@ -3435,7 +3877,20 @@ window.NOTES = {
       "Hand notes",
       "SADMAN sir ct 2",
       "PDF, 15 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-sadman-sir-ct-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-sadman-sir-ct-2.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Term final questions",
+      "Short term 2019",
+      "PDF, 824 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-short-term-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Supplementary 2022",
+      "PDF, 739 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-309-supplementary-2022.pdf"
      ]
     ]
    },
@@ -3540,10 +3995,53 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-3-4-fattah-dsp-lecture-05.pdf"
      ],
      [
+      "Term final questions",
+      "Fall 2018",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2018.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 190 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 906 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
+      "PDF, 7.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-fall-2024.pdf"
+     ],
+     [
       "Hand notes",
       "Fatta sir mid",
       "PDF, 25 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fatta-sir-mid.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fatta-sir-mid.pdf",
+      "Zawad"
      ],
      [
       "Class notes",
@@ -3622,6 +4120,12 @@ window.NOTES = {
       "fattah sir upto 13th",
       "PDF, 22 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-sir-upto-13th.pdf"
+     ],
+     [
+      "Term final questions",
+      "Short term 2020",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-311-short-term-2020.pdf"
      ]
     ]
    },
@@ -3690,10 +4194,41 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-eee-317-unit-1-cmos-amplifiers-full.pdf"
      ],
      [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1019 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-317-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-317-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
+      "PDF, 5.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-317-fall-2024.pdf"
+     ],
+     [
       "Hand notes",
       "PART-B TAWFIQ SIR",
       "PDF, 42 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-part-b-tawfiq-sir.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-part-b-tawfiq-sir.pdf",
+      "Sarah"
+     ],
+     [
+      "Term final questions",
+      "Special supplementary 2021",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-317-special-supplementary-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Supplementary 2022",
+      "PDF, 836 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/final-eece-317-supplementary-2022.pdf"
      ],
      [
       "Slides and sheets",
@@ -3723,31 +4258,36 @@ window.NOTES = {
       "Hand notes",
       "VLSI CT 2",
       "PDF, 11 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-ct-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-ct-2.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "VLSI I ct1",
       "PDF, 15 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-ct1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-ct1.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "VLSI I part A lec PRIYANKA maam-1",
       "PDF, 84 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-part-a-lec-priyanka-maam-1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-part-a-lec-priyanka-maam-1.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "VLSI MID",
       "PDF, 10 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-mid.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-mid.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "VLSI-I partB T.Amin sir",
       "PDF, 20 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-partb-t-amin-sir.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-partb-t-amin-sir.pdf",
+      "Kabbo (EECE 21)"
      ]
     ]
    },
@@ -3815,18 +4355,6 @@ window.NOTES = {
     "code": "",
     "name": "Whole term",
     "files": [
-     [
-      "Term final questions",
-      "3-2 Old questions past to 2025",
-      "PDF, 31 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-3-2-old-questions-past-to-2025.pdf"
-     ],
-     [
-      "Term final questions",
-      "3-2 ques",
-      "PDF, 8.6 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-3-2-ques.pdf"
-     ],
      [
       "Class tests and assignments",
       "All CT Mid questions -2022 (3-2)",
@@ -3929,7 +4457,8 @@ window.NOTES = {
       "Hand notes",
       "control-1",
       "PDF, 27 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-control-1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-control-1.pdf",
+      "Zawad"
      ],
      [
       "Class tests and assignments",
@@ -4002,6 +4531,30 @@ window.NOTES = {
       "mid 01",
       "JPG, 193 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-mid-01.jpg"
+     ],
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-401-spring-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2025",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-401-spring-2025.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 403",
+    "name": "Telecommunication Engineering",
+    "files": [
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-403-spring-2023.pdf"
      ]
     ]
    },
@@ -4013,19 +4566,22 @@ window.NOTES = {
       "Hand notes",
       "AIML full course DR. Fattah",
       "PDF, 46 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-full-course-dr-fattah.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-full-course-dr-fattah.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "AIML Note",
       "PDF, 16 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-note.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-note.pdf",
+      "Zawad"
      ],
      [
       "Hand notes",
       "Ct 2 fattah sir",
       "PDF, 4.5 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-ct-2-fattah-sir.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-ct-2-fattah-sir.pdf",
+      "Zawad"
      ],
      [
       "Class tests and assignments",
@@ -4085,13 +4641,15 @@ window.NOTES = {
       "Hand notes",
       "Fattah sir-1",
       "PDF, 26 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-1.pdf",
+      "Zawad"
      ],
      [
       "Hand notes",
       "Fattah sir-2",
       "PDF, 16 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-2.pdf",
+      "Zawad"
      ],
      [
       "Class notes",
@@ -4124,10 +4682,46 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-mid-question.pdf"
      ],
      [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-407-spring-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Spring 2025",
+      "PDF, 788 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-407-spring-2025.pdf"
+     ],
+     [
       "Class notes",
       "UNet 01 DeepAE",
       "PDF, 3.8 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-unet-01-deepae.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 433",
+    "name": "Microwave Engineering",
+    "files": [
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-433-spring-2023.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 445",
+    "name": "Communication Networks",
+    "files": [
+     [
+      "Term final questions",
+      "Spring 2023",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-445-spring-2023.pdf"
      ]
     ]
    },
@@ -4308,6 +4902,12 @@ window.NOTES = {
       "SOI DETAILED PROCESS",
       "PPTX, 991 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-soi-detailed-process.pptx"
+     ],
+     [
+      "Term final questions",
+      "Spring 2025",
+      "PDF, 590 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-451-spring-2025.pdf"
      ]
     ]
    },
@@ -4376,6 +4976,12 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-routing.pdf"
      ],
      [
+      "Term final questions",
+      "Spring 2025",
+      "PDF, 509 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-457-spring-2025.pdf"
+     ],
+     [
       "Class notes",
       "Transmission line",
       "PDF, 2.5 MB",
@@ -4433,7 +5039,8 @@ window.NOTES = {
       "Hand notes",
       "VLSI-2",
       "PDF, 39 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-vlsi-2-2.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-vlsi-2-2.pdf",
+      "Zawad"
      ]
     ]
    },
@@ -4445,37 +5052,43 @@ window.NOTES = {
       "Hand notes",
       "CT 2 Opto",
       "PDF, 4.6 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-ct-2-opto.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-ct-2-opto.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "Opto",
       "PDF, 33 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto.pdf",
+      "Zawad"
      ],
      [
       "Hand notes",
       "Opto ct-1 lec Priyanka 4-1",
       "PDF, 10 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-ct-1-lec-priyanka-4-1.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-ct-1-lec-priyanka-4-1.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "Opto Mid lec Priyanka ma’am",
       "PDF, 7.8 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-mid-lec-priyanka-maam.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-mid-lec-priyanka-maam.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "OPTO part A Lec PRIYANKA",
       "PDF, 23 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-a-lec-priyanka.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-a-lec-priyanka.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "Opto part B lec",
       "PDF, 23 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-b-lec.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-b-lec.pdf",
+      "Kabbo (EECE 21), Mahi"
      ],
      [
       "Hand notes",
@@ -4487,7 +5100,14 @@ window.NOTES = {
       "Hand notes",
       "Pryanka mam",
       "PDF, 45 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-pryanka-mam.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-pryanka-mam.pdf",
+      "Zawad"
+     ],
+     [
+      "Term final questions",
+      "Spring 2025",
+      "PDF, 528 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/final-eece-459-spring-2025.pdf"
      ]
     ]
    },
@@ -4571,25 +5191,14 @@ window.NOTES = {
       "Hand notes",
       "Lec.Lamiya",
       "PDF, 16 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-lec-lamiya.pdf"
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-lec-lamiya.pdf",
+      "Zawad"
      ],
      [
       "Class tests and assignments",
       "Power Electronics MID 01",
       "JPG, 141 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-power-electronics-mid-01.jpg"
-     ],
-     [
-      "Term final questions",
-      "Previous year 4-1-2023",
-      "PDF, 6.4 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-previous-year-4-1-2023.pdf"
-     ],
-     [
-      "Term final questions",
-      "Previous year ques",
-      "PDF, 25 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-previous-year-ques.pdf"
      ],
      [
       "Code and simulations",
@@ -4602,12 +5211,6 @@ window.NOTES = {
       "Scanned Note (CamScanner 16-9-26 18.28)",
       "PDF, 5.7 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-scanned-note-camscanner-16-9-26-18-28.pdf"
-     ],
-     [
-      "Term final questions",
-      "Term Final 2025 (Electronics)",
-      "PDF, 6.0 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-term-final-2025-electronics.pdf"
      ]
     ]
    }
@@ -4636,12 +5239,6 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-ct3.jpg"
      ],
      [
-      "Term final questions",
-      "EECE405 Finals",
-      "PDF, 1.5 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-finals.pdf"
-     ],
-     [
       "Class tests and assignments",
       "EECE405 MID",
       "JPG, 397 KB",
@@ -4649,9 +5246,27 @@ window.NOTES = {
      ],
      [
       "Term final questions",
-      "SSD - Short term-Jan 20",
+      "Fall 2024",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-finals.pdf"
+     ],
+     [
+      "Term final questions",
+      "Short term 2020",
       "PDF, 782 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-ssd-short-term-jan-20.pdf"
+     ],
+     [
+      "Term final questions",
+      "Year not shown (as EECE 319)",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-405-year-not-shown-as-eece-319.pdf"
+     ],
+     [
+      "Term final questions",
+      "Year not shown (as EECE 397)",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-405-year-not-shown-as-eece-397.pdf"
      ]
     ]
    },
@@ -4685,7 +5300,37 @@ window.NOTES = {
      ],
      [
       "Term final questions",
-      "EECE 435 Finals",
+      "Fall 2019",
+      "PDF, 971 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-435-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-435-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 722 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-435-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-435-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-435-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
       "PDF, 1.5 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-435-eece-435-finals.pdf"
      ]
@@ -4708,12 +5353,6 @@ window.NOTES = {
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-ct2.jpg"
      ],
      [
-      "Term final questions",
-      "EECE437 Finals",
-      "PDF, 1.7 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-finals.pdf"
-     ],
-     [
       "Class tests and assignments",
       "EECE437 MID",
       "JPG, 276 KB",
@@ -4724,6 +5363,42 @@ window.NOTES = {
       "EECE 437 CT3",
       "JPG, 300 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece-437-ct3.jpg"
+     ],
+     [
+      "Term final questions",
+      "Fall 2019",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-437-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-437-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 746 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-437-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-437-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 984 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-437-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-finals.pdf"
      ]
     ]
    },
@@ -4733,7 +5408,31 @@ window.NOTES = {
     "files": [
      [
       "Term final questions",
-      "Mobile Com - Supply 2022",
+      "Fall 2019",
+      "PDF, 930 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-439-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020 (Section B)",
+      "PDF, 544 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-439-fall-2020-section-b.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 669 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-439-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2023",
+      "PDF, 870 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-439-fall-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Supplementary 2022",
       "PDF, 742 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-439-mobile-com-supply-2022.pdf"
      ]
@@ -4745,9 +5444,33 @@ window.NOTES = {
     "files": [
      [
       "Term final questions",
-      "Random Signals & Processes",
-      "PDF, 3.4 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-441-random-signals-processes.pdf"
+      "Fall 2019",
+      "PDF, 801 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-441-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 902 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-441-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-441-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Short term 2019",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-441-short-term-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Supplementary 2022 (Biomedical)",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-441-supplementary-2022-biomedical.pdf"
      ]
     ]
    },
@@ -4781,13 +5504,43 @@ window.NOTES = {
      ],
      [
       "Term final questions",
-      "EECE 443 Finals",
+      "Fall 2019",
+      "PDF, 2.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-443-fall-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2020",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-443-fall-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2021",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-443-fall-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2022",
+      "PDF, 2.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-443-fall-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Fall 2024",
       "PDF, 3.0 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-eece-443-finals.pdf"
      ],
      [
       "Term final questions",
-      "Satellite - Supply 2022",
+      "Short term 2019",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/final-eece-443-short-term-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Supplementary 2022",
       "PDF, 1.7 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-satellite-supply-2022.pdf"
      ]
@@ -4797,6 +5550,12 @@ window.NOTES = {
     "code": "GEEM 435",
     "name": "Engineering Ethics and Moral Philosophy",
     "files": [
+     [
+      "Term final questions",
+      "Fall 2024",
+      "PDF, 840 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-finals.pdf"
+     ],
      [
       "Class tests and assignments",
       "GEEM435 CT1",
@@ -4808,12 +5567,6 @@ window.NOTES = {
       "GEEM435 CT2",
       "JPG, 132 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-ct2.jpg"
-     ],
-     [
-      "Term final questions",
-      "GEEM435 Finals",
-      "PDF, 840 KB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-finals.pdf"
      ],
      [
       "Class tests and assignments",
@@ -4829,7 +5582,7 @@ window.NOTES = {
     "files": [
      [
       "Term final questions",
-      "GEPM465 Finals",
+      "Fall 2024",
       "PDF, 2.6 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/gepm-465-gepm465-finals.pdf"
      ],
@@ -4838,54 +5591,6 @@ window.NOTES = {
       "GEPM 465 MID",
       "JPG, 506 KB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/gepm-465-gepm-465-mid.jpg"
-     ]
-    ]
-   },
-   {
-    "code": "",
-    "name": "Whole term",
-    "files": [
-     [
-      "Term final questions",
-      "Final Term 2019",
-      "PDF, 7.2 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2019.pdf"
-     ],
-     [
-      "Term final questions",
-      "Final Term 2020",
-      "PDF, 5.3 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2020.pdf"
-     ],
-     [
-      "Term final questions",
-      "Final Term 2021",
-      "PDF, 4.9 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2021.pdf"
-     ],
-     [
-      "Term final questions",
-      "Final Term 2022",
-      "PDF, 5.0 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2022.pdf"
-     ],
-     [
-      "Term final questions",
-      "Final Term 2023",
-      "PDF, 3.2 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2023.pdf"
-     ],
-     [
-      "Term final questions",
-      "Short Term Final 2019",
-      "PDF, 2.9 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-short-term-final-2019.pdf"
-     ],
-     [
-      "Term final questions",
-      "SSD QUESTION",
-      "PDF, 2.9 MB",
-      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-ssd-question.pdf"
      ]
     ]
    }

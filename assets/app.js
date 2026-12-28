@@ -1,5 +1,5 @@
 (() => {
-  const { el, tower } = window.Watt;
+  const { el, tower, campus } = window.Watt;
   const terms = window.NOTES.semesters;
   // Sections of a subject page, in order. Empty ones are left out.
   const TYPES = ["Class notes", "Hand notes", "Slides and sheets", "Lab sheets", "Lab reports",
@@ -72,24 +72,119 @@
     $("head-art").replaceChildren(...(level ? [tower(level === "4")] : []));
   }
 
-  /* Home: the four MIST towers are the four levels. */
+  /* Home */
+  const SECTIONS = ["towers", "courses", "news"];
   function renderHome() {
-    setHead("Pick your tower", "Four MIST towers, four levels. Open yours for notes, slides, lab sheets and term final questions.");
-    $("head-art").replaceChildren(el("img", { src: "assets/mist.svg", alt: "", width: "92", height: "83" }),
-      el("p", {}, el("strong", {}, "Department of EECE"), "Military Institute of Science", el("br"), "and Technology"));
-    const campus = el("ul", { class: "campus" }, ...["1", "2", "3", "4"].map(level => el("li", { class: "level" },
-      tower(level === "4", TREES[level - 1]),
-      el("h2", {}, `Level ${level}`),
-      el("div", { class: "doors" }, ...["1", "2"].map(t => el("a", { href: `#${level}-${t}`, "aria-label": `Level ${level}, Term ${t}${isReady(`${level}-${t}`) ? "" : ", coming soon"}` },
-        `Term ${t}`, ...(isReady(`${level}-${t}`) ? [] : [el("span", {}, "Soon")])))))));
+    setHead("Notes of the Department of EECE, MIST", "");
+    $("summary").append("Department of Electrical, Electronic and Communication Engineering", el("br"), "Military Institute of Science and Technology");
+    $("head-art").replaceChildren(campus());
     const last = lastSubject();
-    const finals = Object.keys(terms).map(id => [id, terms[id].filter(c => c.files.some(f => f[0] === FINALS))]).filter(([, list]) => list.length);
-    $("content").replaceChildren(campus,
-      ...(last ? [el("p", { class: "resume" }, "Continue where you left off: ", el("a", { href: `#${last[0]}/${slug(last[1])}` }, label(last[1])))] : []),
-      el("section", { class: "finals" }, el("h2", {}, "Term final questions"),
-        el("p", { class: "lead" }, "Jump straight to past papers."),
-        el("dl", {}, ...finals.map(([id, list]) => el("div", {}, el("dt", {}, termName(id)),
-          el("dd", {}, ...list.map(c => el("a", { href: `#${id}/${slug(c)}/finals`, title: label(c) }, c.code || c.name))))))));
+    // The four MIST towers are the four levels.
+    $("content").replaceChildren(
+      el("section", { id: "towers" }, el("h2", {}, "Pick your tower"), el("p", { class: "lead" }, "Four towers, four levels. Choose your term."),
+        el("ul", { class: "campus" }, ...["1", "2", "3", "4"].map(level => el("li", { class: "level" },
+          tower(level === "4", TREES[level - 1]),
+          el("h3", {}, `Level ${level}`),
+          el("div", { class: "doors" }, ...["1", "2"].map(t => el("a", { href: `#${level}-${t}`, "aria-label": `Level ${level}, Term ${t}${isReady(`${level}-${t}`) ? "" : ", coming soon"}` },
+            `Term ${t}`, ...(isReady(`${level}-${t}`) ? [] : [el("span", {}, "Soon")]))))))),
+        ...(last ? [el("p", { class: "resume" }, "Continue where you left off: ", el("a", { href: `#${last[0]}/${slug(last[1])}` }, label(last[1])))] : [])),
+      courseMap(),
+      news());
+    drawLinks();
+  }
+
+  /* Course map: a column for each term, with lines from each course to the ones that build on it. */
+  const pairs = window.MAP.links.trim().split("\n").flatMap(line => {
+    const codes = line.split(">").map(c => c.trim());
+    return codes.slice(1).map((c, i) => [codes[i], c]);
+  });
+  // Every course before (side 0) or after (side 1) this one.
+  function chain(code, side, found = new Set()) {
+    for (const pair of pairs) if (pair[1 - side] === code && !found.has(pair[side])) chain(pair[side], side, found.add(pair[side]));
+    return found;
+  }
+  let area = "";
+  function courseMap() {
+    const names = {};
+    const caption = el("p", { class: "map-note", "aria-live": "polite" });
+    const chips = el("div", { class: "filters", role: "group", "aria-label": "Show one area" });
+    const grid = el("div", { class: "map", id: "map" }, ...Object.keys(terms).map(id => el("section", {},
+      el("h3", {}, el("a", { href: `#${id}` }, el("span", {}, `Level ${id[0]}`), `Term ${id[2]}`)),
+      el("ul", {}, ...terms[id].filter(c => c.code).map(c => {
+        const name = names[c.code] = window.MAP.short[c.code] || c.name;
+        const node = el("a", { class: groupOf(c) === "Labs" ? "node lab" : "node", href: `#${id}/${slug(c)}`, "data-code": c.code }, el("b", {}, c.code), ...(name === c.code ? [] : [name]));
+        return el("li", {}, node);
+      })))));
+    const list = codes => codes.map(c => names[c] || c).join(", ");
+    function show(code) {
+      const lit = code ? new Set([code, ...chain(code, 0), ...chain(code, 1)]) : new Set(window.MAP.areas[area] || []);
+      grid.classList.toggle("focus", lit.size > 0);
+      for (const node of grid.querySelectorAll(".node")) node.classList.toggle("lit", lit.has(node.dataset.code));
+      for (const line of grid.querySelectorAll("path")) line.classList.toggle("lit", lit.has(line.dataset.from) && lit.has(line.dataset.to));
+      const before = pairs.filter(p => p[1] === code).map(p => p[0]), after = pairs.filter(p => p[0] === code).map(p => p[1]);
+      caption.textContent = !code ? "Point at a course to see what it builds on and where it leads. Click to open its notes."
+        : `${names[code]}. ${before.length ? `Builds on: ${list(before)}. ` : ""}${after.length ? `Leads to: ${list(after)}.` : ""}`;
+    }
+    const over = e => show(e.target.closest(".node")?.dataset.code);
+    grid.addEventListener("pointerover", e => { if (e.pointerType === "mouse") over(e); });
+    grid.addEventListener("pointerleave", () => show());
+    grid.addEventListener("focusin", over);
+    grid.addEventListener("focusout", () => show());
+    chips.append(...["", ...Object.keys(window.MAP.areas)].map(name => {
+      const button = el("button", { type: "button", "aria-pressed": String(name === area) }, name || "All");
+      button.addEventListener("click", () => {
+        area = name;
+        for (const b of chips.children) b.setAttribute("aria-pressed", String(b === button));
+        show();
+      });
+      return button;
+    }));
+    show();
+    return el("section", { id: "courses" }, el("h2", {}, "Course map"), el("p", { class: "lead" }, "The whole degree, term by term. Dashed boxes are labs."), chips, caption, grid);
+  }
+  // Lines are measured from the page, so they are drawn after it and again when its size changes.
+  function drawLinks() {
+    const grid = $("map");
+    if (!grid) return;
+    const lit = new Set([...grid.querySelectorAll("path.lit")].map(p => p.dataset.from + p.dataset.to));
+    grid.querySelector("svg")?.remove();
+    const box = grid.getBoundingClientRect();
+    const at = Object.fromEntries([...grid.querySelectorAll(".node")].map(n => [n.dataset.code, n.getBoundingClientRect()]));
+    const paths = pairs.filter(([a, b]) => at[a] && at[b] && at[b].left > at[a].right).map(([a, b]) => {
+      const x1 = at[a].right - box.left, y1 = at[a].top + at[a].height / 2 - box.top, x2 = at[b].left - box.left, y2 = at[b].top + at[b].height / 2 - box.top;
+      const bend = Math.min(40, (x2 - x1) / 2);
+      return `<path class="${x2 - x1 > 60 ? "far" : ""} ${lit.has(a + b) ? "lit" : ""}" data-from="${a}" data-to="${b}" d="M${x1} ${y1}C${x1 + bend} ${y1} ${x2 - bend} ${y2} ${x2} ${y2}"/>`;
+    });
+    grid.insertAdjacentHTML("afterbegin", `<svg aria-hidden="true">${paths.join("")}</svg>`);
+  }
+
+  /* News, and thanks to everyone whose notes are here */
+  function when(date) {
+    const days = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(`${date}T00:00`)) / 864e5);
+    return days <= 0 ? "Today" : days === 1 ? "Yesterday" : days < 8 ? `${days} days ago` : new Date(`${date}T00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  }
+  function findCourse(address) {
+    const [id, name] = address.split("/");
+    return Object.hasOwn(terms, id) ? terms[id].find(c => slug(c) === name) : null;
+  }
+  function news() {
+    const items = window.NEWS.map(n => {
+      const course = n.shared && findCourse(n.shared);
+      const fresh = Date.now() - new Date(`${n.date}T00:00`) < 8 * 864e5;
+      return el("li", {}, el("time", { datetime: n.date }, when(n.date)), el("p", {}, ...(n.by
+        ? [el("strong", {}, n.by), n.batch ? ` (${n.batch})` : "", fresh ? " just shared notes for " : " shared notes for ", course ? el("a", { href: `#${n.shared}` }, label(course)) : n.shared, "."]
+        : [n.link ? el("a", { href: n.link }, n.text) : n.text])));
+    });
+    const more = el("button", { class: "btn", type: "button" }, "Show older news");
+    items.slice(5).forEach(li => { li.hidden = true; });
+    more.addEventListener("click", () => { items.forEach(li => { li.hidden = false; }); more.remove(); });
+    const people = new Set([...window.NEWS.filter(n => n.by).map(n => n.by + (n.batch ? ` (${n.batch})` : "")),
+      ...Object.values(terms).flat().flatMap(c => c.files).flatMap(f => (f[4] ? f[4].split(", ") : []))]);
+    return el("section", { id: "news", class: "news" },
+      el("div", {}, el("h2", {}, "News"), el("ul", { class: "news-list" }, ...items), ...(items.length > 5 ? [more] : [])),
+      el("div", { class: "box" }, el("h2", {}, "Thanks for sharing"), el("p", {}, "Notes on this site were shared by:"),
+        el("ul", { class: "people" }, ...[...people].sort().map(p => el("li", {}, p))),
+        el("p", {}, el("a", { href: "#share" }, "Share yours"), " and your name goes here too.")));
   }
 
   function card(id, course, detail) {
@@ -108,18 +203,26 @@
       : [el("p", { class: "empty" }, "No subjects for this term yet.")]));
   }
 
-  function fileRow([, name, info, url]) {
+  function fileRow([, name, info, url, by], course) {
     const view = viewUrl(info, url);
     const open = view && el("a", { class: "view", href: view, target: "_blank", rel: "noopener", "aria-label": `View ${name}` }, "View");
     open?.addEventListener("click", e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || !$("viewer").showModal) return;
       e.preventDefault();
-      openViewer(name, view, url);
+      openViewer(`${course.code} ${name}`.trim(), view, url);
     });
     return el("li", { class: "file" },
-      el("span", { class: "file-name" }, name),
+      el("span", { class: "file-name" }, name, ...(by ? [el("span", { class: "by" }, `Shared by ${by}`)] : [])),
       el("span", { class: "size" }, info),
       el("span", { class: "actions" }, ...(open ? [open] : []), el("a", { href: url, "aria-label": `Download ${name}` }, "Download")));
+  }
+
+  // Past papers, newest year first.
+  function byYear(course) {
+    const years = {};
+    for (const f of course.files.filter(f => f[0] === FINALS)) (years[f[1].match(/20\d\d/)?.[0] || "Others"] ||= []).push(f);
+    return Object.keys(years).sort((a, b) => (parseInt(b) || 0) - (parseInt(a) || 0)).map(y => el("div", { class: "year" },
+      el("h3", {}, y), el("ul", { class: "files" }, ...years[y].map(f => fileRow(f, course)))));
   }
 
   function renderCourse() {
@@ -131,6 +234,7 @@
     remember(term, course);
 
     const body = el("div", {});
+    if (course.code) body.append(el("p", { class: "syllabus" }, el("strong", {}, "Syllabus: "), ...(course.syllabus ? [el("a", { href: course.syllabus }, "Open")] : ["coming soon"])));
     if (present.length > 1) {
       body.append(el("div", { class: "filters", role: "group", "aria-label": "Filter by type" }, ...["All", ...present].map(t => {
         const button = el("button", { type: "button", "aria-pressed": String(t === type) }, t);
@@ -144,7 +248,7 @@
     }
     body.append(...present.filter(t => type === "All" || t === type).map(t => el("section", { class: "group" },
       el("h2", {}, t),
-      el("ul", { class: "files" }, ...files.filter(f => f[0] === t).map(fileRow)))));
+      ...(t === FINALS ? byYear(course) : [el("ul", { class: "files" }, ...files.filter(f => f[0] === t).map(f => fileRow(f, course)))]))));
     if (!files.length) body.append(el("p", { class: "empty" }, "The files for this subject are coming soon."));
     body.append(el("p", { class: "give" }, "Have something that should be here? ", el("a", { href: `#share/${term}/${slug(course)}` }, "Share it"), "."));
 
@@ -179,7 +283,7 @@
   }
 
   function renderShare() {
-    setHead("Share your notes", "Send what helped you. We check it, then add it for everyone.", [["Home", "#home"]]);
+    setHead("Share your notes", "Send what helped you. We check it, add it for everyone and credit you by name.", [["Home", "#home"]]);
     const subject = el("select", { id: "share-subject" }, el("option", { value: "" }, "Choose a subject"),
       ...Object.entries(terms).filter(([, list]) => list.length).map(([id, list]) => el("optgroup", { label: termName(id) },
         ...list.map(c => el("option", { value: `${id}/${slug(c)}` }, label(c))))), el("option", { value: "other" }, "Another subject"));
@@ -228,7 +332,7 @@
     document.title = here ? `${$("title").textContent} | WattNotes` : "WattNotes: MIST EECE notes";
   }
 
-  // Addresses: #home, #share, #1-1 for a term, #1-1/eece-101 for a subject, #1-1/eece-101/finals for its past papers.
+  // Addresses: #home (or #towers, #courses, #news for a part of it), #share, #1-1 for a term, #1-1/eece-101 for a subject, #1-1/eece-101/finals for its past papers.
   function readHash() {
     const [id, second, third] = location.hash.slice(1).split("/");
     const next = { page: null, term: null, course: null, type: "All", query: "", share: null };
@@ -237,7 +341,7 @@
       next.term = id;
       next.course = terms[id].find(c => slug(c) === second) || null;
       if (third === "finals" && next.course && kindsOf(next.course).includes(FINALS)) next.type = FINALS;
-    } else if (id && id !== "home") return false;
+    } else if (id && id !== "home" && !SECTIONS.includes(id)) return false;
     Object.assign(state, next);
     $("search").value = "";
     return true;
@@ -249,6 +353,11 @@
     render();
     scrollTo(0, 0);
     $("title").focus({ preventScroll: true });
+    toSection();
+  }
+  function toSection() {
+    const id = location.hash.slice(1);
+    if (SECTIONS.includes(id)) $(id)?.scrollIntoView();
   }
 
   /* Viewer: files open on top of the page, and the phone's Back button closes them. */
@@ -297,6 +406,10 @@
   buildMenu();
   readHash();
   render();
+  toSection();
+  // Text takes its final size once the font arrives.
+  document.fonts?.ready.then(() => { drawLinks(); toSection(); });
+  addEventListener("resize", drawLinks);
 
   addEventListener("hashchange", navigate);
   document.addEventListener("click", e => {

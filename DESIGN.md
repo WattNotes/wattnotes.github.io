@@ -24,13 +24,15 @@ Text on orange is always dark, never white: white on this orange is too hard to 
 
 The logo is a page with a folded corner. The W on it is the zigzag of a resistor symbol, with its wires running off both edges. Type is Familjen Grotesk, 400 to 700, body 17px, sentence case.
 
-The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redrawn. The footer says the site is not official. The department logo is still to come.
+The MIST crest (`assets/mist.svg`) and the department logo (`assets/eece.webp`) are never recoloured or redrawn. The footer says the site is not official.
 
 ## 4. Pages
 
-- **Home**: four towers with a door for each term, where you left off, and direct links to past papers.
+- **Home**, in order: the department logo and name with all four towers; Pick your tower, with a door for each term; the course map; news and thanks.
+- **Course map**: a column for each term. Pointing at a course lights up what it builds on and where it leads, and clicking opens it. Areas and links are in `assets/map.js`, worked out from the course contents until the syllabus confirms them. Narrow screens get one row for each term, without lines.
+- **News**: written by hand in `assets/news.js`, which explains how to add a line. Anyone named there also joins the thanks list.
 - **Term**: subject cards in groups: Courses, Labs, For the whole term. No files here.
-- **Subject**: files in sections, with filters. Files open on top of the page, and Back closes them.
+- **Subject**: files in sections, with filters. Term final questions are grouped by year, one file for each exam. A file shows who shared it when that is known. Files open on top of the page, and Back closes them.
 - **Share your notes**: asks for name, student ID (optional) and batch, picks the subject and type, then opens a filled-in GitHub post, which is public. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
 
 ## 5. Do and don't
@@ -43,16 +45,17 @@ The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redr
 
 ## 6. How it is built
 
-- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing) and `app.js` (everything else).
+- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing), `map.js` and `news.js` (content to edit by hand) and `app.js` (everything else).
 - `assets/data.js` lists every course and file. `tools/build_data.py` generates it from `source/`, which stays off GitHub because file names include people's names.
 - Files live in GitHub Releases, one per term, because together they pass the 1 GB limit for a Pages site.
 - GitHub only serves them as downloads, so View uses Google's viewer (PDF and RTF under 25 MB) or Microsoft's (Office files under 10 MB). Larger files and zips have Download only. Google's address must be `viewer?embedded=true`: its other addresses refuse to open inside a page.
+- `tools/split_finals.py` cuts past paper compilations into one file for each course and exam.
 - `tools/receive.py` saves a term from OneDrive, `tools/redact.py` blanks private details, and `tools/publish.py` uploads, checks and deletes the local copies.
 - Held back: textbooks, scanned book chapters, and anything showing a student's name with a roll number or a private phone number.
 
 ## 7. Still to come
 
-The syllabus, which will confirm course names, and the department logo. The CT room (class test timer and seat plan) was taken off for now; it is saved in git under the tag `ct-room`.
+The syllabus for each course. Every subject page has a place for it, which becomes a link once the course has a `syllabus` address in `data.js`. It will also confirm course names and the course map. The CT room (class test timer and seat plan) was taken off for now; it is saved in git under the tag `ct-room`.
 
 ## Ideas taken from
 

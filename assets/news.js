@@ -1,0 +1,12 @@
+// News on the home page, newest first. To add one, copy a line and change it.
+//
+// Someone shared notes:
+//   { date: "2027-01-15", by: "Radmim", batch: "EECE 22", shared: "2-1/eece-201" },
+//   "shared" is the end of the subject's address on the site, after the #.
+//
+// Any other news:
+//   { date: "2027-01-15", text: "The syllabus is here.", link: "#courses" },
+window.NEWS = [
+  { date: "2026-12-28", text: "Term final papers are now sorted by year on every subject page.", link: "#courses" },
+  { date: "2026-12-28", text: "Notes for all eight terms are online, arranged by Md. Mehedi Hasan and Munawar Arif Nitol (EECE 21).", link: "#towers" },
+];

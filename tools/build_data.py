@@ -46,7 +46,8 @@ TITLES = {
     "EECE 473": "Power Electronics", "EECE 405": "Solid State Devices",
     "EECE 435": "Optical Fiber Communication", "EECE 437": "Digital Communication",
     "EECE 439": "Mobile Cellular Communication", "EECE 441": "Random Signals and Processes",
-    "EECE 443": "Satellite Communication", "GEEM 435": "Engineering Ethics and Moral Philosophy",
+    "EECE 443": "Satellite Communication", "EECE 403": "Telecommunication Engineering",
+    "EECE 433": "Microwave Engineering", "EECE 445": "Communication Networks", "GEEM 435": "Engineering Ethics and Moral Philosophy",
     "GEPM 465": "Project Management and Finance",
 }
 SECTIONS = {
@@ -101,13 +102,26 @@ def entries():
             yield term, code, section, renames.get(key, title), ext, length, key
 
 
+def credit(name):
+    """Who shared the file, when its original name says so."""
+    names = load("credits.json")
+    return ", ".join(dict.fromkeys(names[m.lower()] for m in re.findall(rf"(?<![a-z])({'|'.join(names)})(?![a-z])", name, flags=re.I)))
+
+
 def main():
     published = load("published.json")
     terms = {f"{l}-{t}": {} for l in range(1, 5) for t in (1, 2)}
     for term, code, section, title, ext, length, key in entries():
         files = terms["-".join(re.findall(r"\d", term))].setdefault(code, [])
-        if key in published:
-            files.append([SECTIONS[section], title, f"{ext}, {size(length)}", published[key]])
+        # Past papers come from split_finals.py instead, one file per exam.
+        if key in published and section != "Term Final Questions":
+            by = credit(key.rpartition("/")[2])
+            files.append([SECTIONS[section], title, f"{ext}, {size(length)}", published[key]] + ([by] if by else []))
+    for term, code, title, length, url in load("finals.json"):
+        terms[term].setdefault(code, []).append(["Term final questions", title, f"PDF, {size(length)}", url])
+    for subjects in terms.values():
+        if not subjects.get("Term General", True):
+            del subjects["Term General"]
     out = {}
     for term, subjects in terms.items():
         out[term] = []
@@ -117,7 +131,7 @@ def main():
                               "name": "Whole term" if shared else TITLES.get(code, code),
                               "files": sorted(subjects[code], key=lambda f: natural(f[1]))})
     js = ("// Built by tools/build_data.py. Do not edit by hand.\n"
-          "// File format: [section, name, type and size, url]\nwindow.NOTES = ")
+          "// File format: [section, name, type and size, url, who shared it if known]\nwindow.NOTES = ")
     draft = any(not any(c["files"] for c in s) for s in out.values())
     (ROOT / "assets/data.js").write_text(
         js + json.dumps({"draft": draft, "semesters": out}, ensure_ascii=False, indent=1) + ";\n",
