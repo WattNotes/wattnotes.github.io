@@ -186,7 +186,15 @@
     subject.value = state.share || "";
     if (subject.selectedIndex < 0) subject.value = "";
     const kind = el("select", { id: "share-kind" }, ...TYPES.map(t => el("option", {}, t)));
+    const who = [["Name", "name", "name"], ["Student ID (optional)", "id", "off"], ["Batch", "batch", "off"]].map(([text, key, fill]) => {
+      const input = el("input", { id: `share-${key}`, type: "text", autocomplete: fill, maxlength: "60" });
+      input.required = key !== "id";
+      return { key, input, field: el("div", { class: "field" }, el("label", { for: input.id }, text), input) };
+    });
     const form = el("form", { class: "share-form" },
+      // A Google Form asks for these itself and keeps them private.
+      ...(SHARE_FORM ? [] : [...who.map(w => w.field),
+        el("p", { class: "hint" }, "Your name, ID and batch will show on a public GitHub page. Leave the ID empty if you don't want it seen.")]),
       el("div", { class: "field" }, el("label", { for: "share-subject" }, "Subject"), subject),
       el("div", { class: "field" }, el("label", { for: "share-kind" }, "What is it?"), kind),
       el("button", { class: "btn main", type: "submit" }, SHARE_FORM ? "Open the upload form" : "Continue on GitHub"),
@@ -197,12 +205,13 @@
       const [id] = subject.value.split("/");
       const name = subject.selectedOptions[0].textContent;
       const title = `Notes: ${name}${Object.hasOwn(terms, id) ? ` (${termName(id)})` : ""}, ${kind.value}`;
-      const text = "Attach your files here, or paste a Google Drive link.\n\nFiles:\n\nTeacher or batch (optional):\n";
+      const [by, sid, batch] = who.map(w => w.input.value.trim());
+      const text = `Name: ${by}\n${sid ? `ID: ${sid}\n` : ""}Batch: ${batch}\n\nAttach your files here, or paste a Google Drive link.\n\nFiles:\n\nTeacher (optional):\n`;
       open(SHARE_FORM || `${ISSUES}?${new URLSearchParams({ title, body: text })}`, "_blank", "noopener");
     });
     $("content").replaceChildren(el("div", { class: "share" }, form,
       el("section", { class: "box" }, el("h2", {}, "Before you send"),
-        el("ul", {}, ...["Cover names, roll numbers and phone numbers.", "Send your own notes, or ask the person who wrote them.",
+        el("ul", {}, ...["Cover names, roll numbers and phone numbers inside your files.", "Send your own notes, or ask the person who wrote them.",
           "Skip textbooks and solution manuals. We can't publish them.", "Clear scans help. PDF works best."].map(t => el("li", {}, t))))));
   }
 

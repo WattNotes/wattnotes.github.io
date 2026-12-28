@@ -163,7 +163,7 @@ main { flex: 1; padding-block: 32px 64px; }
 .field label { font-size: 15px; font-weight: 600; }
 .share { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: start; }
 .share-form { display: grid; gap: 18px; justify-items: start; }
-.share-form .field, .share-form select { width: 100%; }
+.share-form .field, .share-form select, .share-form input { width: 100%; }
 .hint { color: var(--ash); }
 .box { padding: 22px; background: var(--tint); border-radius: 10px; }
 .box h2 { font-size: 20px; }

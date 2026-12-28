@@ -31,7 +31,7 @@ The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redr
 - **Home**: four towers with a door for each term, where you left off, and direct links to past papers.
 - **Term**: subject cards in groups: Courses, Labs, For the whole term. No files here.
 - **Subject**: files in sections, with filters. Files open on top of the page, and Back closes them.
-- **Share your notes**: picks the subject and type, then opens a filled-in GitHub post. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
+- **Share your notes**: asks for name, student ID (optional) and batch, picks the subject and type, then opens a filled-in GitHub post, which is public. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
 
 ## 5. Do and don't
 
