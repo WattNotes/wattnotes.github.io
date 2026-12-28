@@ -36,6 +36,7 @@ Familjen Grotesk throughout, 400 to 700. Body 17px, page title up to 44px. Sente
 - **Side menu**: all terms on a term page, or all subjects of the term on a subject page.
 - **File row**: name, type and size, View and Download. Only ever shown inside a subject page.
 - **Filters**: All, plus one per section the subject has.
+- **Footer**: what the site is, links to every term, and the credits (website: Sadman Rahman; resources: Munawar and Mehedi Hasan).
 - **Previous and next**: steps through the subjects of a term.
 
 ## 5. Pages

@@ -118,6 +118,7 @@ footer { background: var(--tint); border-top: 3px solid var(--orange); }
 .foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 32px 48px; padding-block: 32px; font-size: 16px; }
 .foot-brand { display: flex; gap: 14px; align-items: flex-start; max-width: 380px; }
 .foot-brand img { border-radius: 8px; }
+.credits { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 32px; padding-top: 16px; border-top: 1px solid var(--line); }
 #foot-terms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 #foot-terms h2 { font-size: 16px; }
 #foot-terms a { display: block; padding: 8px 0; color: var(--ink); }
