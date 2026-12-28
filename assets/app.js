@@ -213,7 +213,7 @@
       (batches[batch] ||= []).push(name);
     }
     return el("section", { class: "thanks" }, el("h2", {}, "Thanks for sharing your notes"),
-      el("dl", {}, ...Object.keys(batches).sort().map(b => el("div", {}, el("dt", {}, b), el("dd", {}, batches[b].sort((x, y) => place(x) - place(y)).join(", "))))),
+      el("dl", {}, ...window.THANKS_BATCHES.map(([b, text]) => el("div", {}, el("dt", {}, b), el("dd", {}, text))), ...Object.keys(batches).sort().map(b => el("div", {}, el("dt", {}, b), el("dd", {}, batches[b].sort((x, y) => place(x) - place(y)).join(", "))))),
       el("p", {}, el("a", { href: "#share" }, "Share yours"), " and your name goes here too."));
   }
 
