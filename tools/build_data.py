@@ -43,6 +43,11 @@ TITLES = {
     "EECE 318": "VLSI Lab", "GERM 352": "Research Methodology",
     "EECE 401": "Control Systems", "EECE 407": "Artificial Intelligence and Machine Learning",
     "EECE 451": "Semiconductor Processing", "EECE 457": "VLSI II", "EECE 459": "Optoelectronics",
+    "EECE 473": "Power Electronics", "EECE 405": "Solid State Devices",
+    "EECE 435": "Optical Fiber Communication", "EECE 437": "Digital Communication",
+    "EECE 439": "Mobile Cellular Communication", "EECE 441": "Random Signals and Processes",
+    "EECE 443": "Satellite Communication", "GEEM 435": "Engineering Ethics and Moral Philosophy",
+    "GEPM 465": "Project Management and Finance",
 }
 SECTIONS = {
     "Class Notes": "Class notes", "Hand notes": "Hand notes",

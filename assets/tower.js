@@ -21,7 +21,7 @@ window.Watt = (() => {
   }
   const base = side => rect(`wall-${side}`, 0, 0, 100, 42) + [10, 32, 54, 76].map(x => rect("glass", x, 13, 14, 16)).join("");
 
-  // Seen from above one corner, like the campus photo. The 60 .win windows run floor by floor from the top.
+  // Seen from above one corner, like the campus photo.
   function tower(sign, trees = []) {
     const holder = document.createElement("div");
     const t = 0.364; // slope of the walls
@@ -34,11 +34,7 @@ window.Watt = (() => {
       <g transform="matrix(1 ${-t} 0 1 120 54)">${wall("right")}${sign ? '<text class="sign" x="5" y="10.5">MIST</text>' : ""}</g>
       ${trees.map(([x, y, r]) => `<path class="trunk" d="M${x} ${y}v${-r * 1.6}"/><circle class="tree" cx="${x}" cy="${y - r * 2}" r="${r}"/>`).join("")}
     </svg>`;
-    const svg = holder.firstElementChild;
-    const wins = [...svg.querySelectorAll(".win")];
-    // Left and right walls are drawn one after the other; put matching floors together.
-    svg.windows = wins.slice(0, 30).flatMap((_, i) => (i % 3 ? [] : [...wins.slice(i, i + 3), ...wins.slice(i + 30, i + 33)]));
-    return svg;
+    return holder.firstElementChild;
   }
 
   return { el, tower };

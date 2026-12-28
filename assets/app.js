@@ -5,7 +5,6 @@
   const TYPES = ["Class notes", "Hand notes", "Slides and sheets", "Lab sheets", "Lab reports",
     "Code and simulations", "Quiz and viva", "Class tests and assignments", "Term final questions", "Extras"];
   const FINALS = "Term final questions";
-  const TESTS = "Class tests and assignments";
   // Paste a Google Form link here to collect notes there instead of on GitHub.
   const SHARE_FORM = "";
   const ISSUES = "https://github.com/knfaisal/WattNotes/issues/new";
@@ -145,7 +144,6 @@
     }
     body.append(...present.filter(t => type === "All" || t === type).map(t => el("section", { class: "group" },
       el("h2", {}, t),
-      ...(t === TESTS ? [el("p", { class: "lead" }, "Practising? ", el("a", { href: "#ct" }, "Time yourself in the CT room"), ".")] : []),
       el("ul", { class: "files" }, ...files.filter(f => f[0] === t).map(fileRow)))));
     if (!files.length) body.append(el("p", { class: "empty" }, "The files for this subject are coming soon."));
     body.append(el("p", { class: "give" }, "Have something that should be here? ", el("a", { href: `#share/${term}/${slug(course)}` }, "Share it"), "."));
@@ -180,11 +178,6 @@
       : el("p", { class: "empty" }, "No match. Try a shorter word, or choose a term from the menu."));
   }
 
-  function renderCt() {
-    setHead("CT room", "Run a class test, or practise for one. The tower goes dark as the time runs out.", [["Home", "#home"]]);
-    $("content").replaceChildren(window.CT.view());
-  }
-
   function renderShare() {
     setHead("Share your notes", "Send what helped you. We check it, then add it for everyone.", [["Home", "#home"]]);
     const subject = el("select", { id: "share-subject" }, el("option", { value: "" }, "Choose a subject"),
@@ -213,7 +206,7 @@
           "Skip textbooks and solution manuals. We can't publish them.", "Clear scans help. PDF works best."].map(t => el("li", {}, t))))));
   }
 
-  const PAGES = { ct: renderCt, share: renderShare };
+  const PAGES = { share: renderShare };
   function render() {
     if (state.query) renderSearch();
     else if (state.page) PAGES[state.page]();
@@ -226,7 +219,7 @@
     document.title = here ? `${$("title").textContent} | WattNotes` : "WattNotes: MIST EECE notes";
   }
 
-  // Addresses: #home, #ct, #share, #1-1 for a term, #1-1/eece-101 for a subject, #1-1/eece-101/finals for its past papers.
+  // Addresses: #home, #share, #1-1 for a term, #1-1/eece-101 for a subject, #1-1/eece-101/finals for its past papers.
   function readHash() {
     const [id, second, third] = location.hash.slice(1).split("/");
     const next = { page: null, term: null, course: null, type: "All", query: "", share: null };

@@ -1,10 +1,10 @@
 # WattNotes design
 
-A public notes library for MIST EECE: 4 levels, 8 terms, hosted free on GitHub Pages. Terms are being added one at a time.
+A public notes library for MIST EECE: 4 levels, 8 terms, hosted free on GitHub Pages.
 
 ## 1. The idea
 
-The MIST campus has four towers, and the course has four levels. Each tower is the way into a level. In dark mode the campus is at night and the windows are lit. In the CT room the same tower is the clock: 60 windows go dark, floor by floor, as the time runs out.
+The MIST campus has four towers, and the course has four levels. Each tower is the way into a level. In dark mode the campus is at night and the windows are lit.
 
 ## 2. Colour
 
@@ -31,7 +31,6 @@ The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redr
 - **Home**: four towers with a door for each term, where you left off, and direct links to past papers.
 - **Term**: subject cards in groups: Courses, Labs, For the whole term. No files here.
 - **Subject**: files in sections, with filters. Files open on top of the page, and Back closes them.
-- **CT room**: timer (projector view, bells at 5 minutes, 1 minute and the end) and a printable seat plan (spread apart, shuffled or in order). Saved only in that browser.
 - **Share your notes**: picks the subject and type, then opens a filled-in GitHub post. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
 
 ## 5. Do and don't
@@ -44,7 +43,7 @@ The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redr
 
 ## 6. How it is built
 
-- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing), `ct.js` (CT room), `app.js` (everything else).
+- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing) and `app.js` (everything else).
 - `assets/data.js` lists every course and file. `tools/build_data.py` generates it from `source/`, which stays off GitHub because file names include people's names.
 - Files live in GitHub Releases, one per term, because together they pass the 1 GB limit for a Pages site.
 - GitHub only serves them as downloads, so View uses Google's viewer (PDF and RTF under 25 MB) or Microsoft's (Office files under 10 MB). Larger files and zips have Download only. Google's address must be `viewer?embedded=true`: its other addresses refuse to open inside a page.
@@ -53,8 +52,8 @@ The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redr
 
 ## 7. Still to come
 
-The syllabus, which will confirm course names, and the remaining terms.
+The syllabus, which will confirm course names, and the department logo. The CT room (class test timer and seat plan) was taken off for now; it is saved in git under the tag `ct-room`.
 
 ## Ideas taken from
 
-BRACU Vault (light and dark, theory and lab split), NSUmate (student tools beside notes) and CT Admin by Dr. Sajid Muhaimin Choudhury (timer with seat plan). Ideas only: no code, text or images were copied. The towers are drawn from a photo on mist.ac.bd.
+BRACU Vault (light and dark, theory and lab split) and NSUmate (simple navigation). Ideas only: no code, text or images were copied. The towers are drawn from a photo on mist.ac.bd.
