@@ -12,7 +12,7 @@ window.NEWS = [
 ];
 
 // Thanked on the home page even though no file carries their name.
-window.THANKS = ["Nuha (EECE 20)", "Sadman (EECE 20)"];
+window.THANKS = ["Aabira (EECE 20)", "Irtiza (EECE 20)", "Nuha (EECE 20)", "Simin (EECE 20)", "Sadman (EECE 20)"];
 // Batches thanked as a whole, shown above the names.
 window.THANKS_BATCHES = [["EECE 1 to 19", "Every earlier batch, for the notes and questions they passed down"]];
 // Names are in alphabetical order, except these.
