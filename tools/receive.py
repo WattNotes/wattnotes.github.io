@@ -13,6 +13,7 @@ ORIGIN = "https://mistedu-my.sharepoint.com"
 want = {f"{p}/{n}": s for source in ("mahi-files.json", "bsc-files.json")
         for p, n, s in json.loads((ROOT / "source" / source).read_text(encoding="utf-8"))
         if p.split("/")[0] in sys.argv[1:] and not p.endswith("/Books")}
+want = {k: s for k, s in want.items() if not ((ROOT / "downloads" / k).is_file() and (ROOT / "downloads" / k).stat().st_size == s)}  # Resume.
 base = (ROOT / "downloads").resolve()
 
 
@@ -30,7 +31,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         name = urllib.parse.unquote(self.path[1:])
         data = self.rfile.read(int(self.headers["Content-Length"]))
-        if self.headers.get("Origin") != ORIGIN or name not in want or ".." in name:
+        if self.headers.get("Origin") != ORIGIN or name not in want or ".." in name.split("/"):
             return self.reply(403)
         if len(data) != want[name]:
             print("size mismatch", name, len(data), want[name], flush=True)

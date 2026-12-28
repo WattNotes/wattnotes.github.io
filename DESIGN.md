@@ -1,78 +1,60 @@
 # WattNotes design
 
-A public notes library for the department: 4 levels, 8 terms, hosted free on GitHub Pages.
+A public notes library for MIST EECE: 4 levels, 8 terms, hosted free on GitHub Pages. Terms are being added one at a time.
 
-Status: **second version, terms being added one at a time**. "WattNotes" is taken from the project folder name and can change.
+## 1. The idea
 
-## 1. Theme and atmosphere
-
-A clean university department site, modelled on the structure of the BUET EEE website: white header with menus, a pale title band with line art, thin-bordered cards, a side menu and a full footer. It keeps WattNotes' own white and orange, name, icon and circuit drawing. No BUET or MIST logo or artwork is used, and the footer says the site is not official.
+The MIST campus has four towers, and the course has four levels. Each tower is the way into a level. In dark mode the campus is at night and the windows are lit. In the CT room the same tower is the clock: 60 windows go dark, floor by floor, as the time runs out.
 
 ## 2. Colour
 
-| Token | Value | Use |
-|---|---|---|
-| `--paper` | `#FFFFFF` | Page background |
-| `--orange` | `#FF6A13` | Icon, View buttons, footer rule |
-| `--rust` | `#B83D00` | Links, course codes, line art, selected filter |
-| `--tint` | `#FFF4EC` | Title band, footer, notice box, hover |
-| `--tint-2` | `#FFE3D0` | Current item in a menu |
-| `--ink` | `#24140B` | Text |
-| `--ash` | `#6E584B` | Secondary text |
-| `--line` / `--edge` | `#ECDFD6` / `#94796A` | Dividers / control borders |
+White and orange by day, black and orange by night. The site follows the device setting until the visitor picks a mode. All colours are tokens at the top of `assets/styles.css`, with a dark set under `[data-theme="dark"]`.
 
-Text on orange is always ink, never white: white on this orange is too hard to read.
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| `--paper` | `#FFFFFF` | `#0E0C0B` | Page |
+| `--orange` | `#FF6A13` | same | Main buttons, ground line, lit windows |
+| `--rust` | `#B83D00` | `#FF9A5C` | Links, course codes, selected filter |
+| `--tint` / `--tint-2` | `#FFF4EC` / `#FFE3D0` | `#191412` / `#3A2314` | Title band, footer / hover and current item |
+| `--ink` / `--ash` | `#1C100A` / `#6E584B` | `#FBF1EA` / `#C4B0A3` | Text / secondary text |
 
-## 3. Typography
+Text on orange is always dark, never white: white on this orange is too hard to read.
 
-Familjen Grotesk throughout, 400 to 700. Body 17px, page title up to 44px. Sentence case everywhere.
+## 3. Logo and type
 
-## 4. Components
+The logo is a page with a folded corner. The W on it is the zigzag of a resistor symbol, with its wires running off both edges. Type is Familjen Grotesk, 400 to 700, body 17px, sentence case.
 
-- **Header**: icon and name, a menu per level with its two terms, and search. Stays in view on desktop. On phones the menus sit behind a Menu button.
-- **Title band**: breadcrumb, page title, one line of detail, circuit drawing (hidden on phones).
-- **Term tiles**: eight on the home page, with a file count or "Coming soon".
-- **Subject card**: code, name and file count. The whole card is a link.
-- **Side menu**: all terms on a term page, or all subjects of the term on a subject page.
-- **File row**: name, type and size, View and Download. Only ever shown inside a subject page.
-- **Filters**: All, plus one per section the subject has.
-- **Footer**: what the site is, links to every term, and the credits (website: Sadman Rahman; resources: Munawar and Mehedi Hasan).
-- **Previous and next**: steps through the subjects of a term.
+The MIST crest (`assets/mist.svg`) is the official one, never recoloured or redrawn. The footer says the site is not official. The department logo is still to come.
 
-## 5. Pages
+## 4. Pages
 
-- **Home**: term tiles, subjects that have term final questions, and which terms are ready.
-- **Term**: subject cards only. No files here.
-- **Subject**: materials in sections: Class notes, Hand notes, Slides and sheets, Lab sheets, Lab reports, Code and simulations, Quiz and viva, Class tests and assignments, Term final questions, Extras. A section appears only if it has files.
-- **Labs** are subjects of their own, never a section of the theory subject.
-- **Whole term** comes last, for files that cover several subjects.
+- **Home**: four towers with a door for each term, where you left off, and direct links to past papers.
+- **Term**: subject cards in groups: Courses, Labs, For the whole term. No files here.
+- **Subject**: files in sections, with filters. Files open on top of the page, and Back closes them.
+- **CT room**: timer (projector view, bells at 5 minutes, 1 minute and the end) and a printable seat plan (spread apart, shuffled or in order). Saved only in that browser.
+- **Share your notes**: picks the subject and type, then opens a filled-in GitHub post. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
 
-## 6. Do and don't
+## 5. Do and don't
 
-- Do keep any file within three clicks, and give every term and subject its own link.
-- Do show file size: many students are on mobile data.
+- Do give every term and subject its own link, and show file size: many students are on mobile data.
+- Do put each thing in one place. The header has the menu, so pages don't repeat it.
+- Don't show how many files there are.
 - Don't add gradients, glows, emoji icons or a second accent colour.
-- Don't list files on the home or term page.
+- Buttons are at least 44px high. Everything works by keyboard. No sideways scrolling on phones.
 
-## 7. Responsive and accessible
+## 6. How it is built
 
-- Side menus drop below the content under 1000px.
-- Buttons are at least 44px high. Everything works by keyboard with a visible focus ring.
-
-## 8. How it is built
-
-- Plain HTML, CSS and JavaScript. No build step, so future batches can maintain it.
-- `assets/data.js` lists every course and file. `tools/build_data.py` generates it from the file lists in `source/`, which stays off GitHub because file names include people's names.
-- **Viewing**: GitHub only serves release files as downloads, so View opens them in Google's viewer (PDF and RTF under 25 MB) or Microsoft's (Word, PowerPoint, Excel under 10 MB). Larger files and zips have Download only.
-- The files live in GitHub Releases, one release per term, because together they pass the 1 GB limit for a Pages site. A file can be removed there completely if someone asks.
-- `tools/receive.py` saves a term from OneDrive and `tools/publish.py` uploads it, checks it and deletes the local copies.
+- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing), `ct.js` (CT room), `app.js` (everything else).
+- `assets/data.js` lists every course and file. `tools/build_data.py` generates it from `source/`, which stays off GitHub because file names include people's names.
+- Files live in GitHub Releases, one per term, because together they pass the 1 GB limit for a Pages site.
+- GitHub only serves them as downloads, so View uses Google's viewer (PDF and RTF under 25 MB) or Microsoft's (Office files under 10 MB). Larger files and zips have Download only. Google's address must be `viewer?embedded=true`: its other addresses refuse to open inside a page.
+- `tools/receive.py` saves a term from OneDrive, `tools/redact.py` blanks private details, and `tools/publish.py` uploads, checks and deletes the local copies.
 - Held back: textbooks, scanned book chapters, and anything showing a student's name with a roll number or a private phone number.
-- Adding notes later means adding files and running that script again.
 
-## Still to come
+## 7. Still to come
 
-The department syllabus will be supplied later. Course codes and placement come from the notes folders. Course names were worked out from the files, so the syllabus needs to confirm them, and may add its own section to each course page.
+The syllabus, which will confirm course names, and the remaining terms.
 
-## Sources
+## Ideas taken from
 
-Layout reference: https://eee.buet.ac.bd (structure only, no code, logo or images copied). The section format follows `VoltAgent/awesome-claude-design`.
+BRACU Vault (light and dark, theory and lab split), NSUmate (student tools beside notes) and CT Admin by Dr. Sajid Muhaimin Choudhury (timer with seat plan). Ideas only: no code, text or images were copied. The towers are drawn from a photo on mist.ac.bd.

@@ -3,9 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>WattNotes: notes for every term</title>
-  <meta name="description" content="EECE notes, slides, lab sheets and term final questions for Level 1 to Level 4.">
+  <title>WattNotes: MIST EECE notes</title>
+  <meta name="description" content="EECE notes, slides, lab sheets and term final questions for Level 1 to Level 4 at MIST.">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <script>
+    // Runs before the page is drawn, so dark mode never flashes white.
+    try { document.documentElement.dataset.theme = localStorage.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch { document.documentElement.dataset.theme = "light"; }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
@@ -17,32 +22,34 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="#home">
-        <img src="assets/icon.svg" alt="" width="44" height="44">
-        <span><strong>WattNotes</strong><span class="brand-sub">EECE notes library</span></span>
+        <img src="assets/icon.svg" alt="" width="42" height="42">
+        <span><strong>WattNotes</strong><span class="brand-sub">MIST EECE</span></span>
       </a>
       <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-      <nav class="nav" id="nav" aria-label="Levels and terms"><ul id="nav-list"></ul></nav>
+      <nav class="nav" id="nav" aria-label="Main">
+        <button class="nav-top" id="terms-button" type="button" aria-expanded="false" aria-controls="terms-menu">Terms</button>
+        <div class="terms-menu" id="terms-menu" hidden></div>
+        <a class="nav-link" href="#ct">CT room</a>
+        <a class="nav-link share-link" href="#share">Share your notes</a>
+      </nav>
       <form class="search" role="search" id="search-form">
         <label class="sr" for="search">Search all notes</label>
         <input id="search" type="search" placeholder="Search a subject or file" autocomplete="off">
       </form>
+      <button class="theme" id="theme" type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/><path class="sun" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M19.8 4.2l-2.1 2.1M6.3 17.7l-2.1 2.1"/></svg>
+      </button>
     </div>
   </header>
 
-  <div class="page-head">
+  <div class="page-head" id="page-head">
     <div class="wrap page-head-inner">
       <div>
         <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
         <h1 id="title" tabindex="-1"></h1>
         <p id="summary" aria-live="polite"></p>
       </div>
-      <svg class="art" viewBox="0 0 420 180" aria-hidden="true">
-        <path class="art-grid" d="M30 0V180M60 0V180M90 0V180M120 0V180M150 0V180M180 0V180M210 0V180M240 0V180M270 0V180M300 0V180M330 0V180M360 0V180M390 0V180M0 30H420M0 60H420M0 90H420M0 120H420M0 150H420"/>
-        <path class="art-line" d="M60 72V45H84C84 26 104 26 104 45C104 26 124 26 124 45C124 26 144 26 144 45H232L238 34L250 56L262 34L274 56L286 34L292 45H360V78M348 78H372M348 88H372M360 88V150H60V108M210 45V80M210 104V150M198 80H222L210 104ZM198 104H222"/>
-        <circle class="art-line" cx="60" cy="90" r="18"/>
-        <path class="art-wave" d="M48 90C52 78 56 78 60 90S68 102 72 90"/>
-        <circle class="art-dot" cx="210" cy="45" r="4"/><circle class="art-dot" cx="210" cy="150" r="4"/>
-      </svg>
+      <div class="head-art" id="head-art"></div>
     </div>
   </div>
 
@@ -51,15 +58,27 @@
   <footer>
     <div class="wrap foot">
       <div class="foot-brand">
-        <img src="assets/icon.svg" alt="" width="48" height="48">
-        <p><strong>WattNotes</strong><br>Made by EECE students, for EECE students. This is not an official MIST website.</p>
+        <img src="assets/mist.svg" alt="MIST crest" width="84" height="76">
+        <p>Made by students of the Department of Electrical, Electronic and Communication Engineering, MIST. This is not an official MIST website.</p>
       </div>
-      <nav id="foot-terms" aria-label="All terms"></nav>
       <p class="credits"><span>Website done by <strong>Sadman Rahman</strong></span><span>Resources arranged by <strong>Munawar</strong> and <strong>Mehedi Hasan</strong></span></p>
     </div>
   </footer>
 
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <h2 id="viewer-title"></h2>
+      <a id="viewer-tab" target="_blank" rel="noopener">New tab</a>
+      <a id="viewer-download">Download</a>
+      <button id="viewer-close" type="button">Close</button>
+    </div>
+    <p class="viewer-note">Opening the file. Slides and Word files can take up to half a minute. If it stays blank, use Download.</p>
+    <iframe id="viewer-frame" title="File preview"></iframe>
+  </dialog>
+
   <script src="assets/data.js"></script>
+  <script src="assets/tower.js"></script>
+  <script src="assets/ct.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

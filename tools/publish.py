@@ -11,7 +11,7 @@ from build_data import ROOT, SKIP, entries, is_held, load, main as build
 REPO = "knfaisal/WattNotes"
 term, go = sys.argv[1], "--go" in sys.argv
 tag = "level-{}-term-{}".format(*re.findall(r"\d", term))
-held = load("held-back.json")
+held, redacted = load("held-back.json"), load("redacted.json")
 
 
 def gh(*args):
@@ -35,7 +35,7 @@ for t, code, section, title, ext, length, key in entries():
     path = ROOT / "downloads" / key
     if is_held(key, held):
         held_keys.append(key)
-    elif not path.is_file() or path.stat().st_size != length:
+    elif not path.is_file() or path.stat().st_size != redacted.get(key, length):
         missing.append(key)
     else:
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
