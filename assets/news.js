@@ -7,6 +7,9 @@
 // Any other news:
 //   { date: "2027-01-15", text: "The syllabus is here.", link: "#courses" },
 window.NEWS = [
-  { date: "2026-12-28", text: "Term final papers are now sorted by year on every subject page.", link: "#courses" },
+  { date: "2026-12-28", text: "Term final papers are now sorted by year on every subject page.", link: "#towers" },
   { date: "2026-12-28", text: "Notes for all eight terms are online, arranged by Md. Mehedi Hasan and Munawar Arif Nitol (EECE 21).", link: "#towers" },
 ];
+
+// Thanked on the home page even though no file carries their name.
+window.THANKS = ["Nuha (EECE 20)", "Sadman Rahman (EECE 20)"];

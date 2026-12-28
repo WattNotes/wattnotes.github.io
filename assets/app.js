@@ -81,79 +81,100 @@
     const last = lastSubject();
     // The four MIST towers are the four levels.
     $("content").replaceChildren(
-      el("section", { id: "towers" }, el("h2", {}, "Pick your tower"), el("p", { class: "lead" }, "Four towers, four levels. Choose your term."),
+      el("div", { class: "top" }, el("section", { id: "towers" }, el("h2", {}, "Pick your tower"), el("p", { class: "lead" }, "Four towers, four levels. Choose your term."),
         el("ul", { class: "campus" }, ...["1", "2", "3", "4"].map(level => el("li", { class: "level" },
           tower(level === "4", TREES[level - 1]),
           el("h3", {}, `Level ${level}`),
           el("div", { class: "doors" }, ...["1", "2"].map(t => el("a", { href: `#${level}-${t}`, "aria-label": `Level ${level}, Term ${t}${isReady(`${level}-${t}`) ? "" : ", coming soon"}` },
             `Term ${t}`, ...(isReady(`${level}-${t}`) ? [] : [el("span", {}, "Soon")]))))))),
-        ...(last ? [el("p", { class: "resume" }, "Continue where you left off: ", el("a", { href: `#${last[0]}/${slug(last[1])}` }, label(last[1])))] : [])),
+        ...(last ? [el("p", { class: "resume" }, "Continue where you left off: ", el("a", { href: `#${last[0]}/${slug(last[1])}` }, label(last[1])))] : [])), news()),
       courseMap(),
-      news());
+      thanks());
     drawLinks();
   }
 
-  /* Course map: a column for each term, with lines from each course to the ones that build on it. */
-  const pairs = window.MAP.links.trim().split("\n").flatMap(line => {
+  /* Course map: one area at a time, a column for each term, with lines to the courses that build on each. */
+  const found = {}, lab = {};
+  for (const id in terms) for (const c of terms[id]) if (c.code) found[c.code] = { id, name: window.MAP.short[c.code] || c.name, isLab: groupOf(c) === "Labs", href: `#${id}/${slug(c)}` };
+  const links = window.MAP.links.trim().split("\n").flatMap(line => {
     const codes = line.split(">").map(c => c.trim());
     return codes.slice(1).map((c, i) => [codes[i], c]);
-  });
+  }).filter(pair => pair.every(c => found[c]));
+  // A lab in the same term sits inside its course's box, so it needs no box or line of its own.
+  for (const [a, b] of links) if (found[b].isLab && !found[a].isLab && found[a].id === found[b].id) lab[a] = b;
+  const owner = code => Object.keys(lab).find(c => lab[c] === code) || code;
+  const pairs = links.map(pair => pair.map(owner)).filter(([a, b]) => a !== b);
   // Every course before (side 0) or after (side 1) this one.
-  function chain(code, side, found = new Set()) {
-    for (const pair of pairs) if (pair[1 - side] === code && !found.has(pair[side])) chain(pair[side], side, found.add(pair[side]));
-    return found;
+  function chain(code, side, seen = new Set()) {
+    for (const pair of pairs) if (pair[1 - side] === code && !seen.has(pair[side])) chain(pair[side], side, seen.add(pair[side]));
+    return seen;
   }
-  let area = "";
+
+  let area = Object.keys(window.MAP.areas)[0];
   function courseMap() {
-    const names = {};
-    const caption = el("p", { class: "map-note", "aria-live": "polite" });
-    const chips = el("div", { class: "filters", role: "group", "aria-label": "Show one area" });
-    const grid = el("div", { class: "map", id: "map" }, ...Object.keys(terms).map(id => el("section", {},
-      el("h3", {}, el("a", { href: `#${id}` }, el("span", {}, `Level ${id[0]}`), `Term ${id[2]}`)),
-      el("ul", {}, ...terms[id].filter(c => c.code).map(c => {
-        const name = names[c.code] = window.MAP.short[c.code] || c.name;
-        const node = el("a", { class: groupOf(c) === "Labs" ? "node lab" : "node", href: `#${id}/${slug(c)}`, "data-code": c.code }, el("b", {}, c.code), ...(name === c.code ? [] : [name]));
-        return el("li", {}, node);
-      })))));
-    const list = codes => codes.map(c => names[c] || c).join(", ");
-    function show(code) {
-      const lit = code ? new Set([code, ...chain(code, 0), ...chain(code, 1)]) : new Set(window.MAP.areas[area] || []);
-      grid.classList.toggle("focus", lit.size > 0);
-      for (const node of grid.querySelectorAll(".node")) node.classList.toggle("lit", lit.has(node.dataset.code));
-      for (const line of grid.querySelectorAll("path")) line.classList.toggle("lit", lit.has(line.dataset.from) && lit.has(line.dataset.to));
-      const before = pairs.filter(p => p[1] === code).map(p => p[0]), after = pairs.filter(p => p[0] === code).map(p => p[1]);
-      caption.textContent = !code ? "Point at a course to see what it builds on and where it leads. Click to open its notes."
-        : `${names[code]}. ${before.length ? `Builds on: ${list(before)}. ` : ""}${after.length ? `Leads to: ${list(after)}.` : ""}`;
-    }
-    const over = e => show(e.target.closest(".node")?.dataset.code);
-    grid.addEventListener("pointerover", e => { if (e.pointerType === "mouse") over(e); });
-    grid.addEventListener("pointerleave", () => show());
-    grid.addEventListener("focusin", over);
-    grid.addEventListener("focusout", () => show());
-    chips.append(...["", ...Object.keys(window.MAP.areas)].map(name => {
-      const button = el("button", { type: "button", "aria-pressed": String(name === area) }, name || "All");
+    const holder = el("div", { class: "map", id: "map" });
+    const chips = el("div", { class: "filters", role: "group", "aria-label": "Choose an area" }, ...Object.keys(window.MAP.areas).map(name => {
+      const button = el("button", { type: "button", "aria-pressed": String(name === area) }, name);
       button.addEventListener("click", () => {
         area = name;
         for (const b of chips.children) b.setAttribute("aria-pressed", String(b === button));
-        show();
+        fillMap(holder);
+        drawLinks();
       });
       return button;
     }));
-    show();
-    return el("section", { id: "courses" }, el("h2", {}, "Course map"), el("p", { class: "lead" }, "The whole degree, term by term. Dashed boxes are labs."), chips, caption, grid);
+    fillMap(holder);
+    return el("section", { id: "courses" }, el("h2", {}, "Course map"), el("p", { class: "lead" }, "Pick an area to see its courses term by term. Click a course to open its notes."), chips, holder);
+  }
+  function fillMap(holder) {
+    const codes = window.MAP.areas[area].filter(c => found[c] && owner(c) === c);
+    const ids = Object.keys(terms).filter(id => codes.some(c => found[c].id === id));
+    const column = c => ids.indexOf(found[c].id);
+    // A course takes the row of the course before it when the places between them are free, so its
+    // line crosses no box. When that would make the map taller, it takes any free row in its term.
+    const height = Math.max(...ids.map(id => codes.filter(c => found[c].id === id).length));
+    const taken = new Set(), row = {};
+    for (const code of [...codes].sort((a, b) => column(a) - column(b))) {
+      const before = pairs.filter(p => p[1] === code && p[0] in row).map(p => p[0]);
+      const col = column(code), rows = [...before.map(c => row[c]), ...Array(height).keys()];
+      const pick = start => {
+        const cells = y => Array.from({ length: col - start + 1 }, (_, i) => `${start + i} ${y}`);
+        const y = rows.find(y => cells(y).every(k => !taken.has(k)));
+        if (y !== undefined) cells(y).forEach(k => taken.add(k));
+        return y;
+      };
+      row[code] = (before.length ? pick(Math.min(...before.map(column)) + 1) : undefined) ?? pick(col) ?? height;
+    }
+    holder.style.setProperty("--terms", ids.length);
+    holder.replaceChildren(...ids.map((id, i) => el("section", {},
+      el("h3", { style: `grid-column: ${i + 1}` }, el("a", { href: `#${id}` }, `Level ${id[0]}, Term ${id[2]}`)),
+      ...codes.filter(c => found[c].id === id).sort((a, b) => row[a] - row[b]).map(c => el("div", { class: "node", "data-code": c, "data-row": row[c], style: `grid-area: ${row[c] + 2} / ${i + 1}` },
+        el("a", { href: found[c].href }, el("b", {}, c), ...(found[c].name === c ? [] : [found[c].name])),
+        ...(lab[c] ? [el("a", { class: "lab", href: found[lab[c]].href, "aria-label": `${lab[c]}: ${found[lab[c]].name}` }, "Lab")] : []))))));
+    // Pointing at a course lights up everything it builds on and leads to.
+    const light = code => {
+      const lit = code ? new Set([code, ...chain(code, 0), ...chain(code, 1)]) : new Set();
+      for (const node of holder.querySelectorAll(".node")) node.classList.toggle("lit", lit.has(node.dataset.code));
+      for (const line of holder.querySelectorAll("path")) line.classList.toggle("lit", lit.has(line.dataset.from) && lit.has(line.dataset.to));
+    };
+    for (const node of holder.querySelectorAll(".node")) {
+      for (const on of ["pointerenter", "focusin"]) node.addEventListener(on, () => light(node.dataset.code));
+      for (const off of ["pointerleave", "focusout"]) node.addEventListener(off, () => light());
+    }
   }
   // Lines are measured from the page, so they are drawn after it and again when its size changes.
   function drawLinks() {
     const grid = $("map");
     if (!grid) return;
-    const lit = new Set([...grid.querySelectorAll("path.lit")].map(p => p.dataset.from + p.dataset.to));
     grid.querySelector("svg")?.remove();
-    const box = grid.getBoundingClientRect();
+    const box = grid.getBoundingClientRect(), half = parseFloat(getComputedStyle(grid).columnGap) / 2 || 0;
     const at = Object.fromEntries([...grid.querySelectorAll(".node")].map(n => [n.dataset.code, n.getBoundingClientRect()]));
-    const paths = pairs.filter(([a, b]) => at[a] && at[b] && at[b].left > at[a].right).map(([a, b]) => {
-      const x1 = at[a].right - box.left, y1 = at[a].top + at[a].height / 2 - box.top, x2 = at[b].left - box.left, y2 = at[b].top + at[b].height / 2 - box.top;
-      const bend = Math.min(40, (x2 - x1) / 2);
-      return `<path class="${x2 - x1 > 60 ? "far" : ""} ${lit.has(a + b) ? "lit" : ""}" data-from="${a}" data-to="${b}" d="M${x1} ${y1}C${x1 + bend} ${y1} ${x2 - bend} ${y2} ${x2} ${y2}"/>`;
+    const nodes = [...grid.querySelectorAll(".node")], rowOf = c => nodes.find(n => n.dataset.code === c).dataset.row;
+    // Leave out a line that would run through another box. Pointing at the course still lights both ends.
+    const blocked = (a, b) => nodes.some(n => n.dataset.row === rowOf(b) && at[n.dataset.code].left > at[a].right && at[n.dataset.code].right < at[b].left);
+    const paths = pairs.filter(([a, b]) => at[a] && at[b] && at[b].left > at[a].right && !blocked(a, b)).map(([a, b]) => {
+      const x = at[a].right - box.left, y1 = at[a].top + at[a].height / 2 - box.top, y2 = at[b].top + at[b].height / 2 - box.top;
+      return `<path data-from="${a}" data-to="${b}" d="M${x} ${y1}C${x + half} ${y1} ${x + half} ${y2} ${x + half * 2} ${y2}H${at[b].left - box.left}"/>`;
     });
     grid.insertAdjacentHTML("afterbegin", `<svg aria-hidden="true">${paths.join("")}</svg>`);
   }
@@ -171,20 +192,26 @@
     const items = window.NEWS.map(n => {
       const course = n.shared && findCourse(n.shared);
       const fresh = Date.now() - new Date(`${n.date}T00:00`) < 8 * 864e5;
-      return el("li", {}, el("time", { datetime: n.date }, when(n.date)), el("p", {}, ...(n.by
+      return el("li", {}, el("p", {}, ...(n.by
         ? [el("strong", {}, n.by), n.batch ? ` (${n.batch})` : "", fresh ? " just shared notes for " : " shared notes for ", course ? el("a", { href: `#${n.shared}` }, label(course)) : n.shared, "."]
-        : [n.link ? el("a", { href: n.link }, n.text) : n.text])));
+        : [n.link ? el("a", { href: n.link }, n.text) : n.text])), el("time", { datetime: n.date }, when(n.date)));
     });
     const more = el("button", { class: "btn", type: "button" }, "Show older news");
-    items.slice(5).forEach(li => { li.hidden = true; });
+    items.slice(4).forEach(li => { li.hidden = true; });
     more.addEventListener("click", () => { items.forEach(li => { li.hidden = false; }); more.remove(); });
-    const people = new Set([...window.NEWS.filter(n => n.by).map(n => n.by + (n.batch ? ` (${n.batch})` : "")),
+    return el("section", { id: "news", class: "box news" }, el("h2", {}, "News"), el("ul", {}, ...items), ...(items.length > 4 ? [more] : []));
+  }
+  function thanks() {
+    const people = new Set([...window.THANKS, ...window.NEWS.filter(n => n.by).map(n => n.by + (n.batch ? ` (${n.batch})` : "")),
       ...Object.values(terms).flat().flatMap(c => c.files).flatMap(f => (f[4] ? f[4].split(", ") : []))]);
-    return el("section", { id: "news", class: "news" },
-      el("div", {}, el("h2", {}, "News"), el("ul", { class: "news-list" }, ...items), ...(items.length > 5 ? [more] : [])),
-      el("div", { class: "box" }, el("h2", {}, "Thanks for sharing"), el("p", {}, "Notes on this site were shared by:"),
-        el("ul", { class: "people" }, ...[...people].sort().map(p => el("li", {}, p))),
-        el("p", {}, el("a", { href: "#share" }, "Share yours"), " and your name goes here too.")));
+    const batches = {};
+    for (const person of [...people].sort()) {
+      const [, name, batch = "Others"] = person.match(/^(.*?)(?: \((.*)\))?$/);
+      (batches[batch] ||= []).push(name);
+    }
+    return el("section", { class: "thanks" }, el("h2", {}, "Thanks for sharing your notes"),
+      el("dl", {}, ...Object.keys(batches).sort().map(b => el("div", {}, el("dt", {}, b), el("dd", {}, batches[b].join(", "))))),
+      el("p", {}, el("a", { href: "#share" }, "Share yours"), " and your name goes here too."));
   }
 
   function card(id, course, detail) {

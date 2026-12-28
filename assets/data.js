@@ -181,7 +181,7 @@ window.NOTES = {
       "Handnote, full term",
       "PDF, 4.8 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-1/eece-101-handnote-full-term.pdf",
-      "Raisul"
+      "Raisul Islam Ratul (EECE 20)"
      ],
      [
       "Term final questions",
@@ -687,7 +687,7 @@ window.NOTES = {
       "Chapter 11,12",
       "PDF, 25 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-chapter-11-12.pdf",
-      "Osama"
+      "Osama (EECE 21)"
      ],
      [
       "Slides and sheets",
@@ -838,7 +838,7 @@ window.NOTES = {
       "Class notes-GES",
       "PDF, 3.8 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-class-notes-ges.pdf",
-      "Sara"
+      "Sara (EECE 21)"
      ],
      [
       "Class tests and assignments",
@@ -941,14 +941,14 @@ window.NOTES = {
       "(ayantika mam)",
       "PDF, 25 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-ayantika-mam.pdf",
-      "Osama"
+      "Osama (EECE 21)"
      ],
      [
       "Class tests and assignments",
       "Math Mid",
       "PDF, 9.4 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-math-mid.pdf",
-      "Osama"
+      "Osama (EECE 21)"
      ],
      [
       "Class notes",
@@ -967,7 +967,7 @@ window.NOTES = {
       "(HANDNOTE) Photonics",
       "PDF, 4.5 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-handnote-photonics.pdf",
-      "Sarah"
+      "Sarah (EECE 20)"
      ],
      [
       "Hand notes",
@@ -1072,7 +1072,7 @@ window.NOTES = {
       "Clippers Corrected",
       "PDF, 5.0 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-clippers-corrected.pdf",
-      "Sarah"
+      "Sarah (EECE 20)"
      ],
      [
       "Class notes",
@@ -1151,7 +1151,7 @@ window.NOTES = {
       "Tasmia Miss",
       "PDF, 18 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/eece-201-tasmia-miss.pdf",
-      "Raisul"
+      "Raisul Islam Ratul (EECE 20)"
      ]
     ]
    },
@@ -1524,7 +1524,7 @@ window.NOTES = {
       "Lp-Lpi-fourier",
       "PDF, 18 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/math-205-lp-lpi-fourier.pdf",
-      "Mahadia"
+      "Mahadia (EECE 21)"
      ],
      [
       "Class notes",
@@ -1747,7 +1747,7 @@ window.NOTES = {
       "Mecha Rezwana Miss (probably complete. someone check and comment)",
       "PDF, 11 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-283-mecha-rezwana-miss-probably-complete-someone-check-and-comment.pdf",
-      "Osama"
+      "Osama (EECE 21)"
      ],
      [
       "Class tests and assignments",
@@ -1856,7 +1856,7 @@ window.NOTES = {
       "Lab Lecture",
       "PDF, 9.8 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-1/me-284-lab-lecture.pdf",
-      "Raisul"
+      "Raisul Islam Ratul (EECE 20)"
      ],
      [
       "Lab sheets",
@@ -2143,7 +2143,7 @@ window.NOTES = {
       "EM note",
       "PDF, 10 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-2-term-2/eece-217-em-note.pdf",
-      "Mahdia"
+      "Mahdia (EECE 21)"
      ],
      [
       "Class tests and assignments",
@@ -2584,21 +2584,21 @@ window.NOTES = {
       "1. Assignment 1",
       "PDF, 9.4 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-1-assignment-1.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class tests and assignments",
       "2. Assignment 2",
       "PDF, 23 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-2-assignment-2.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Hand notes",
       "analysis of linear systems",
       "PDF, 22 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-analysis-of-linear-systems.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class notes",
@@ -2623,7 +2623,7 @@ window.NOTES = {
       "Fourier Transform",
       "PDF, 9.7 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-fourier-transform-2.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Hand notes",
@@ -2690,7 +2690,7 @@ window.NOTES = {
       "Laplace Transform",
       "PDF, 3.9 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-301-laplace-transform-2.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class notes",
@@ -3023,7 +3023,7 @@ window.NOTES = {
       "note",
       "PDF, 25 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-1/eece-305-note.pdf",
-      "Mahdia"
+      "Mahdia (EECE 21)"
      ],
      [
       "Class notes",
@@ -3620,14 +3620,14 @@ window.NOTES = {
       "Assembly",
       "PDF, 15 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-assembly.pdf",
-      "Farhan"
+      "Farhan (EECE 20)"
      ],
      [
       "Hand notes",
       "Cse ct2",
       "PDF, 3.9 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-cse-ct2.pdf",
-      "Isha"
+      "Isha (EECE 21)"
      ],
      [
       "Slides and sheets",
@@ -3748,7 +3748,7 @@ window.NOTES = {
       "AM",
       "PDF, 13 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-am.pdf",
-      "Farhan"
+      "Farhan (EECE 20)"
      ],
      [
       "Hand notes",
@@ -3774,7 +3774,7 @@ window.NOTES = {
       "DSBSC",
       "PDF, 2.4 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-dsbsc.pdf",
-      "Farhan"
+      "Farhan (EECE 20)"
      ],
      [
       "Term final questions",
@@ -3865,7 +3865,7 @@ window.NOTES = {
       "Part-B Sadman Sir Note",
       "PDF, 44 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-part-b-sadman-sir-note.pdf",
-      "Sarah"
+      "Sarah (EECE 20)"
      ],
      [
       "Hand notes",
@@ -4041,7 +4041,7 @@ window.NOTES = {
       "Fatta sir mid",
       "PDF, 25 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fatta-sir-mid.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class notes",
@@ -4216,7 +4216,7 @@ window.NOTES = {
       "PART-B TAWFIQ SIR",
       "PDF, 42 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-part-b-tawfiq-sir.pdf",
-      "Sarah"
+      "Sarah (EECE 20)"
      ],
      [
       "Term final questions",
@@ -4458,7 +4458,7 @@ window.NOTES = {
       "control-1",
       "PDF, 27 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-control-1.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class tests and assignments",
@@ -4574,14 +4574,14 @@ window.NOTES = {
       "AIML Note",
       "PDF, 16 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-note.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Hand notes",
       "Ct 2 fattah sir",
       "PDF, 4.5 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-ct-2-fattah-sir.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class tests and assignments",
@@ -4642,14 +4642,14 @@ window.NOTES = {
       "Fattah sir-1",
       "PDF, 26 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-1.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Hand notes",
       "Fattah sir-2",
       "PDF, 16 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-2.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class notes",
@@ -5040,7 +5040,7 @@ window.NOTES = {
       "VLSI-2",
       "PDF, 39 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-vlsi-2-2.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ]
     ]
    },
@@ -5060,7 +5060,7 @@ window.NOTES = {
       "Opto",
       "PDF, 33 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Hand notes",
@@ -5088,7 +5088,7 @@ window.NOTES = {
       "Opto part B lec",
       "PDF, 23 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-b-lec.pdf",
-      "Kabbo (EECE 21), Mahi"
+      "Kabbo (EECE 21), Mahi (EECE 21)"
      ],
      [
       "Hand notes",
@@ -5101,7 +5101,7 @@ window.NOTES = {
       "Pryanka mam",
       "PDF, 45 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-pryanka-mam.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Term final questions",
@@ -5192,7 +5192,7 @@ window.NOTES = {
       "Lec.Lamiya",
       "PDF, 16 MB",
       "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-lec-lamiya.pdf",
-      "Zawad"
+      "Zawad (EECE 21)"
      ],
      [
       "Class tests and assignments",

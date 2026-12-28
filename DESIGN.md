@@ -22,15 +22,15 @@ Text on orange is always dark, never white: white on this orange is too hard to 
 
 ## 3. Logo and type
 
-The logo is a page with a folded corner. The W on it is the zigzag of a resistor symbol, with its wires running off both edges. Type is Familjen Grotesk, 400 to 700, body 17px, sentence case.
+The logo is an open book whose spine is a lightning bolt. Type is Familjen Grotesk, 400 to 700, body 17px, sentence case.
 
 The MIST crest (`assets/mist.svg`) and the department logo (`assets/eece.webp`) are never recoloured or redrawn. The footer says the site is not official.
 
 ## 4. Pages
 
-- **Home**, in order: the department logo and name with all four towers; Pick your tower, with a door for each term; the course map; news and thanks.
-- **Course map**: a column for each term. Pointing at a course lights up what it builds on and where it leads, and clicking opens it. Areas and links are in `assets/map.js`, worked out from the course contents until the syllabus confirms them. Narrow screens get one row for each term, without lines.
-- **News**: written by hand in `assets/news.js`, which explains how to add a line. Anyone named there also joins the thanks list.
+- **Home**, in order: the department logo and name beside a line drawing of the campus; Pick your tower, with news to its right; the course map; thanks, by batch.
+- **Course map**: one area at a time, with a column for each term and labs inside their course. Pointing at a course lights up what it builds on and where it leads, and clicking opens it. Areas and links are in `assets/map.js`, worked out from the course contents until the syllabus confirms them. Narrow screens get one row for each term, without lines.
+- **News**: written by hand in `assets/news.js`, which explains how to add a line. Anyone named there also joins the thanks list. `THANKS` in the same file adds people whose name is on no file.
 - **Term**: subject cards in groups: Courses, Labs, For the whole term. No files here.
 - **Subject**: files in sections, with filters. Term final questions are grouped by year, one file for each exam. A file shows who shared it when that is known. Files open on top of the page, and Back closes them.
 - **Share your notes**: asks for name, student ID (optional) and batch, picks the subject and type, then opens a filled-in GitHub post, which is public. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
@@ -59,4 +59,4 @@ The syllabus for each course. Every subject page has a place for it, which becom
 
 ## Ideas taken from
 
-BRACU Vault (light and dark, theory and lab split) and NSUmate (simple navigation). Ideas only: no code, text or images were copied. The towers are drawn from a photo on mist.ac.bd.
+BUET EEE (campus drawing in one colour, notices on the right), BRACU Vault (light and dark, theory and lab split) and NSUmate (simple navigation). Ideas only: no code, text or images were copied. The campus drawing is traced from a photo of MIST.
