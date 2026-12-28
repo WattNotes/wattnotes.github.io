@@ -1,6 +1,6 @@
 # WattNotes design
 
-A public notes library for MIST EECE: 4 levels, 8 terms, hosted free on GitHub Pages.
+A public notes library for MIST EECE: 4 levels, 8 terms, hosted free on GitHub Pages at wattnotes.github.io.
 
 ## 1. The idea
 
@@ -22,7 +22,7 @@ Text on orange is always dark, never white: white on this orange is too hard to 
 
 ## 3. Logo and type
 
-The logo is an open book whose spine is a lightning bolt. Type is Familjen Grotesk, 400 to 700, body 17px, sentence case.
+WattNotes has no icon, only its name. The browser tab shows the department logo. Type is Familjen Grotesk, 400 to 700, body 17px, sentence case.
 
 The MIST crest (`assets/mist.svg`) and the department logo (`assets/eece.webp`) are never recoloured or redrawn. The footer says the site is not official.
 
