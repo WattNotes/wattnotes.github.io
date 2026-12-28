@@ -1,7 +1,7 @@
 // Built by tools/build_data.py. Do not edit by hand.
 // File format: [section, name, type and size, url]
 window.NOTES = {
- "draft": true,
+ "draft": false,
  "semesters": {
   "1-1": [
    {
@@ -3154,101 +3154,1740 @@ window.NOTES = {
    {
     "code": "CSE 371",
     "name": "Microprocessors",
-    "files": []
+    "files": [
+     [
+      "Slides and sheets",
+      "1",
+      "PPTX, 39 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-1.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "2-SAP",
+      "PPTX, 4.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-2-sap.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "3-Introduction to 8086",
+      "PPTX, 2.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-3-introduction-to-8086.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "4-Assembly-1",
+      "PPTX, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-4-assembly-1.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "5-Processor status and flag resigter",
+      "PPTX, 142 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-5-processor-status-and-flag-resigter.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "6-INT",
+      "PPTX, 122 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-6-int.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "7-Process flow instruction",
+      "PPTX, 132 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-7-process-flow-instruction.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "7-Process flow instruction (2)",
+      "PPTX, 130 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-7-process-flow-instruction-2.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "8- Shift, Rotate",
+      "PPTX, 70 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-8-shift-rotate.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "9-Stack and procedure",
+      "PPTX, 206 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-9-stack-and-procedure.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "10-MUL AND DIV",
+      "PPTX, 133 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-10-mul-and-div.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "11-Arrays and Addressing mode",
+      "PPTX, 147 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-11-arrays-and-addressing-mode.pptx"
+     ],
+     [
+      "Class notes",
+      "8086 Logic and Jump Lab QA",
+      "DOCX, 36 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-8086-logic-and-jump-lab-qa.docx"
+     ],
+     [
+      "Slides and sheets",
+      "8254",
+      "PPTX, 502 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-8254.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "ad-converter",
+      "PPTX, 623 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-ad-converter.pptx"
+     ],
+     [
+      "Hand notes",
+      "Assembly",
+      "PDF, 15 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-assembly.pdf"
+     ],
+     [
+      "Hand notes",
+      "Cse ct2",
+      "PDF, 3.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-cse-ct2.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "datasheet",
+      "PDF, 842 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-datasheet.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "DMA",
+      "PPTX, 289 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-dma.pptx"
+     ],
+     [
+      "Class notes",
+      "dosints",
+      "PDF, 504 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-dosints.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "ESP32-IoT",
+      "PPTX, 2.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-esp32-iot.pptx"
+     ],
+     [
+      "Class notes",
+      "i8086 and DOS interrupts",
+      "PDF, 59 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-i8086-and-dos-interrupts.pdf"
+     ],
+     [
+      "Class notes",
+      "intel",
+      "DOCX, 24 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-intel.docx"
+     ],
+     [
+      "Class tests and assignments",
+      "Lecture 3",
+      "PPT, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-lecture-3.ppt"
+     ],
+     [
+      "Hand notes",
+      "Microprocessor ct2",
+      "PDF, 7.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-microprocessor-ct2.pdf"
+     ],
+     [
+      "Hand notes",
+      "Monir Sir class lectures",
+      "PDF, 12 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-monir-sir-class-lectures.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "New Microsoft PowerPoint Presentation",
+      "PPTX, 12 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-new-microsoft-powerpoint-presentation.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Outline of CSE 371",
+      "PDF, 119 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/cse-371-outline-of-cse-371.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 309",
     "name": "Communication Systems",
-    "files": []
+    "files": [
+     [
+      "Class tests and assignments",
+      "2026 EECE309 Combined Questions For DIstr",
+      "PDF, 124 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-2026-eece309-combined-questions-for-distr.pdf"
+     ],
+     [
+      "Hand notes",
+      "AM",
+      "PDF, 13 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-am.pdf"
+     ],
+     [
+      "Hand notes",
+      "AP Sadman sir",
+      "PDF, 17 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-ap-sadman-sir.pdf"
+     ],
+     [
+      "Hand notes",
+      "Communication Theory 01 class lectures",
+      "PDF, 12 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-communication-theory-01-class-lectures.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Complete Answers",
+      "PDF, 16 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-complete-answers.pdf"
+     ],
+     [
+      "Hand notes",
+      "DSBSC",
+      "PDF, 2.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-dsbsc.pdf"
+     ],
+     [
+      "Hand notes",
+      "FM Remaining",
+      "PDF, 6.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-fm-remaining.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-1(Intro to Comm System)",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-lec-1-intro-to-comm-system.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-2(Review of Signals & Systems )",
+      "PPTX, 4.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-lec-2-review-of-signals-systems.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-3 (Amplitude Modulation)",
+      "PPTX, 9.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-lec-3-amplitude-modulation.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-4 (Angle Modulation)",
+      "PPTX, 31 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-lec-4-angle-modulation.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-5 (Probablity Theory)",
+      "PPTX, 17 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-lec-5-probablity-theory.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "Lec-7 (Introduction to Information Theory)",
+      "PPTX, 17 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-lec-7-introduction-to-information-theory.pptx"
+     ],
+     [
+      "Hand notes",
+      "Noise Sadman",
+      "PDF, 9.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-noise-sadman.pdf"
+     ],
+     [
+      "Hand notes",
+      "Part-A Newaj Sir Suggestion",
+      "PDF, 406 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-part-a-newaj-sir-suggestion.pdf"
+     ],
+     [
+      "Hand notes",
+      "Part-B Sadman Sir Note",
+      "PDF, 44 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-part-b-sadman-sir-note.pdf"
+     ],
+     [
+      "Hand notes",
+      "Sadman Sir",
+      "PDF, 3.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-sadman-sir.pdf"
+     ],
+     [
+      "Hand notes",
+      "SADMAN sir ct 2",
+      "PDF, 15 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-309-sadman-sir-ct-2.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 310",
     "name": "Communication Systems Lab",
-    "files": []
+    "files": [
+     [
+      "Lab sheets",
+      "Expt AM Demodulation",
+      "PDF, 983 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-am-demodulation.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt AM Modulation",
+      "PDF, 828 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-am-modulation.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt ASK-ans",
+      "PDF, 896 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-ask-ans.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt Delta modulation & demodulation-ans",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-delta-modulation-demodulation-ans.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt DSBSC demodulation",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-dsbsc-demodulation.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt DSBSC modulation",
+      "PDF, 839 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-dsbsc-modulation.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt FM demodulation",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-fm-demodulation.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt FM modulation",
+      "PDF, 445 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-fm-modulation.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt PAM and time division multiplexing (TDM)",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-pam-and-time-division-multiplexing-tdm.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt PCM decoding-ans",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-pcm-decoding-ans.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt PCM encoding-ans",
+      "PDF, 833 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-pcm-encoding-ans.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt Sampling",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-sampling.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Expt SSBSC mod & demod",
+      "PDF, 807 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-310-expt-ssbsc-mod-demod.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 311",
     "name": "Digital Signal Processing",
-    "files": []
+    "files": [
+     [
+      "Class notes",
+      "3.3 Fattah L04 DSP 7March2021",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-3-3-fattah-l04-dsp-7march2021.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "3.4 Fattah DSP Lecture 05",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-3-4-fattah-dsp-lecture-05.pdf"
+     ],
+     [
+      "Hand notes",
+      "Fatta sir mid",
+      "PDF, 25 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fatta-sir-mid.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah DSP L04 7March2021",
+      "PDF, 1.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-dsp-l04-7march2021.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah DSP Lecture 03",
+      "PDF, 2.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-dsp-lecture-03.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah DSP Lecture 04a",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-dsp-lecture-04a.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah DSP Lecture 6 8",
+      "PDF, 5.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-dsp-lecture-6-8.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah L01 DSP 28Feb2021",
+      "PDF, 192 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-l01-dsp-28feb2021.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah L02 DSP 01Mar2021",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-l02-dsp-01mar2021.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah L03 DSP 3March2021",
+      "PDF, 1008 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-l03-dsp-3march2021.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah Lecture Correlation1",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-lecture-correlation1.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah Lecture FFT preliminary",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-lecture-fft-preliminary.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah Lecture Fourier Transform",
+      "PDF, 2.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-lecture-fourier-transform.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah Lecture Structure",
+      "PDF, 2.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-lecture-structure.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah Lecture ZT",
+      "PDF, 6.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-lecture-zt.pdf"
+     ],
+     [
+      "Hand notes",
+      "fattah sir upto 13th",
+      "PDF, 22 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-311-fattah-sir-upto-13th.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 312",
     "name": "Digital Signal Processing Lab",
-    "files": []
+    "files": [
+     [
+      "Quiz and viva",
+      "exp 1",
+      "PDF, 4.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-exp-1.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "exp 2",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-exp-2.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "exp 3",
+      "PDF, 550 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-exp-3.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "Filter DSP Lab",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-filter-dsp-lab.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "Image Denoising",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-image-denoising.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "Image Denoising 2",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-image-denoising-2.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "lab 4",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-lab-4.pdf"
+     ],
+     [
+      "Quiz and viva",
+      "ztransform",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-312-ztransform.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 317",
     "name": "VLSI",
-    "files": []
+    "files": [
+     [
+      "Slides and sheets",
+      "EEE 317-Unit 1-CMOS Amplifiers-Full",
+      "PDF, 2.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-eee-317-unit-1-cmos-amplifiers-full.pdf"
+     ],
+     [
+      "Hand notes",
+      "PART-B TAWFIQ SIR",
+      "PDF, 42 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-part-b-tawfiq-sir.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit 2-Response & Delay",
+      "PDF, 2.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-unit-2-response-delay.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit 3-Power",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-unit-3-power.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit 4-Subsystems",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-unit-4-subsystems.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI",
+      "PDF, 21 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI CT 2",
+      "PDF, 11 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-ct-2.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI I ct1",
+      "PDF, 15 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-ct1.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI I part A lec PRIYANKA maam-1",
+      "PDF, 84 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-part-a-lec-priyanka-maam-1.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI MID",
+      "PDF, 10 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-mid.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI-I partB T.Amin sir",
+      "PDF, 20 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-317-vlsi-i-partb-t-amin-sir.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 318",
     "name": "VLSI Lab",
-    "files": []
+    "files": [
+     [
+      "Lab sheets",
+      "vlsi lab manual (1)",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-318-vlsi-lab-manual-1.pdf"
+     ],
+     [
+      "Lab sheets",
+      "VLSI LAB PROJECT SUGGESTIONS",
+      "PDF, 264 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/eece-318-vlsi-lab-project-suggestions.pdf"
+     ]
+    ]
    },
    {
     "code": "GERM 352",
     "name": "Research Methodology",
-    "files": []
+    "files": [
+     [
+      "Class notes",
+      "GERM ch1 student",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/germ-352-germ-ch1-student.pdf"
+     ],
+     [
+      "Class notes",
+      "GERM ethics student",
+      "PDF, 3.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/germ-352-germ-ethics-student.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "GERM Quiz Suggestions",
+      "PDF, 2.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/germ-352-germ-quiz-suggestions.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Lecture 3- Breakdown of a paper",
+      "PDF, 2.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/germ-352-lecture-3-breakdown-of-a-paper.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Notion er posh lecture link ft. Galib Sir",
+      "TXT, 1 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/germ-352-notion-er-posh-lecture-link-ft-galib-sir.txt"
+     ],
+     [
+      "Class notes",
+      "Overleaf",
+      "TXT, 1 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/germ-352-overleaf.txt"
+     ]
+    ]
    },
    {
     "code": "",
     "name": "Whole term",
-    "files": []
+    "files": [
+     [
+      "Term final questions",
+      "3-2 Old questions past to 2025",
+      "PDF, 31 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-3-2-old-questions-past-to-2025.pdf"
+     ],
+     [
+      "Term final questions",
+      "3-2 ques",
+      "PDF, 8.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-3-2-ques.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "All CT Mid questions -2022 (3-2)",
+      "PDF, 7.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-all-ct-mid-questions-2022-3-2.pdf"
+     ],
+     [
+      "Extras",
+      "INSPIRE LAB (IMP Courses)",
+      "PDF, 77 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-inspire-lab-imp-courses.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-01-11 11-24-17",
+      "JPG, 159 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-01-11-11-24-17.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-01",
+      "JPG, 80 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-01.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-12",
+      "JPG, 84 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-12.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-15",
+      "JPG, 147 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-15.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-23",
+      "JPG, 192 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-23.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-34",
+      "JPG, 152 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-34.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-37",
+      "JPG, 117 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-37.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-43",
+      "JPG, 82 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-43.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-48",
+      "JPG, 88 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-48.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "photo 2025-12-11 20-12-52",
+      "JPG, 49 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-3-term-2/whole-term-photo-2025-12-11-20-12-52.jpg"
+     ]
+    ]
    }
   ],
   "4-1": [
    {
     "code": "EECE 401",
     "name": "Control Systems",
-    "files": []
+    "files": [
+     [
+      "Class tests and assignments",
+      "Bode Plot Construction with Example",
+      "DOCX, 83 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-bode-plot-construction-with-example.docx"
+     ],
+     [
+      "Slides and sheets",
+      "Bode Plots for Example 1 of Lec 18",
+      "PDF, 6.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-bode-plots-for-example-1-of-lec-18.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Control System Lec 0",
+      "PPTX, 363 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-control-system-lec-0.pptx"
+     ],
+     [
+      "Hand notes",
+      "control-1",
+      "PDF, 27 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-control-1.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "CT1 01",
+      "JPG, 194 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-ct1-01.jpg"
+     ],
+     [
+      "Slides and sheets",
+      "EECE - 401 Lec-15",
+      "PDF, 4.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-eece-401-lec-15.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec - 17A",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-17a.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec - 18",
+      "PDF, 6.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-18.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-6",
+      "PDF, 7.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-6.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-11",
+      "PDF, 4.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-11.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-12",
+      "PDF, 4.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-12.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-13",
+      "PDF, 1.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-13.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-13 A",
+      "PDF, 807 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-13-a.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-16",
+      "PDF, 5.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-16.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec-17",
+      "PDF, 1.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-lec-17.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "mid 01",
+      "JPG, 193 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-401-mid-01.jpg"
+     ]
+    ]
    },
    {
     "code": "EECE 407",
     "name": "Artificial Intelligence and Machine Learning",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "AIML full course DR. Fattah",
+      "PDF, 46 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-full-course-dr-fattah.pdf"
+     ],
+     [
+      "Hand notes",
+      "AIML Note",
+      "PDF, 16 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-aiml-note.pdf"
+     ],
+     [
+      "Hand notes",
+      "Ct 2 fattah sir",
+      "PDF, 4.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-ct-2-fattah-sir.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "CT-1 01",
+      "JPG, 135 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-ct-1-01.jpg"
+     ],
+     [
+      "Slides and sheets",
+      "Fattah AI week2 and 3",
+      "PDF, 4.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-ai-week2-and-3.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Fattah AI week 01",
+      "PDF, 6.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-ai-week-01.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah Data Mining Brief 2025",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-data-mining-brief-2025.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Fattah DimensionReduction 2026",
+      "PDF, 2.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-dimensionreduction-2026.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah DNN 2026",
+      "PDF, 6.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-dnn-2026.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah KNN 17May2022 [Autosaved]",
+      "PDF, 2.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-knn-17may2022-autosaved.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah Recommendation ML 14June2022",
+      "PDF, 2.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-recommendation-ml-14june2022.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah Regression 2023",
+      "PDF, 8.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-regression-2023.pdf"
+     ],
+     [
+      "Hand notes",
+      "Fattah sir-1",
+      "PDF, 26 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-1.pdf"
+     ],
+     [
+      "Hand notes",
+      "Fattah sir-2",
+      "PDF, 16 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-sir-2.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah SVM 19May2022",
+      "PDF, 4.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-svm-19may2022.pdf"
+     ],
+     [
+      "Class notes",
+      "Fattah Unsupervised Clustering 2026",
+      "PDF, 1.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-fattah-unsupervised-clustering-2026.pdf"
+     ],
+     [
+      "Hand notes",
+      "full note prev year",
+      "PDF, 24 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-full-note-prev-year.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "KNN Regression SVM Questions",
+      "PDF, 497 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-knn-regression-svm-questions.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid question",
+      "PDF, 1.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-mid-question.pdf"
+     ],
+     [
+      "Class notes",
+      "UNet 01 DeepAE",
+      "PDF, 3.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-407-unet-01-deepae.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 451",
     "name": "Semiconductor Processing",
-    "files": []
+    "files": [
+     [
+      "Class notes",
+      "1.Doping",
+      "PDF, 341 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-1-doping.pdf"
+     ],
+     [
+      "Class notes",
+      "2. Dopping by diffusion",
+      "PDF, 648 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-2-dopping-by-diffusion.pdf"
+     ],
+     [
+      "Class notes",
+      "3. Drive-in Diffusion",
+      "PDF, 167 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-3-drive-in-diffusion.pdf"
+     ],
+     [
+      "Class notes",
+      "3. WET AND DRY ETCH DETAILS & PROCESSES",
+      "PDF, 3.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-3-wet-and-dry-etch-details-processes.pdf"
+     ],
+     [
+      "Class notes",
+      "4. Ion Beam Implantation Doping",
+      "PDF, 473 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-4-ion-beam-implantation-doping.pdf"
+     ],
+     [
+      "Class notes",
+      "5. OXIDATION SOYAEB",
+      "PDF, 404 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-5-oxidation-soyaeb.pdf"
+     ],
+     [
+      "Class notes",
+      "6. The Deal-Grove Model of Oxidation",
+      "PDF, 300 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-6-the-deal-grove-model-of-oxidation.pdf"
+     ],
+     [
+      "Class notes",
+      "7. Plasma Basic",
+      "DOCX, 50 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-7-plasma-basic.docx"
+     ],
+     [
+      "Class notes",
+      "8. Mechanism of Plasma Enhancement in Deposition process",
+      "PDF, 180 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-8-mechanism-of-plasma-enhancement-in-deposition-process.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "9. PECVD for the deposition of Dielectric",
+      "PDF, 204 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-9-pecvd-for-the-deposition-of-dielectric.pdf"
+     ],
+     [
+      "Class notes",
+      "10. Surface Cleaning",
+      "PDF, 323 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-10-surface-cleaning.pdf"
+     ],
+     [
+      "Class notes",
+      "12. Metallization",
+      "PDF, 365 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-12-metallization.pdf"
+     ],
+     [
+      "Class notes",
+      "13. Description of Metal Alloys",
+      "PDF, 223 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-13-description-of-metal-alloys.pdf"
+     ],
+     [
+      "Class notes",
+      "14. Device Isolation",
+      "PDF, 720 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-14-device-isolation.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "15. Fabrication of p-n junction diode",
+      "PDF, 304 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-15-fabrication-of-p-n-junction-diode.pdf"
+     ],
+     [
+      "Class notes",
+      "16. Component Fabrication",
+      "PDF, 554 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-16-component-fabrication.pdf"
+     ],
+     [
+      "Class notes",
+      "17. Fabrication of MOSFET",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-17-fabrication-of-mosfet.pdf"
+     ],
+     [
+      "Class notes",
+      "21. SOI FET SOYAEB",
+      "PDF, 562 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-21-soi-fet-soyaeb.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Assignment(MID)",
+      "PDF, 345 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-assignment-mid.pdf"
+     ],
+     [
+      "Class notes",
+      "DRIVE IN EQUATIONS EXPLANATION",
+      "PDF, 537 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-drive-in-equations-explanation.pdf"
+     ],
+     [
+      "Class notes",
+      "Epitaxial Growth Technique",
+      "PDF, 3.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-epitaxial-growth-technique.pdf"
+     ],
+     [
+      "Class notes",
+      "fabrication of IC part1",
+      "PDF, 733 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-fabrication-of-ic-part1.pdf"
+     ],
+     [
+      "Class notes",
+      "fabrication of IC part2",
+      "PDF, 453 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-fabrication-of-ic-part2.pdf"
+     ],
+     [
+      "Class notes",
+      "fabrication of IC part3",
+      "PDF, 713 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-fabrication-of-ic-part3.pdf"
+     ],
+     [
+      "Class notes",
+      "INTRO TO FABRICATION AND BULK CRYSTAL GROWTH TECHNIQUES",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-intro-to-fabrication-and-bulk-crystal-growth-techniques.pdf"
+     ],
+     [
+      "Class notes",
+      "p15.2.2 Component Fabrication",
+      "PDF, 455 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-p15-2-2-component-fabrication.pdf"
+     ],
+     [
+      "Class notes",
+      "p16 CMOS Fabrication",
+      "PDF, 419 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-p16-cmos-fabrication.pdf"
+     ],
+     [
+      "Class notes",
+      "packeging of IC",
+      "PDF, 174 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-packeging-of-ic.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "SOI DETAILED PROCESS",
+      "PPTX, 991 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-451-soi-detailed-process.pptx"
+     ]
+    ]
    },
    {
     "code": "EECE 457",
     "name": "VLSI II",
-    "files": []
+    "files": [
+     [
+      "Class notes",
+      "4 Bit Adder Verilog Four Modeling Levels",
+      "DOCX, 41 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-4-bit-adder-verilog-four-modeling-levels.docx"
+     ],
+     [
+      "Class notes",
+      "adder",
+      "PDF, 540 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-adder.pdf"
+     ],
+     [
+      "Class notes",
+      "AnyScanner 08 31 2026",
+      "PDF, 4.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-anyscanner-08-31-2026.pdf"
+     ],
+     [
+      "Class notes",
+      "ASIC",
+      "PDF, 6.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-asic.pdf"
+     ],
+     [
+      "Class notes",
+      "ASIC FPGA Organized",
+      "PDF, 1013 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-asic-fpga-organized.pdf"
+     ],
+     [
+      "Hand notes",
+      "Floorplan hand notes",
+      "PDF, 3.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-floorplan-hand-notes.pdf"
+     ],
+     [
+      "Class notes",
+      "io padding",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-io-padding.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Lec14 Floorplanning Edited",
+      "PDF, 740 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-lec14-floorplanning-edited.pdf"
+     ],
+     [
+      "Class notes",
+      "Maths",
+      "PDF, 1.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-maths.pdf"
+     ],
+     [
+      "Class notes",
+      "Routing",
+      "PDF, 3.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-routing.pdf"
+     ],
+     [
+      "Class notes",
+      "Transmission line",
+      "PDF, 2.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-transmission-line.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Unit3 Interconnect StudyNote",
+      "PDF, 243 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit3-interconnect-studynote.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit 1-Logical Effort",
+      "PDF, 2.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit-1-logical-effort.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit 2-Cascode and Current Mirror-Full",
+      "PDF, 2.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit-2-cascode-and-current-mirror-full.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Unit 3-Interconnect-1 redacted",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit-3-interconnect-1-redacted.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit 4-PAD no-personal-info",
+      "PDF, 888 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit-4-pad-no-personal-info.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit-5 EECE-457-VLSI Testing-Full-2026",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit-5-eece-457-vlsi-testing-full-2026.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Unit-6 EECE-457-ASIC FPGA",
+      "PDF, 2.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-unit-6-eece-457-asic-fpga.pdf"
+     ],
+     [
+      "Class notes",
+      "Vlsi 2",
+      "PDF, 253 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-vlsi-2.pdf"
+     ],
+     [
+      "Hand notes",
+      "VLSI-2",
+      "PDF, 39 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-457-vlsi-2-2.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 459",
     "name": "Optoelectronics",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "CT 2 Opto",
+      "PDF, 4.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-ct-2-opto.pdf"
+     ],
+     [
+      "Hand notes",
+      "Opto",
+      "PDF, 33 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto.pdf"
+     ],
+     [
+      "Hand notes",
+      "Opto ct-1 lec Priyanka 4-1",
+      "PDF, 10 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-ct-1-lec-priyanka-4-1.pdf"
+     ],
+     [
+      "Hand notes",
+      "Opto Mid lec Priyanka ma’am",
+      "PDF, 7.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-mid-lec-priyanka-maam.pdf"
+     ],
+     [
+      "Hand notes",
+      "OPTO part A Lec PRIYANKA",
+      "PDF, 23 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-a-lec-priyanka.pdf"
+     ],
+     [
+      "Hand notes",
+      "Opto part B lec",
+      "PDF, 23 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-opto-part-b-lec.pdf"
+     ],
+     [
+      "Hand notes",
+      "Priyanka mam",
+      "PDF, 4.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-priyanka-mam.pdf"
+     ],
+     [
+      "Hand notes",
+      "Pryanka mam",
+      "PDF, 45 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-459-pryanka-mam.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 471",
     "name": "EECE 471",
-    "files": []
+    "files": [
+     [
+      "Class tests and assignments",
+      "CT2 01",
+      "JPG, 144 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-471-ct2-01.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "ct-1 01",
+      "JPG, 211 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-471-ct-1-01.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "MID",
+      "JPG, 181 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-471-mid.jpg"
+     ]
+    ]
    },
    {
     "code": "EECE 473",
-    "name": "EECE 473",
-    "files": []
+    "name": "Power Electronics",
+    "files": [
+     [
+      "Class tests and assignments",
+      "ct2 01",
+      "JPG, 280 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-473-ct2-01.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "CT -1 01",
+      "JPG, 156 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-473-ct-1-01.jpg"
+     ]
+    ]
    },
    {
     "code": "EECE 483",
     "name": "EECE 483",
-    "files": []
+    "files": [
+     [
+      "Class tests and assignments",
+      "CT 2 01",
+      "JPG, 158 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/eece-483-ct-2-01.jpg"
+     ]
+    ]
    },
    {
     "code": "",
     "name": "Whole term",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "Algorithm writing practice",
+      "PDF, 541 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-algorithm-writing-practice.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "ct mid ques",
+      "PDF, 6.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-ct-mid-ques.pdf"
+     ],
+     [
+      "Hand notes",
+      "ct-01",
+      "PDF, 16 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-ct-01.pdf"
+     ],
+     [
+      "Hand notes",
+      "Lec.Lamiya",
+      "PDF, 16 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-lec-lamiya.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Power Electronics MID 01",
+      "JPG, 141 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-power-electronics-mid-01.jpg"
+     ],
+     [
+      "Term final questions",
+      "Previous year 4-1-2023",
+      "PDF, 6.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-previous-year-4-1-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Previous year ques",
+      "PDF, 25 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-previous-year-ques.pdf"
+     ],
+     [
+      "Code and simulations",
+      "PV array",
+      "SLX, 21 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-pv-array.slx"
+     ],
+     [
+      "Hand notes",
+      "Scanned Note (CamScanner 16-9-26 18.28)",
+      "PDF, 5.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-scanned-note-camscanner-16-9-26-18-28.pdf"
+     ],
+     [
+      "Term final questions",
+      "Term Final 2025 (Electronics)",
+      "PDF, 6.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-1/whole-term-term-final-2025-electronics.pdf"
+     ]
+    ]
    }
   ],
   "4-2": [
    {
+    "code": "EECE 405",
+    "name": "Solid State Devices",
+    "files": [
+     [
+      "Class tests and assignments",
+      "EECE405 CT1",
+      "JPG, 344 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-ct1.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE405 CT2",
+      "JPG, 124 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-ct2.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE405 CT3",
+      "JPG, 114 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-ct3.jpg"
+     ],
+     [
+      "Term final questions",
+      "EECE405 Finals",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-finals.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE405 MID",
+      "JPG, 397 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-eece405-mid.jpg"
+     ],
+     [
+      "Term final questions",
+      "SSD - Short term-Jan 20",
+      "PDF, 782 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-405-ssd-short-term-jan-20.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 435",
+    "name": "Optical Fiber Communication",
+    "files": [
+     [
+      "Class tests and assignments",
+      "EECE435 CT1",
+      "JPG, 478 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-435-eece435-ct1.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE435 CT2",
+      "JPG, 235 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-435-eece435-ct2.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE435 MID",
+      "JPG, 516 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-435-eece435-mid.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE 435 CT3",
+      "JPG, 376 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-435-eece-435-ct3.jpg"
+     ],
+     [
+      "Term final questions",
+      "EECE 435 Finals",
+      "PDF, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-435-eece-435-finals.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 437",
+    "name": "Digital Communication",
+    "files": [
+     [
+      "Class tests and assignments",
+      "EECE437 CT1",
+      "JPG, 336 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-ct1.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE437 CT2",
+      "JPG, 307 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-ct2.jpg"
+     ],
+     [
+      "Term final questions",
+      "EECE437 Finals",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-finals.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE437 MID",
+      "JPG, 276 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece437-mid.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE 437 CT3",
+      "JPG, 300 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-437-eece-437-ct3.jpg"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 439",
+    "name": "Mobile Cellular Communication",
+    "files": [
+     [
+      "Term final questions",
+      "Mobile Com - Supply 2022",
+      "PDF, 742 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-439-mobile-com-supply-2022.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 441",
+    "name": "Random Signals and Processes",
+    "files": [
+     [
+      "Term final questions",
+      "Random Signals & Processes",
+      "PDF, 3.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-441-random-signals-processes.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "EECE 443",
+    "name": "Satellite Communication",
+    "files": [
+     [
+      "Class tests and assignments",
+      "EECE443 CT1",
+      "JPG, 683 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-eece443-ct1.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE443 CT2",
+      "JPG, 306 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-eece443-ct2.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE443 CT3",
+      "JPG, 124 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-eece443-ct3.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "EECE443 MID",
+      "JPG, 208 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-eece443-mid.jpg"
+     ],
+     [
+      "Term final questions",
+      "EECE 443 Finals",
+      "PDF, 3.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-eece-443-finals.pdf"
+     ],
+     [
+      "Term final questions",
+      "Satellite - Supply 2022",
+      "PDF, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/eece-443-satellite-supply-2022.pdf"
+     ]
+    ]
+   },
+   {
+    "code": "GEEM 435",
+    "name": "Engineering Ethics and Moral Philosophy",
+    "files": [
+     [
+      "Class tests and assignments",
+      "GEEM435 CT1",
+      "JPG, 290 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-ct1.jpg"
+     ],
+     [
+      "Class tests and assignments",
+      "GEEM435 CT2",
+      "JPG, 132 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-ct2.jpg"
+     ],
+     [
+      "Term final questions",
+      "GEEM435 Finals",
+      "PDF, 840 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-finals.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "GEEM435 MID",
+      "JPG, 649 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/geem-435-geem435-mid.jpg"
+     ]
+    ]
+   },
+   {
+    "code": "GEPM 465",
+    "name": "Project Management and Finance",
+    "files": [
+     [
+      "Term final questions",
+      "GEPM465 Finals",
+      "PDF, 2.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/gepm-465-gepm465-finals.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "GEPM 465 MID",
+      "JPG, 506 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/gepm-465-gepm-465-mid.jpg"
+     ]
+    ]
+   },
+   {
     "code": "",
     "name": "Whole term",
-    "files": []
+    "files": [
+     [
+      "Term final questions",
+      "Final Term 2019",
+      "PDF, 7.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "Final Term 2020",
+      "PDF, 5.3 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2020.pdf"
+     ],
+     [
+      "Term final questions",
+      "Final Term 2021",
+      "PDF, 4.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2021.pdf"
+     ],
+     [
+      "Term final questions",
+      "Final Term 2022",
+      "PDF, 5.0 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2022.pdf"
+     ],
+     [
+      "Term final questions",
+      "Final Term 2023",
+      "PDF, 3.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-final-term-2023.pdf"
+     ],
+     [
+      "Term final questions",
+      "Short Term Final 2019",
+      "PDF, 2.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-short-term-final-2019.pdf"
+     ],
+     [
+      "Term final questions",
+      "SSD QUESTION",
+      "PDF, 2.9 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-4-term-2/whole-term-ssd-question.pdf"
+     ]
+    ]
    }
   ]
  }
