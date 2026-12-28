@@ -173,7 +173,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 101",
+    "code": "EEE 101",
     "name": "Electrical Circuits I",
     "files": [
      [
@@ -192,7 +192,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 102",
+    "code": "EEE 102",
     "name": "Electrical Circuit and Simulation Lab I",
     "files": [
      [
@@ -679,7 +679,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 105",
+    "code": "EEE 105",
     "name": "Electrical Circuits II",
     "files": [
      [
@@ -716,7 +716,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 106",
+    "code": "EEE 106",
     "name": "Electrical Circuits II Lab",
     "files": [
      [
@@ -1046,7 +1046,7 @@ window.NOTES = {
   ],
   "2-1": [
    {
-    "code": "EECE 201",
+    "code": "EEE 201",
     "name": "Electronics I",
     "files": [
      [
@@ -1088,7 +1088,7 @@ window.NOTES = {
      ],
      [
       "Class notes",
-      "EECE 201",
+      "EEE 201",
       "PDF, 4.4 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-eece-201.pdf"
      ],
@@ -1156,12 +1156,12 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 202",
+    "code": "EEE 202",
     "name": "Electronics I Lab",
     "files": [
      [
       "Lab sheets",
-      "EECE-202",
+      "EEE-202",
       "DOC, 596 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-202-eece-202.doc"
      ],
@@ -1204,18 +1204,18 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 203",
+    "code": "EEE 203",
     "name": "Electrical Machines I",
     "files": [
      [
       "Class tests and assignments",
-      "CT EECE-203-Sep 2024 TransformerSecB",
+      "CT EEE-203-Sep 2024 TransformerSecB",
       "DOCX, 19 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-ct-eece-203-sep-2024-transformersecb.docx"
      ],
      [
       "Class notes",
-      "EECE203Transformer Part B-Detail",
+      "EEE203Transformer Part B-Detail",
       "PDF, 13 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-eece203transformer-part-b-detail.pdf"
      ],
@@ -1270,7 +1270,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 212",
+    "code": "EEE 212",
     "name": "Numerical Methods Lab",
     "files": [
      [
@@ -1875,7 +1875,7 @@ window.NOTES = {
   ],
   "2-2": [
    {
-    "code": "EECE 205",
+    "code": "EEE 205",
     "name": "Electrical Machines II",
     "files": [
      [
@@ -1892,7 +1892,7 @@ window.NOTES = {
      ],
      [
       "Slides and sheets",
-      "COURSE PLAN -EECE 205B Copy",
+      "COURSE PLAN -EEE 205B Copy",
       "DOCX, 20 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-205-course-plan-eece-205b-copy.docx"
      ],
@@ -1941,7 +1941,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 206",
+    "code": "EEE 206",
     "name": "Electrical Machines Lab",
     "files": [
      [
@@ -2006,7 +2006,7 @@ window.NOTES = {
      ],
      [
       "Lab sheets",
-      "Alternators EECE262",
+      "Alternators EEE262",
       "PPTX, 2.6 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-206-alternators-eece262.pptx"
      ],
@@ -2019,7 +2019,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 207",
+    "code": "EEE 207",
     "name": "Electronics II",
     "files": [
      [
@@ -2081,7 +2081,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 208",
+    "code": "EEE 208",
     "name": "Electronics II Lab",
     "files": [
      [
@@ -2111,7 +2111,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 217",
+    "code": "EEE 217",
     "name": "Electromagnetics",
     "files": [
      [
@@ -2244,7 +2244,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 222",
+    "code": "EEE 222",
     "name": "Electrical Services Design Lab",
     "files": [
      [
@@ -2576,7 +2576,7 @@ window.NOTES = {
   ],
   "3-1": [
    {
-    "code": "EECE 301",
+    "code": "EEE 301",
     "name": "Signals and Linear Systems",
     "files": [
      [
@@ -2706,7 +2706,7 @@ window.NOTES = {
      ],
      [
       "Class tests and assignments",
-      "Lecture Plan-EECE-301 For EECE-20",
+      "Lecture Plan-EEE-301 For EECE-20",
       "DOC, 40 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-3-term-1/eece-301-lecture-plan-eece-301-for-eece-20.doc"
      ],
@@ -2779,7 +2779,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 303",
+    "code": "EEE 303",
     "name": "Digital Electronics",
     "files": [
      [
@@ -2907,7 +2907,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 304",
+    "code": "EEE 304",
     "name": "Digital Electronics Lab",
     "files": [
      [
@@ -2967,7 +2967,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 305",
+    "code": "EEE 305",
     "name": "Power Systems",
     "files": [
      [
@@ -3052,12 +3052,12 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 306",
+    "code": "EEE 306",
     "name": "Power Systems Lab",
     "files": [
      [
       "Lab sheets",
-      "Exp 02 to 4 EECE 306",
+      "Exp 02 to 4 EEE 306",
       "PDF, 45 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-3-term-1/eece-306-exp-02-to-4-eece-306.pdf"
      ],
@@ -3070,7 +3070,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 313",
+    "code": "EEE 313",
     "name": "Measurement and Instrumentation",
     "files": [
      [
@@ -3172,7 +3172,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 314",
+    "code": "EEE 314",
     "name": "Measurement and Instrumentation Lab",
     "files": [
      [
@@ -3256,7 +3256,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 315",
+    "code": "EEE 315",
     "name": "Electronic Materials",
     "files": [
      [
@@ -3734,12 +3734,12 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 309",
+    "code": "EEE 309",
     "name": "Communication Systems",
     "files": [
      [
       "Class tests and assignments",
-      "2026 EECE309 Combined Questions For DIstr",
+      "2026 EEE309 Combined Questions For DIstr",
       "PDF, 124 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-3-term-2/eece-309-2026-eece309-combined-questions-for-distr.pdf"
      ],
@@ -3895,7 +3895,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 310",
+    "code": "EEE 310",
     "name": "Communication Systems Lab",
     "files": [
      [
@@ -3979,7 +3979,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 311",
+    "code": "EEE 311",
     "name": "Digital Signal Processing",
     "files": [
      [
@@ -4130,7 +4130,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 312",
+    "code": "EEE 312",
     "name": "Digital Signal Processing Lab",
     "files": [
      [
@@ -4184,7 +4184,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 317",
+    "code": "EEE 317",
     "name": "VLSI",
     "files": [
      [
@@ -4292,7 +4292,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 318",
+    "code": "EEE 318",
     "name": "VLSI Lab",
     "files": [
      [
@@ -4432,7 +4432,7 @@ window.NOTES = {
   ],
   "4-1": [
    {
-    "code": "EECE 401",
+    "code": "EEE 401",
     "name": "Control Systems",
     "files": [
      [
@@ -4468,7 +4468,7 @@ window.NOTES = {
      ],
      [
       "Slides and sheets",
-      "EECE - 401 Lec-15",
+      "EEE - 401 Lec-15",
       "PDF, 4.5 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-1/eece-401-eece-401-lec-15.pdf"
      ],
@@ -4547,7 +4547,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 403",
+    "code": "EEE 403",
     "name": "Telecommunication Engineering",
     "files": [
      [
@@ -4559,7 +4559,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 407",
+    "code": "EEE 407",
     "name": "Artificial Intelligence and Machine Learning",
     "files": [
      [
@@ -4702,7 +4702,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 433",
+    "code": "EEE 433",
     "name": "Microwave Engineering",
     "files": [
      [
@@ -4714,7 +4714,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 445",
+    "code": "EEE 445",
     "name": "Communication Networks",
     "files": [
      [
@@ -4726,7 +4726,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 451",
+    "code": "EEE 451",
     "name": "Semiconductor Processing",
     "files": [
      [
@@ -4912,7 +4912,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 457",
+    "code": "EEE 457",
     "name": "VLSI II",
     "files": [
      [
@@ -5019,13 +5019,13 @@ window.NOTES = {
      ],
      [
       "Slides and sheets",
-      "Unit-5 EECE-457-VLSI Testing-Full-2026",
+      "Unit-5 EEE-457-VLSI Testing-Full-2026",
       "PDF, 1.1 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-1/eece-457-unit-5-eece-457-vlsi-testing-full-2026.pdf"
      ],
      [
       "Slides and sheets",
-      "Unit-6 EECE-457-ASIC FPGA",
+      "Unit-6 EEE-457-ASIC FPGA",
       "PDF, 2.2 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-1/eece-457-unit-6-eece-457-asic-fpga.pdf"
      ],
@@ -5045,7 +5045,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 459",
+    "code": "EEE 459",
     "name": "Optoelectronics",
     "files": [
      [
@@ -5112,8 +5112,8 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 471",
-    "name": "EECE 471",
+    "code": "EEE 471",
+    "name": "EEE 471",
     "files": [
      [
       "Class tests and assignments",
@@ -5136,7 +5136,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 473",
+    "code": "EEE 473",
     "name": "Power Electronics",
     "files": [
      [
@@ -5154,8 +5154,8 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 483",
-    "name": "EECE 483",
+    "code": "EEE 483",
+    "name": "EEE 483",
     "files": [
      [
       "Class tests and assignments",
@@ -5217,30 +5217,30 @@ window.NOTES = {
   ],
   "4-2": [
    {
-    "code": "EECE 405",
+    "code": "EEE 405",
     "name": "Solid State Devices",
     "files": [
      [
       "Class tests and assignments",
-      "EECE405 CT1",
+      "EEE405 CT1",
       "JPG, 344 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-405-eece405-ct1.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE405 CT2",
+      "EEE405 CT2",
       "JPG, 124 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-405-eece405-ct2.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE405 CT3",
+      "EEE405 CT3",
       "JPG, 114 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-405-eece405-ct3.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE405 MID",
+      "EEE405 MID",
       "JPG, 397 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-405-eece405-mid.jpg"
      ],
@@ -5271,30 +5271,30 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 435",
+    "code": "EEE 435",
     "name": "Optical Fiber Communication",
     "files": [
      [
       "Class tests and assignments",
-      "EECE435 CT1",
+      "EEE435 CT1",
       "JPG, 478 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-435-eece435-ct1.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE435 CT2",
+      "EEE435 CT2",
       "JPG, 235 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-435-eece435-ct2.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE435 MID",
+      "EEE435 MID",
       "JPG, 516 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-435-eece435-mid.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE 435 CT3",
+      "EEE 435 CT3",
       "JPG, 376 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-435-eece-435-ct3.jpg"
      ],
@@ -5337,30 +5337,30 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 437",
+    "code": "EEE 437",
     "name": "Digital Communication",
     "files": [
      [
       "Class tests and assignments",
-      "EECE437 CT1",
+      "EEE437 CT1",
       "JPG, 336 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-437-eece437-ct1.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE437 CT2",
+      "EEE437 CT2",
       "JPG, 307 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-437-eece437-ct2.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE437 MID",
+      "EEE437 MID",
       "JPG, 276 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-437-eece437-mid.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE 437 CT3",
+      "EEE 437 CT3",
       "JPG, 300 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-437-eece-437-ct3.jpg"
      ],
@@ -5403,7 +5403,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 439",
+    "code": "EEE 439",
     "name": "Mobile Cellular Communication",
     "files": [
      [
@@ -5439,7 +5439,7 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 441",
+    "code": "EEE 441",
     "name": "Random Signals and Processes",
     "files": [
      [
@@ -5475,30 +5475,30 @@ window.NOTES = {
     ]
    },
    {
-    "code": "EECE 443",
+    "code": "EEE 443",
     "name": "Satellite Communication",
     "files": [
      [
       "Class tests and assignments",
-      "EECE443 CT1",
+      "EEE443 CT1",
       "JPG, 683 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-443-eece443-ct1.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE443 CT2",
+      "EEE443 CT2",
       "JPG, 306 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-443-eece443-ct2.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE443 CT3",
+      "EEE443 CT3",
       "JPG, 124 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-443-eece443-ct3.jpg"
      ],
      [
       "Class tests and assignments",
-      "EECE443 MID",
+      "EEE443 MID",
       "JPG, 208 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-4-term-2/eece-443-eece443-mid.jpg"
      ],

@@ -1,7 +1,7 @@
 // News on the home page, newest first. To add one, copy a line and change it.
 //
 // Someone shared notes:
-//   { date: "2027-01-15", by: "Radmim", batch: "EECE 22", shared: "2-1/eece-201" },
+//   { date: "2027-01-15", by: "Radmim", batch: "EECE 22", shared: "2-1/eee-201" },
 //   "shared" is the end of the subject's address on the site, after the #.
 //
 // Any other news:

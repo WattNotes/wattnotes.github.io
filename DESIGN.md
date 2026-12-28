@@ -1,6 +1,8 @@
 # WattNotes design
 
-A public notes library for MIST EECE: 4 levels, 8 terms, hosted free on GitHub Pages at wattnotes.github.io.
+A public notes library for the Department of EECE, MIST: 4 levels, 8 terms, hosted free on GitHub Pages at wattnotes.github.io.
+
+The department is EECE, but the program is EEE, so course codes start with EEE. `source/` and uploaded file names keep the older EECE. Old links and searches with EECE still work.
 
 ## 1. The idea
 

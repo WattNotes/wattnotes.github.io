@@ -108,6 +108,11 @@ def credit(name):
     return ", ".join(dict.fromkeys(names[m.lower()] for m in re.findall(rf"(?<![a-z])({'|'.join(names)})(?![a-z])", name, flags=re.I)))
 
 
+def program(text):
+    """The department is EECE, but the program is EEE, so course codes start with EEE."""
+    return re.sub(r"EECE(?=[ -]*\d{3}(?!\d))", "EEE", text)
+
+
 def main():
     published = load("published.json")
     terms = {f"{l}-{t}": {} for l in range(1, 5) for t in (1, 2)}
@@ -127,9 +132,10 @@ def main():
         out[term] = []
         for code in sorted(subjects, key=lambda c: (c == "Term General", natural(c))):
             shared = code == "Term General"
-            out[term].append({"code": "" if shared else code,
-                              "name": "Whole term" if shared else TITLES.get(code, code),
-                              "files": sorted(subjects[code], key=lambda f: natural(f[1]))})
+            out[term].append({"code": "" if shared else program(code),
+                              "name": "Whole term" if shared else TITLES.get(code, program(code)),
+                              # "Year not shown (as EECE 319)" quotes the paper, so it stays.
+                              "files": sorted(([f[0], f[1] if "(as " in f[1] else program(f[1]), *f[2:]] for f in subjects[code]), key=lambda f: natural(f[1]))})
     js = ("// Built by tools/build_data.py. Do not edit by hand.\n"
           "// File format: [section, name, type and size, url, who shared it if known]\nwindow.NOTES = ")
     draft = any(not any(c["files"] for c in s) for s in out.values())

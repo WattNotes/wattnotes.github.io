@@ -11,6 +11,8 @@
   const $ = id => document.getElementById(id);
   const state = { page: null, term: null, course: null, type: "All", query: "", share: null };
 
+  // Course codes used to start with EECE. Old links and searches with it still work.
+  const current = text => (text || "").toLowerCase().replace(/eece/g, "eee");
   const termName = id => `Level ${id[0]}, Term ${id[2]}`;
   const slug = c => (c.code || c.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const label = c => (c.code && c.code !== c.name ? `${c.code}: ${c.name}` : c.name);
@@ -39,7 +41,7 @@
   }
   function lastSubject() {
     try {
-      const [term, name] = (localStorage.last || "").split("/");
+      const [term, name] = current(localStorage.last).split("/");
       const course = Object.hasOwn(terms, term) && terms[term].find(c => slug(c) === name);
       return course ? [term, course] : null;
     } catch { return null; }
@@ -76,7 +78,7 @@
   const SECTIONS = ["towers", "courses", "news"];
   function renderHome() {
     setHead("Notes of the Department of EECE, MIST", "");
-    $("summary").append("Department of Electrical, Electronic and Communication Engineering", el("br"), "Military Institute of Science and Technology");
+    $("summary").append("Department of Electrical, Electronic and Communication Engineering", el("br"), "Program: Electrical and Electronic Engineering (EEE)", el("br"), "Military Institute of Science and Technology");
     $("head-art").replaceChildren(campus());
     const last = lastSubject();
     // The four MIST towers are the four levels.
@@ -185,7 +187,7 @@
     return days <= 0 ? "Today" : days === 1 ? "Yesterday" : days < 8 ? `${days} days ago` : new Date(`${date}T00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   }
   function findCourse(address) {
-    const [id, name] = address.split("/");
+    const [id, name] = current(address).split("/");
     return Object.hasOwn(terms, id) ? terms[id].find(c => slug(c) === name) : null;
   }
   function news() {
@@ -292,13 +294,13 @@
   }
 
   function renderSearch() {
-    const q = state.query.toLowerCase();
-    // Lets "eece101" and "eece 101" both find EECE 101.
-    const squash = text => text.toLowerCase().replace(/\s+/g, "");
+    const q = current(state.query);
+    // Lets "eee101" and "eee 101" both find EEE 101.
+    const squash = text => current(text).replace(/\s+/g, "");
     const cards = [];
     for (const [id, list] of Object.entries(terms)) {
       for (const course of list) {
-        const hits = course.files.filter(f => `${f[0]} ${f[1]}`.toLowerCase().includes(q));
+        const hits = course.files.filter(f => current(`${f[0]} ${f[1]}`).includes(q));
         if (!course.name.toLowerCase().includes(q) && !squash(course.code).includes(squash(q)) && !hits.length) continue;
         const names = hits.slice(0, 2).map(f => f[1]).join(", ");
         cards.push(card(id, course, termName(id) + (names ? `: ${names}${hits.length > 2 ? " and more" : ""}` : "")));
@@ -360,9 +362,9 @@
     document.title = here ? `${$("title").textContent} | WattNotes` : "WattNotes: MIST EECE notes";
   }
 
-  // Addresses: #home (or #towers, #courses, #news for a part of it), #share, #1-1 for a term, #1-1/eece-101 for a subject, #1-1/eece-101/finals for its past papers.
+  // Addresses: #home (or #towers, #courses, #news for a part of it), #share, #1-1 for a term, #1-1/eee-101 for a subject, #1-1/eee-101/finals for its past papers.
   function readHash() {
-    const [id, second, third] = location.hash.slice(1).split("/");
+    const [id, second, third] = current(location.hash.slice(1)).split("/");
     const next = { page: null, term: null, course: null, type: "All", query: "", share: null };
     if (Object.hasOwn(PAGES, id)) Object.assign(next, { page: id, share: second && third ? `${second}/${third}` : null });
     else if (Object.hasOwn(terms, id)) {
