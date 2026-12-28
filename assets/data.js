@@ -181,7 +181,7 @@ window.NOTES = {
       "Handnote, full term",
       "PDF, 4.8 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/eece-101-handnote-full-term.pdf",
-      "Raisul Islam Ratul (EECE 20)"
+      "Ratul (EECE 20)"
      ],
      [
       "Term final questions",
@@ -1151,7 +1151,7 @@ window.NOTES = {
       "Tasmia Miss",
       "PDF, 18 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-tasmia-miss.pdf",
-      "Raisul Islam Ratul (EECE 20)"
+      "Ratul (EECE 20)"
      ]
     ]
    },
@@ -1856,7 +1856,7 @@ window.NOTES = {
       "Lab Lecture",
       "PDF, 9.8 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/me-284-lab-lecture.pdf",
-      "Raisul Islam Ratul (EECE 20)"
+      "Ratul (EECE 20)"
      ],
      [
       "Lab sheets",

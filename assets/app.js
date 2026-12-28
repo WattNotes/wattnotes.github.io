@@ -205,12 +205,13 @@
     const people = new Set([...window.THANKS, ...window.NEWS.filter(n => n.by).map(n => n.by + (n.batch ? ` (${n.batch})` : "")),
       ...Object.values(terms).flat().flatMap(c => c.files).flatMap(f => (f[4] ? f[4].split(", ") : []))]);
     const batches = {};
+    const place = name => window.THANKS_LAST.includes(name) - window.THANKS_FIRST.includes(name);
     for (const person of [...people].sort()) {
       const [, name, batch = "Others"] = person.match(/^(.*?)(?: \((.*)\))?$/);
       (batches[batch] ||= []).push(name);
     }
     return el("section", { class: "thanks" }, el("h2", {}, "Thanks for sharing your notes"),
-      el("dl", {}, ...Object.keys(batches).sort().map(b => el("div", {}, el("dt", {}, b), el("dd", {}, batches[b].join(", "))))),
+      el("dl", {}, ...Object.keys(batches).sort().map(b => el("div", {}, el("dt", {}, b), el("dd", {}, batches[b].sort((x, y) => place(x) - place(y)).join(", "))))),
       el("p", {}, el("a", { href: "#share" }, "Share yours"), " and your name goes here too."));
   }
 

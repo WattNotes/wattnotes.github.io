@@ -12,4 +12,7 @@ window.NEWS = [
 ];
 
 // Thanked on the home page even though no file carries their name.
-window.THANKS = ["Nuha (EECE 20)", "Sadman Rahman (EECE 20)"];
+window.THANKS = ["Nuha (EECE 20)", "Sadman (EECE 20)"];
+// Names are in alphabetical order, except these.
+window.THANKS_FIRST = ["Sarah"];
+window.THANKS_LAST = ["Sadman"];
