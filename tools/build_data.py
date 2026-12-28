@@ -72,7 +72,9 @@ def clean(name, code):
     if stem.startswith(code + " - "):
         stem = stem[len(code) + 3:]
     stem = re.sub(r"\.(pptx?|docx?|pdf)$", "", stem, flags=re.I)
-    stem = re.sub(r"\s+", " ", stem.replace("_", " ")).strip(" ,.-")
+    stem = re.sub(r"\s+", " ", stem.replace("_", " "))
+    stem = re.sub(rf"[-,\s]*(\bby\s*)?(?<![a-z])({'|'.join(load('student-names.json'))})(?![a-z])", " ", stem, flags=re.I)
+    stem = re.sub(r"\(\s*\)", "", re.sub(r"\s+", " ", stem)).strip(" ,.-")
     return stem or name, ext.upper()
 
 

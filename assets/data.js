@@ -536,42 +536,506 @@ window.NOTES = {
    {
     "code": "CSE 109",
     "name": "Computer Programming",
-    "files": []
+    "files": [
+     [
+      "Class notes",
+      "C-OOPS-Concepts-and-examples",
+      "PDF, 1.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-c-oops-concepts-and-examples.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 1-2 (Concept of Programming)",
+      "PDF, 2.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-1-2-concept-of-programming.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 3-4 (C Basics, Variables & Datatype)",
+      "PDF, 1.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-3-4-c-basics-variables-datatype.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 5 (Operators & Expression)",
+      "PDF, 468 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-5-operators-expression.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 6-8 ( Flow Control Statement)",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-6-8-flow-control-statement.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 9-10 (1D Array in C)",
+      "PDF, 916 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-9-10-1d-array-in-c.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 11-13 (String)",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-11-13-string.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE - 109 Lec 14-15 (Multi-Dimensional Array)",
+      "PDF, 1.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-109-lec-14-15-multi-dimensional-array.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "CSE-105 Lec-18-19-Union-Enum-Macro-File",
+      "PPTX, 4.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-cse-105-lec-18-19-union-enum-macro-file.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "dynamic-memory-allocation-1",
+      "PPTX, 732 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-dynamic-memory-allocation-1.pptx"
+     ],
+     [
+      "Class notes",
+      "Error-handling-in-C",
+      "PDF, 108 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-error-handling-in-c.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "l7-pointers",
+      "PPT, 869 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-l7-pointers.ppt"
+     ],
+     [
+      "Class tests and assignments",
+      "Lec-16-18-Function",
+      "PDF, 2.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-lec-16-18-function.pdf"
+     ],
+     [
+      "Class notes",
+      "Nested-Loop",
+      "PDF, 294 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-nested-loop.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Updated",
+      "PPTX, 2.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-109-updated.pptx"
+     ]
+    ]
    },
    {
     "code": "CSE 110",
     "name": "Computer Programming Lab",
-    "files": []
+    "files": [
+     [
+      "Lab sheets",
+      "(Array Exercise)",
+      "PDF, 495 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-array-exercise.pdf"
+     ],
+     [
+      "Lab sheets",
+      "FILES",
+      "PPTX, 48 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-files.pptx"
+     ],
+     [
+      "Lab sheets",
+      "Loop Statements",
+      "PDF, 820 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-loop-statements.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Nested-Loop-1",
+      "PDF, 294 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-nested-loop-1.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Week 1 CSE110",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-week-1-cse110.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Week 2 CSE 110 (Language, Operator, Expression)",
+      "PDF, 626 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-week-2-cse-110-language-operator-expression.pdf"
+     ],
+     [
+      "Lab sheets",
+      "Week 3 CSE 110 (Flow Control Statements)",
+      "PDF, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/cse-110-week-3-cse-110-flow-control-statements.pdf"
+     ]
+    ]
    },
    {
     "code": "EECE 105",
     "name": "Electrical Circuits II",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "Chapter 11,12",
+      "PDF, 25 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-chapter-11-12.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "Filter Frequency Response",
+      "PPTX, 1.2 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-filter-frequency-response.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Magnetically Coupled Circuits-1",
+      "PPTX, 1.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-magnetically-coupled-circuits-1.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Non-Sinusoidal Circuit Analysis",
+      "PPTX, 1.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-non-sinusoidal-circuit-analysis.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Resonance",
+      "PPTX, 2.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-105-resonance.pptx"
+     ]
+    ]
    },
    {
     "code": "EECE 106",
     "name": "Electrical Circuits II Lab",
-    "files": []
+    "files": [
+     [
+      "Lab sheets",
+      "Cover page",
+      "DOC, 40 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-cover-page.doc"
+     ],
+     [
+      "Lab sheets",
+      "Espt-01",
+      "DOC, 55 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-espt-01.doc"
+     ],
+     [
+      "Lab sheets",
+      "Espt-04",
+      "DOC, 132 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-espt-04.doc"
+     ],
+     [
+      "Lab sheets",
+      "Expt-03",
+      "DOC, 90 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-expt-03.doc"
+     ],
+     [
+      "Lab sheets",
+      "Expt-05",
+      "DOC, 308 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-expt-05.doc"
+     ],
+     [
+      "Lab sheets",
+      "Expt-06",
+      "DOC, 51 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-expt-06.doc"
+     ],
+     [
+      "Lab sheets",
+      "Expt-07",
+      "DOC, 80 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-expt-07.doc"
+     ],
+     [
+      "Lab sheets",
+      "Expt-08",
+      "DOC, 146 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/eece-106-expt-08.doc"
+     ]
+    ]
    },
    {
     "code": "GES 101",
     "name": "General Studies",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "1.-Ges",
+      "RTF, 370 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-1-ges.rtf"
+     ],
+     [
+      "Class tests and assignments",
+      "1st CT",
+      "DOCX, 22 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-1st-ct.docx"
+     ],
+     [
+      "Hand notes",
+      "2.-Ges",
+      "RTF, 145 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-2-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "3.Ges",
+      "RTF, 130 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-3-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "4.Ges",
+      "RTF, 144 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-4-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "5.Ges",
+      "DOCX, 25 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-5-ges.docx"
+     ],
+     [
+      "Hand notes",
+      "6.Ges",
+      "RTF, 166 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-6-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "7.Ges",
+      "RTF, 171 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-7-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "8.Ges",
+      "RTF, 149 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-8-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "9.Ges",
+      "RTF, 148 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-9-ges.rtf"
+     ],
+     [
+      "Hand notes",
+      "Class notes-GES",
+      "PDF, 3.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-class-notes-ges.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Class-One-Lecture",
+      "DOCX, 46 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-class-one-lecture.docx"
+     ],
+     [
+      "Slides and sheets",
+      "Family Material 4",
+      "PPTX, 303 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-family-material-4.pptx"
+     ],
+     [
+      "Hand notes",
+      "Hand-notes-on-Weber",
+      "DOCX, 37 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-hand-notes-on-weber.docx"
+     ],
+     [
+      "Slides and sheets",
+      "MIST Culture",
+      "PPTX, 778 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-mist-culture.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "Mist Globalization",
+      "PPTX, 102 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-mist-globalization.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "MIST population",
+      "PPTX, 912 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-mist-population.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "social inequality ppt MIST",
+      "PPTX, 3.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-social-inequality-ppt-mist.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "social stratification 2 MIST",
+      "PPTX, 166 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-social-stratification-2-mist.pptx"
+     ],
+     [
+      "Slides and sheets",
+      "What is Sociology MIST 2",
+      "PPTX, 4.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/ges-101-what-is-sociology-mist-2.pptx"
+     ]
+    ]
    },
    {
     "code": "LANG 102",
     "name": "English",
-    "files": []
+    "files": [
+     [
+      "Class notes",
+      "Argummentative paragraph",
+      "DOCX, 12 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/lang-102-argummentative-paragraph.docx"
+     ],
+     [
+      "Class notes",
+      "Intro on Paragraph Writing",
+      "PDF, 299 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/lang-102-intro-on-paragraph-writing.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Lecture 2",
+      "PPTX, 673 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/lang-102-lecture-2.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "Lecture 3",
+      "PPTX, 524 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/lang-102-lecture-3.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "picture description",
+      "PPTX, 2.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/lang-102-picture-description.pptx"
+     ]
+    ]
    },
    {
     "code": "MATH 105",
     "name": "Mathematics: Vectors and Geometry",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "(ayantika mam)",
+      "PDF, 25 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-ayantika-mam.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Math Mid",
+      "PDF, 9.4 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-math-mid.pdf"
+     ],
+     [
+      "Class notes",
+      "Scanned Note (CamScanner-01-12-2024-22.44)",
+      "PDF, 5.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/math-105-scanned-note-camscanner-01-12-2024-22-44.pdf"
+     ]
+    ]
    },
    {
     "code": "PHY 103",
     "name": "Modern Physics",
-    "files": []
+    "files": [
+     [
+      "Hand notes",
+      "(HANDNOTE) Photonics",
+      "PDF, 4.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-handnote-photonics.pdf"
+     ],
+     [
+      "Hand notes",
+      "(HANDNOTE)Quantum Mechanics",
+      "PDF, 28 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-handnote-quantum-mechanics.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "ELECTRICITY",
+      "PDF, 1.6 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-electricity.pdf"
+     ],
+     [
+      "Class notes",
+      "LED",
+      "PDF, 253 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-led.pdf"
+     ],
+     [
+      "Class notes",
+      "Photonics 240212 232219",
+      "PDF, 3.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-photonics-240212-232219.pdf"
+     ],
+     [
+      "Class notes",
+      "photonics asad sir pdf",
+      "PDF, 6.1 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-photonics-asad-sir-pdf.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "physics-mid-sem2",
+      "PDF, 7.7 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-physics-mid-sem2.pdf"
+     ],
+     [
+      "Slides and sheets",
+      "QM-01",
+      "PPTX, 2.5 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-qm-01.pptx"
+     ],
+     [
+      "Class notes",
+      "Scanned Note (CamScanner 01-14-2024 13.00)",
+      "PDF, 2.8 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-scanned-note-camscanner-01-14-2024-13-00.pdf"
+     ],
+     [
+      "Class notes",
+      "Solar cell",
+      "PDF, 196 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-solar-cell.pdf"
+     ],
+     [
+      "Class notes",
+      "Thermal Physics",
+      "PDF, 916 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-thermal-physics.pdf"
+     ],
+     [
+      "Class notes",
+      "Thermal Physics Extra",
+      "PDF, 43 MB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-thermal-physics-extra-2.pdf"
+     ],
+     [
+      "Class notes",
+      "thermal-physics-extra",
+      "PDF, 941 KB",
+      "https://github.com/knfaisal/WattNotes/releases/download/level-1-term-2/phy-103-thermal-physics-extra.pdf"
+     ]
+    ]
    }
   ],
   "2-1": [

@@ -3,6 +3,7 @@
     python tools/publish.py "Level 1 Term 1"           show what would happen
     python tools/publish.py "Level 1 Term 1" --go      do it
 """
+from concurrent.futures import ThreadPoolExecutor
 import hashlib, json, re, shutil, subprocess, sys, tempfile, unicodedata
 from pathlib import Path
 from build_data import ROOT, SKIP, entries, is_held, load, main as build
@@ -66,9 +67,9 @@ with tempfile.TemporaryDirectory(dir=ROOT / "downloads") as tmp:
         if have.get(name, {}).get("digest") != "sha256:" + digest:
             shutil.copyfile(path, Path(tmp) / name)
             todo.append(str(Path(tmp) / name))
-    for i in range(0, len(todo), 10):
-        gh("release", "upload", tag, "-R", REPO, "--clobber", *todo[i:i + 10])
-        print(f"uploaded {min(i + 10, len(todo))} of {len(todo)}", flush=True)
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda part: gh("release", "upload", tag, "-R", REPO, "--clobber", *part),
+                      [todo[i::8] for i in range(8) if todo[i::8]]))
 
 have, published, bad = online(), load("published.json"), []
 for key, (path, name, digest) in plan.items():

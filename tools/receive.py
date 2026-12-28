@@ -6,11 +6,13 @@ Only accepts files that are in the source list, at the listed size.
 import http.server, json, sys, time, urllib.parse
 from pathlib import Path
 
+# Takes one or more terms.
+
 ROOT = Path(__file__).resolve().parent.parent
 ORIGIN = "https://mistedu-my.sharepoint.com"
-term = sys.argv[1]
-want = {f"{p}/{n}": s for p, n, s in json.loads((ROOT / "source/mahi-files.json").read_text(encoding="utf-8"))
-        if p.startswith(term + "/") and not p.endswith("/Books")}
+want = {f"{p}/{n}": s for source in ("mahi-files.json", "bsc-files.json")
+        for p, n, s in json.loads((ROOT / "source" / source).read_text(encoding="utf-8"))
+        if p.split("/")[0] in sys.argv[1:] and not p.endswith("/Books")}
 base = (ROOT / "downloads").resolve()
 
 
@@ -28,12 +30,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         name = urllib.parse.unquote(self.path[1:])
         data = self.rfile.read(int(self.headers["Content-Length"]))
-        target = (base / name).resolve()
-        if self.headers.get("Origin") != ORIGIN or name not in want or base not in target.parents:
+        if self.headers.get("Origin") != ORIGIN or name not in want or ".." in name:
             return self.reply(403)
         if len(data) != want[name]:
             print("size mismatch", name, len(data), want[name], flush=True)
             return self.reply(422)
+        target = base / name
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
         self.server.saved.add(name)
