@@ -34,7 +34,7 @@ The MIST crest (`assets/mist.svg`) and the department logo (`assets/eece.webp`) 
 - **Course map**: one area at a time, with a column for each term and labs inside their course. Pointing at a course lights up what it builds on and where it leads, and clicking opens it. Areas and links are in `assets/map.js`, worked out from the course contents until the syllabus confirms them. Narrow screens get one row for each term, without lines.
 - **News**: written by hand in `assets/news.js`, which explains how to add a line. Anyone named there also joins the thanks list. `THANKS` in the same file adds people whose name is on no file.
 - **Term**: subject cards in groups: Courses, Labs, For the whole term. No files here.
-- **Subject**: files in sections, with filters. Term final questions are grouped by year, one file for each exam. A file shows who shared it when that is known. Files open on top of the page, and Back closes them.
+- **Subject**: files in sections, with filters. Term final questions are grouped by year, one file for each exam. A file shows who shared it when that is known. Files open on top of the page, and Back closes them. YouTube lessons sit in a Videos section and play the same way; they are listed in `assets/videos.js`.
 - **Share your notes**: asks for name, student ID (optional) and batch, picks the subject and type, then opens a filled-in GitHub post, which is public. To use a Google Form instead, paste its link into `SHARE_FORM` in `assets/app.js`.
 
 ## 5. Do and don't
@@ -47,7 +47,7 @@ The MIST crest (`assets/mist.svg`) and the department logo (`assets/eece.webp`) 
 
 ## 6. How it is built
 
-- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing), `map.js` and `news.js` (content to edit by hand) and `app.js` (everything else).
+- Plain HTML, CSS and JavaScript, no build step: `tower.js` (drawing), `map.js`, `news.js` and `videos.js` (content to edit by hand) and `app.js` (everything else).
 - `assets/data.js` lists every course and file. `tools/build_data.py` generates it from `source/`, which stays off GitHub because file names include people's names.
 - Files live in GitHub Releases, one per term, because together they pass the 1 GB limit for a Pages site.
 - GitHub only serves them as downloads, so View uses Google's viewer (PDF and RTF under 25 MB) or Microsoft's (Office files under 10 MB). Larger files and zips have Download only. Google's address must be `viewer?embedded=true`: its other addresses refuse to open inside a page.

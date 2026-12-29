@@ -94,7 +94,7 @@ def size(n):
 def entries():
     """Yields (term, code, section, title, extension, bytes, key) for every file."""
     renames = load("renames.json")
-    for source in ("mahi-files.json", "bsc-files.json", "unzipped-files.json"):
+    for source in ("mahi-files.json", "bsc-files.json", "unzipped-files.json", "fahmid-files.json"):
         for folder, name, length in load(source):
             term, code, section = folder.split("/")
             key = f"{folder}/{name}"

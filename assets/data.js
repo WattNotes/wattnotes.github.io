@@ -27,6 +27,41 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-chemistry-sec-a-ppt.pptx"
      ],
      [
+      "Class tests and assignments",
+      "CT 1 set 1, Spring 2025",
+      "PDF, 237 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-ct-1-set-1-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 1 set 2, Spring 2025",
+      "PDF, 261 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-ct-1-set-2-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 1 set 3, Spring 2025",
+      "PDF, 198 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-ct-1-set-3-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2025",
+      "PDF, 199 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-ct-2-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2025",
+      "PDF, 308 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-ct-3-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Slides and sheets",
       "Lec.1 EECE 2023",
       "DOCX, 3.1 MB",
@@ -123,6 +158,13 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-lec-14-eece2023.docx"
      ],
      [
+      "Class tests and assignments",
+      "Mid, Spring 2025",
+      "PDF, 338 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/chem-101-mid-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Slides and sheets",
       "MOT ppt",
       "PPTX, 7.7 MB",
@@ -177,11 +219,39 @@ window.NOTES = {
     "name": "Electrical Circuits I",
     "files": [
      [
+      "Class tests and assignments",
+      "CT 1, Spring 2025",
+      "PDF, 548 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/eece-101-ct-1-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2025",
+      "PDF, 467 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/eece-101-ct-2-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2025",
+      "PDF, 324 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/eece-101-ct-3-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Hand notes",
       "Handnote, full term",
       "PDF, 4.8 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/eece-101-handnote-full-term.pdf",
       "Ratul (EECE 20)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2025",
+      "PDF, 279 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/eece-101-mid-spring-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Term final questions",
@@ -286,6 +356,13 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/gebs-101-bengal-under-british-rule-social-and-political-developments.docx"
      ],
      [
+      "Class tests and assignments",
+      "CT 2, Spring 2025",
+      "PDF, 216 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/gebs-101-ct-2-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Slides and sheets",
       "Definition of Development Autosaved.pptx pme",
       "PPTX, 1.3 MB",
@@ -370,6 +447,13 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/gebs-101-lecture-13-constitutional-amendment-and-political-development-since-1991.docx"
      ],
      [
+      "Class tests and assignments",
+      "Mid, Spring 2025",
+      "PDF, 234 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/gebs-101-mid-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Term final questions",
       "Spring 2022",
       "PDF, 2.9 MB",
@@ -382,10 +466,38 @@ window.NOTES = {
     "name": "Differential and Integral Calculus",
     "files": [
      [
+      "Class tests and assignments",
+      "CT 1, Spring 2025",
+      "PDF, 104 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/math-101-ct-1-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2025",
+      "PDF, 177 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/math-101-ct-2-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2025",
+      "PDF, 144 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/math-101-ct-3-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Class notes",
       "Limits",
       "PDF, 770 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/math-101-limits.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2025",
+      "PDF, 189 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/math-101-mid-spring-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Term final questions",
@@ -443,6 +555,27 @@ window.NOTES = {
      ],
      [
       "Class tests and assignments",
+      "CT 1, Spring 2025",
+      "PDF, 277 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/phy-101-ct-1-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2025",
+      "PDF, 318 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/phy-101-ct-2-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2025",
+      "PDF, 338 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/phy-101-ct-3-spring-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
       "Introduction to Simple Harmonic Motion",
       "PDF, 263 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/phy-101-introduction-to-simple-harmonic-motion.pdf"
@@ -452,6 +585,13 @@ window.NOTES = {
       "Lorentz",
       "PDF, 948 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/phy-101-lorentz.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2025",
+      "PDF, 591 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-1/phy-101-mid-spring-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -593,6 +733,41 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-cse-105-lec-18-19-union-enum-macro-file.pptx"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Fall 2025",
+      "PDF, 85 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-ct-1-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2 solution, Fall 2025",
+      "PDF, 68 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-ct-2-solution-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Fall 2025",
+      "PDF, 83 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-ct-2-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3 solution, Fall 2025",
+      "PDF, 67 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-ct-3-solution-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Fall 2025",
+      "PDF, 108 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-ct-3-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Slides and sheets",
       "dynamic-memory-allocation-1",
       "PPTX, 732 KB",
@@ -615,6 +790,20 @@ window.NOTES = {
       "Lec-16-18-Function",
       "PDF, 2.5 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-lec-16-18-function.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid retake, Fall 2025",
+      "PDF, 460 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-mid-retake-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Fall 2025",
+      "PDF, 1.2 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/cse-109-mid-fall-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -690,6 +879,27 @@ window.NOTES = {
       "Osama (EECE 21)"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Fall 2025",
+      "PDF, 660 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/eece-105-ct-1-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Fall 2025",
+      "PDF, 290 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/eece-105-ct-2-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Fall 2025",
+      "PDF, 196 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/eece-105-ct-3-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Slides and sheets",
       "Filter Frequency Response",
       "PPTX, 1.2 MB",
@@ -700,6 +910,13 @@ window.NOTES = {
       "Magnetically Coupled Circuits-1",
       "PPTX, 1.7 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/eece-105-magnetically-coupled-circuits-1.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Fall 2025",
+      "PDF, 588 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/eece-105-mid-fall-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Slides and sheets",
@@ -847,6 +1064,27 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/ges-101-class-one-lecture.docx"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Fall 2025",
+      "PDF, 624 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/ges-101-ct-1-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Fall 2025",
+      "PDF, 87 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/ges-101-ct-2-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Fall 2025",
+      "PDF, 206 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/ges-101-ct-3-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Slides and sheets",
       "Family Material 4",
       "PPTX, 303 KB",
@@ -857,6 +1095,13 @@ window.NOTES = {
       "Hand-notes-on-Weber",
       "DOCX, 37 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/ges-101-hand-notes-on-weber.docx"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Fall 2025",
+      "PDF, 530 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/ges-101-mid-fall-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Slides and sheets",
@@ -945,10 +1190,38 @@ window.NOTES = {
      ],
      [
       "Class tests and assignments",
+      "CT 1, Fall 2025",
+      "PDF, 597 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/math-105-ct-1-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Fall 2025",
+      "PDF, 214 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/math-105-ct-2-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Fall 2025",
+      "PDF, 355 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/math-105-ct-3-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
       "Math Mid",
       "PDF, 9.4 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/math-105-math-mid.pdf",
       "Osama (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Fall 2025",
+      "PDF, 845 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/math-105-mid-fall-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -977,6 +1250,27 @@ window.NOTES = {
      ],
      [
       "Class tests and assignments",
+      "CT 1, Fall 2025",
+      "PDF, 527 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/phy-103-ct-1-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Fall 2025",
+      "PDF, 838 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/phy-103-ct-2-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Fall 2025",
+      "PDF, 204 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/phy-103-ct-3-fall-2025.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
       "ELECTRICITY",
       "PDF, 1.6 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/phy-103-electricity.pdf"
@@ -986,6 +1280,13 @@ window.NOTES = {
       "LED",
       "PDF, 253 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/phy-103-led.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Fall 2025",
+      "PDF, 915 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-1-term-2/phy-103-mid-fall-2025.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -1081,6 +1382,27 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-common-emitter.pdf"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Spring 2026",
+      "PDF, 586 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-ct-1-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2026",
+      "PDF, 313 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-ct-2-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2026",
+      "PDF, 328 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-ct-3-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Class notes",
       "Dc-Biasing",
       "PDF, 7.1 MB",
@@ -1091,6 +1413,20 @@ window.NOTES = {
       "EEE 201",
       "PDF, 4.4 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-eece-201.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid retake, Spring 2026",
+      "PDF, 461 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-mid-retake-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2026",
+      "PDF, 516 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-201-mid-spring-2026.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -1209,6 +1545,27 @@ window.NOTES = {
     "files": [
      [
       "Class tests and assignments",
+      "CT 1, Spring 2026",
+      "PDF, 495 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-ct-1-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2026",
+      "PDF, 645 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-ct-2-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2026",
+      "PDF, 253 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-ct-3-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
       "CT EEE-203-Sep 2024 TransformerSecB",
       "DOCX, 19 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-ct-eece-203-sep-2024-transformersecb.docx"
@@ -1224,6 +1581,13 @@ window.NOTES = {
       "Generator",
       "PDF, 2.4 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-generator.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2026",
+      "PDF, 508 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-203-mid-spring-2026.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Term final questions",
@@ -1284,6 +1648,13 @@ window.NOTES = {
       "EEE 212 lab sheet",
       "PDF, 648 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-212-eee-212-lab-sheet.pdf"
+     ],
+     [
+      "Code and simulations",
+      "MATLAB codes given in class, Spring 2026",
+      "ZIP, 6 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/eece-212-matlab-codes-given-in-class-spring-2026.zip",
+      "Fahmid (EECE 23)"
      ],
      [
       "Code and simulations",
@@ -1412,6 +1783,27 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/gee-201-class-7-market-structures.pdf"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Spring 2026",
+      "PDF, 162 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/gee-201-ct-1-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2026",
+      "PDF, 156 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/gee-201-ct-2-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2026",
+      "PDF, 191 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/gee-201-ct-3-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Class notes",
       "GDP",
       "PDF, 1.2 MB",
@@ -1428,6 +1820,13 @@ window.NOTES = {
       "Meaning of Inflation 1",
       "DOCX, 67 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/gee-201-meaning-of-inflation-1.docx"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2026",
+      "PDF, 225 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/gee-201-mid-spring-2026.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -1496,6 +1895,27 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-alamgir-sir-final.pdf"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Spring 2026",
+      "PDF, 143 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-ct-1-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, Spring 2026",
+      "PDF, 211 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-ct-2-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2026",
+      "PDF, 207 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-ct-3-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Class notes",
       "Fourier Series",
       "PDF, 17 MB",
@@ -1525,6 +1945,20 @@ window.NOTES = {
       "PDF, 18 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-lp-lpi-fourier.pdf",
       "Mahadia (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid retake, Spring 2026",
+      "PDF, 402 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-mid-retake-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2026",
+      "PDF, 329 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/math-205-mid-spring-2026.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",
@@ -1725,6 +2159,20 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/me-283-class-20.pdf"
      ],
      [
+      "Class tests and assignments",
+      "CT 1, Spring 2026",
+      "PDF, 481 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/me-283-ct-1-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, Spring 2026",
+      "PDF, 302 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/me-283-ct-3-spring-2026.pdf",
+      "Fahmid (EECE 23)"
+     ],
+     [
       "Class notes",
       "Gas Turbine Based Powerplant",
       "PDF, 612 KB",
@@ -1754,6 +2202,13 @@ window.NOTES = {
       "Mecha-mid",
       "PDF, 2.1 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/me-283-mecha-mid.pdf"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, Spring 2026",
+      "PDF, 1.8 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-1/me-283-mid-spring-2026.pdf",
+      "Fahmid (EECE 23)"
      ],
      [
       "Class notes",

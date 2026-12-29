@@ -3,7 +3,7 @@
   const terms = window.NOTES.semesters;
   // Sections of a subject page, in order. Empty ones are left out.
   const TYPES = ["Class notes", "Hand notes", "Slides and sheets", "Lab sheets", "Lab reports",
-    "Code and simulations", "Quiz and viva", "Class tests and assignments", "Term final questions", "Extras"];
+    "Code and simulations", "Quiz and viva", "Class tests and assignments", "Term final questions", "Videos", "Extras"];
   const FINALS = "Term final questions";
   // Paste a Google Form link here to collect notes there instead of on GitHub.
   const SHARE_FORM = "";
@@ -25,9 +25,18 @@
   for (const list of Object.values(terms)) list.sort((a, b) => GROUPS.indexOf(groupOf(a)) - GROUPS.indexOf(groupOf(b)));
   const grouped = list => GROUPS.map(g => [g, list.filter(c => groupOf(c) === g)]).filter(([, items]) => items.length);
 
+  // Videos sit on their subject's page like any other material.
+  for (const [address, title, info, id, channel] of window.VIDEOS) {
+    const [term, name] = address.split("/");
+    const list = info === "Playlist";
+    terms[term].find(c => slug(c) === name)?.files.push(["Videos", title, info, `https://www.youtube.com/${list ? "playlist?list=" : "watch?v="}${id}`, `${channel} (YouTube)`]);
+  }
+
   // GitHub only offers files as downloads, so viewing goes through Google's viewer
   // (PDF, RTF) or Microsoft's (Office). Both refuse files over their size limits.
   function viewUrl(info, url) {
+    if (info === "Playlist") return `https://www.youtube-nocookie.com/embed/videoseries?list=${url.split("list=")[1]}`;
+    if (info === "Video") return `https://www.youtube-nocookie.com/embed/${url.split("v=")[1]}`;
     const [ext, size] = info.split(", ");
     const mb = parseFloat(size) / (size.endsWith("KB") ? 1024 : 1);
     const src = encodeURIComponent(url);
@@ -234,17 +243,17 @@
   }
 
   function fileRow([, name, info, url, by], course) {
-    const view = viewUrl(info, url);
-    const open = view && el("a", { class: "view", href: view, target: "_blank", rel: "noopener", "aria-label": `View ${name}` }, "View");
+    const view = viewUrl(info, url), video = url.startsWith("https://www.youtube.com/");
+    const open = view && el("a", { class: "view", href: video ? url : view, target: "_blank", rel: "noopener", "aria-label": `${video ? "Watch" : "View"} ${name}` }, video ? "Watch" : "View");
     open?.addEventListener("click", e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || !$("viewer").showModal) return;
       e.preventDefault();
       openViewer(`${course.code} ${name}`.trim(), view, url);
     });
     return el("li", { class: "file" },
-      el("span", { class: "file-name" }, name, ...(by ? [el("span", { class: "by" }, `Shared by ${by}`)] : [])),
+      el("span", { class: "file-name" }, name, ...(by ? [el("span", { class: "by" }, `${video ? "By" : "Shared by"} ${by}`)] : [])),
       el("span", { class: "size" }, info),
-      el("span", { class: "actions" }, ...(open ? [open] : []), el("a", { href: url, "aria-label": `Download ${name}` }, "Download")));
+      el("span", { class: "actions" }, ...(open ? [open] : []), video ? el("a", { href: url, target: "_blank", rel: "noopener", "aria-label": `Open ${name} on YouTube` }, "YouTube") : el("a", { href: url, "aria-label": `Download ${name}` }, "Download")));
   }
 
   // Past papers, newest year first.
@@ -407,8 +416,13 @@
   }
   function openViewer(name, view, url) {
     $("viewer-title").textContent = name;
-    $("viewer-tab").href = view;
+    // Videos open on YouTube itself, and there is nothing to download.
+    const video = url.startsWith("https://www.youtube.com/");
+    $("viewer-tab").href = video ? url : view;
+    $("viewer-tab").textContent = video ? "YouTube" : "New tab";
+    $("viewer-download").hidden = video;
     $("viewer-download").href = url;
+    $("viewer-note").textContent = video ? "Opening the video. If it stays blank, use YouTube." : "Opening the file. Slides and Word files can take up to half a minute. If it stays blank, use Download.";
     loadFrame(view, view.includes("docs.google.com") ? 5 : 1);
     $("viewer").showModal();
     history.pushState({ viewer: true }, "");

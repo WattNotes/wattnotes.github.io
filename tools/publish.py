@@ -28,13 +28,18 @@ def asset_name(code, title, ext, used):
     return name
 
 
-plan, held_keys, missing, used, seen = {}, [], [], set(), {}
+plan, held_keys, missing, seen = {}, [], [], {}
+# Names already taken by files that are online and not being replaced now.
+used = {url.rpartition("/")[2] for key, url in load("published.json").items() if f"/{tag}/" in url and not (ROOT / "downloads" / key).is_file()}
+used |= {f[4].rpartition("/")[2] for f in load("finals.json") if f"/{tag}/" in f[4]}
 for t, code, section, title, ext, length, key in entries():
     if t != term or section in SKIP:
         continue
     path = ROOT / "downloads" / key
     if is_held(key, held):
         held_keys.append(key)
+    elif not path.is_file() and key in load("published.json"):
+        continue  # Already online.
     elif not path.is_file() or path.stat().st_size != redacted.get(key, length):
         missing.append(key)
     else:
