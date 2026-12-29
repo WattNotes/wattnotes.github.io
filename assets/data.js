@@ -2576,6 +2576,13 @@ window.NOTES = {
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-after-ct2-em-note.pdf"
      ],
      [
+      "Hand notes",
+      "All theory for the final",
+      "PDF, 7.4 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-all-theory-for-the-final.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
       "Class tests and assignments",
       "Assignment-3",
       "DOCX, 1.5 MB",
@@ -2592,6 +2599,69 @@ window.NOTES = {
       "CRT(Prob)",
       "PPTX, 1.8 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-crt-prob.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 1 suggested problems",
+      "PDF, 41 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-1-suggested-problems.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 1, EECE 19",
+      "PDF, 133 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-1-eece-19.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 1, EECE 21",
+      "PDF, 838 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-1-eece-21.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2 solutions, EECE 19 and 20",
+      "PDF, 4.8 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-2-solutions-eece-19-and-20.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, EECE 19",
+      "PDF, 107 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-2-eece-19.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 2, EECE 21",
+      "PDF, 738 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-2-eece-21.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3 solution, EECE 19",
+      "PDF, 3.3 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-3-solution-eece-19.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, EECE 19",
+      "PDF, 103 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-3-eece-19.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "CT 3, EECE 21",
+      "PDF, 806 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-ct-3-eece-21.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
@@ -2683,6 +2753,62 @@ window.NOTES = {
       "Lec-1",
       "PPTX, 660 KB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-lec-1.pptx"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid solution, EECE 19 (digital)",
+      "PDF, 1.9 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-mid-solution-eece-19-digital.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid solution, EECE 19, with extra examples",
+      "PDF, 4.2 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-mid-solution-eece-19-with-extra-examples.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, EECE 19",
+      "PDF, 154 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-mid-eece-19.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Class tests and assignments",
+      "Mid, EECE 21",
+      "PDF, 720 KB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-mid-eece-21.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Hand notes",
+      "Part A, full theory",
+      "PDF, 21 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-part-a-full-theory.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Hand notes",
+      "Part B, all maths for the final",
+      "PDF, 21 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-part-b-all-maths-for-the-final.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Hand notes",
+      "Part B, magnetics theory",
+      "PDF, 17 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-part-b-magnetics-theory.pdf",
+      "Kabbo (EECE 21)"
+     ],
+     [
+      "Hand notes",
+      "Section A, all math problems",
+      "PDF, 23 MB",
+      "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-section-a-all-math-problems.pdf",
+      "Kabbo (EECE 21)"
      ],
      [
       "Term final questions",

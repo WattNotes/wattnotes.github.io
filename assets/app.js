@@ -26,7 +26,7 @@
   const grouped = list => GROUPS.map(g => [g, list.filter(c => groupOf(c) === g)]).filter(([, items]) => items.length);
 
   // Videos sit on their subject's page like any other material.
-  for (const [address, title, info, id, channel] of window.VIDEOS) {
+  for (const [address, title, info, id, channel] of window.VIDEOS || []) {
     const [term, name] = address.split("/");
     const list = info === "Playlist";
     terms[term].find(c => slug(c) === name)?.files.push(["Videos", title, info, `https://www.youtube.com/${list ? "playlist?list=" : "watch?v="}${id}`, `${channel} (YouTube)`]);

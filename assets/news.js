@@ -7,6 +7,7 @@
 // Any other news:
 //   { date: "2027-01-15", text: "The syllabus is here.", link: "#courses" },
 window.NEWS = [
+  { date: "2026-12-29", by: "Kabbo", batch: "EECE 21", shared: "2-2/eee-217" },
   { date: "2026-12-29", text: "Fahmid (EECE 23) shared class test and mid questions for Level 1 and Level 2 Term 1.", link: "#towers" },
   { date: "2026-12-29", text: "Video lessons from Engineer Bhai and EngineerIn Melancholy are now on their subjects' pages.", link: "#2-2/eee-207" },
   { date: "2026-12-28", text: "Term final papers are now sorted by year on every subject page.", link: "#towers" },
