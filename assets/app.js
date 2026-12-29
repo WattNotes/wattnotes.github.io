@@ -40,7 +40,7 @@
     const [ext, size] = info.split(", ");
     const mb = parseFloat(size) / (size.endsWith("KB") ? 1024 : 1);
     const src = encodeURIComponent(url);
-    if (/^(PDF|RTF)$/.test(ext) && mb < 25) return `https://docs.google.com/viewer?embedded=true&url=${src}`;
+    if (/^(PDF|RTF)$/.test(ext) && mb < 20) return `https://docs.google.com/viewer?embedded=true&url=${src}`;
     if (/^(DOCX?|PPTX?|XLSX?)$/.test(ext) && mb < 10) return `https://view.officeapps.live.com/op/embed.aspx?src=${src}`;
     return null;
   }

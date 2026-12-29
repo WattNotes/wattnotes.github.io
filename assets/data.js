@@ -2785,14 +2785,14 @@ window.NOTES = {
      [
       "Hand notes",
       "Part A, full theory",
-      "PDF, 21 MB",
+      "PDF, 13 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-part-a-full-theory.pdf",
       "Kabbo (EECE 21)"
      ],
      [
       "Hand notes",
       "Part B, all maths for the final",
-      "PDF, 21 MB",
+      "PDF, 18 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-part-b-all-maths-for-the-final.pdf",
       "Kabbo (EECE 21)"
      ],
@@ -2806,7 +2806,7 @@ window.NOTES = {
      [
       "Hand notes",
       "Section A, all math problems",
-      "PDF, 23 MB",
+      "PDF, 18 MB",
       "https://github.com/WattNotes/wattnotes.github.io/releases/download/level-2-term-2/eece-217-section-a-all-math-problems.pdf",
       "Kabbo (EECE 21)"
      ],
